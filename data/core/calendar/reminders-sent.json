@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 40,
+      "sent": 41,
       "first": "2026-11-07 20:56",
-      "last": "2026-11-27 22:55",
-      "lastUtc": "2026-11-27T14:55:41.407Z"
+      "last": "2026-11-28 20:55",
+      "lastUtc": "2026-11-28T12:55:23.342Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -140,16 +140,16 @@
       "lastUtc": "2026-11-11T11:55:52.005Z"
     },
     "antidepressant-2053": {
-      "sent": 17,
-      "first": "2026-11-11 20:57",
-      "last": "2026-11-27 22:55",
-      "lastUtc": "2026-11-27T14:55:42.434Z"
-    },
-    "workout-ask-cal": {
       "sent": 18,
       "first": "2026-11-11 20:57",
-      "last": "2026-11-27 22:55",
-      "lastUtc": "2026-11-27T14:55:43.384Z"
+      "last": "2026-11-28 20:55",
+      "lastUtc": "2026-11-28T12:55:24.298Z"
+    },
+    "workout-ask-cal": {
+      "sent": 19,
+      "first": "2026-11-11 20:57",
+      "last": "2026-11-28 20:55",
+      "lastUtc": "2026-11-28T12:55:25.102Z"
     },
     "week-cal-now-nov11": {
       "sent": 1,
@@ -1311,19 +1311,6 @@
       "text": "Snack before you head home\n\n🥚 Something with protein\n🍌 Plus a piece of fruit\n\nKeeps you going till dinner."
     },
     {
-      "id": "food-dinner-1853",
-      "at": "2026-11-23 18:54",
-      "utc": "2026-11-23T10:54:24.947Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-23 18:53"
-    },
-    {
-      "id": "antidepressant-2053",
-      "at": "2026-11-23 20:56",
-      "utc": "2026-11-23T12:56:41.755Z",
-      "text": "Before you sleep\n\n💊 Tonight's meds, once you start winding down."
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-11-23 23:55",
       "utc": "2026-11-23T15:55:01.941Z",
@@ -1348,12 +1335,6 @@
       "at": "2026-11-24 07:55",
       "utc": "2026-11-23T23:55:03.876Z",
       "text": "Tuesday bfk, the whole day's planned\nPlanned it all last night, nice 🙌\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n📋 Planned ~1,565, about 365 over\n~ some of today is estimated\n\nYour HM matcha is 150 to start. A black coffee instead of the SB one, and the banana pie saved for another day, brings the plan to about 1,190."
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-24 08:22",
-      "utc": "2026-11-24T00:22:35.371Z",
-      "text": "Workout check 🏋️\n\n🚶 Anything else today?\n• walk\n• ankle routine\n\n📝 Sets + reps, if kept"
     },
     {
       "id": "workout-catchup-cal",
@@ -1484,12 +1465,6 @@
       "utc": "2026-11-25T13:54:55.976Z",
       "claimed": "cc-routine",
       "due": "2026-11-25 20:53"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-25 21:55",
-      "utc": "2026-11-25T13:55:17.751Z",
-      "text": "Last few minutes for food tonight\nA filling lunch carried the day\n\n🌙 Want a small bite? Keep it light, before 10.\n☀️ Then rest up till bfk."
     },
     {
       "id": "antidepressant-2053",
@@ -1934,6 +1909,24 @@
       "at": "2026-11-28 18:55",
       "utc": "2026-11-28T10:55:01.555Z",
       "text": "Dinner time, about 480 kcal of room\nBreakfast and lunch are both logged ✍️\n\n🍽️ ▰▰▰▰▰▰▱▱▱▱ 60% · ~720 of 1,200 kcal, 480 room\n🏃 No workout logged today\n~ some of today is estimated\n\nSteamed fish or a chicken breast with a big plate of greens and a small scoop of rice fits nicely in tonight's room. Log it here once you've eaten."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-11-28 20:55",
+      "utc": "2026-11-28T12:55:23.342Z",
+      "text": "Kitchen closes at 10 tonight\nHope dinner out was a nice one\n\n🌙 Still want a little something? Have it soon.\n💧 Water is at 0 today, so a glass now helps.\n☀️ Then rest till bfk."
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-11-28 20:55",
+      "utc": "2026-11-28T12:55:24.298Z",
+      "text": "Saturday wind-down\n\n💊 Tonight's meds, once you start getting ready for bed."
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-11-28 20:55",
+      "utc": "2026-11-28T12:55:25.102Z",
+      "text": "Quick Saturday check\nNo class on the calendar today\n\n🏋️ Did you move at all today?\n🚶 Even a walk or your ankle routine counts.\n📝 Send sets and reps if you have them."
     }
   ]
 }
