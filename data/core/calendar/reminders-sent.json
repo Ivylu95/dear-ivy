@@ -1620,13 +1620,6 @@
     },
     {
       "id": "no-snacks-after-10",
-      "at": "2026-11-26 22:54",
-      "utc": "2026-11-26T14:54:20.516Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-26 22:00"
-    },
-    {
-      "id": "no-snacks-after-10",
       "at": "2026-11-26 22:55",
       "utc": "2026-11-26T14:55:02.783Z",
       "text": "Kitchen's closed for tonight\nLunch and bfk both in the log, well kept\n\n🌙 No more food from here.\n💧 Water's still at 0 today, so a glass before bed is a good idea.\n☀️ Next food is bfk tomorrow."
@@ -1927,6 +1920,13 @@
       "at": "2026-11-28 20:55",
       "utc": "2026-11-28T12:55:25.102Z",
       "text": "Quick Saturday check\nNo class on the calendar today\n\n🏋️ Did you move at all today?\n🚶 Even a walk or your ankle routine counts.\n📝 Send sets and reps if you have them."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-11-28 22:54",
+      "utc": "2026-11-28T14:54:22.494Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-28 22:00"
     }
   ]
 }
