@@ -350,10 +350,10 @@
       "lastUtc": "2026-11-27T08:55:05.836Z"
     },
     "week-cal-in-out-3": {
-      "sent": 5,
+      "sent": 6,
       "first": "2026-11-23 23:55",
-      "last": "2026-11-27 23:55",
-      "lastUtc": "2026-11-27T15:55:29.548Z"
+      "last": "2026-11-28 23:55",
+      "lastUtc": "2026-11-28T15:55:22.837Z"
     },
     "irs-thu": {
       "sent": 1,
@@ -1311,12 +1311,6 @@
       "text": "Snack before you head home\n\n🥚 Something with protein\n🍌 Plus a piece of fruit\n\nKeeps you going till dinner."
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-23 23:55",
-      "utc": "2026-11-23T15:55:20.707Z",
-      "text": "Your week so far\nFresh week, so it's just today\n\n🍽️ Mon: in ~2,080 · out 180\n⚖️ Balance ~1,900, 700 over your 1,200\n\n~ some of today is estimated"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-11-24 07:54",
       "utc": "2026-11-23T23:54:36.920Z",
@@ -1927,6 +1921,12 @@
       "utc": "2026-11-28T15:54:47.646Z",
       "claimed": "cc-routine",
       "due": "2026-11-28 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-11-28 23:55",
+      "utc": "2026-11-28T15:55:22.837Z",
+      "text": "Your week, Monday to Saturday\nToday's sitting well under your 1,200 👏\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out none logged · ~650 over\n🍽️ Wed: in ~2,230 · out 150 · ~880 over\n🍽️ Thu: in 3,000 · out none · 1,800 over (your total, now in)\n🍽️ Fri: in 3,000 · out none · 1,800 over\n🍽️ Sat: in ~720 · out none logged · ~480 under\n⚖️ Monday to now: in ~12,880 · out 330\n\n~ some of this is estimated"
     }
   ]
 }
