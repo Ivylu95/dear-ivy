@@ -1925,6 +1925,13 @@
     {
       "id": "food-breakfast-0753",
       "at": "2026-11-29 07:54",
+      "utc": "2026-11-28T23:54:22.147Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 07:53"
+    },
+    {
+      "id": "food-breakfast-0753",
+      "at": "2026-11-29 07:54",
       "utc": "2026-11-28T23:54:39.563Z",
       "text": "Sunday bfk, a fresh new week ahead\nMorning 🌤️\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nTwo slices of bread with cheese is about 220, simple and filling, with plenty left for lunch and dinner."
     }
