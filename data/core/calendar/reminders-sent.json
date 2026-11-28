@@ -1313,13 +1313,6 @@
     {
       "id": "week-cal-in-out-3",
       "at": "2026-11-23 23:55",
-      "utc": "2026-11-23T15:55:01.941Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-23 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-23 23:55",
       "utc": "2026-11-23T15:55:20.707Z",
       "text": "Your week so far\nFresh week, so it's just today\n\n🍽️ Mon: in ~2,080 · out 180\n⚖️ Balance ~1,900, 700 over your 1,200\n\n~ some of today is estimated"
     },
@@ -1927,6 +1920,13 @@
       "at": "2026-11-28 22:54",
       "utc": "2026-11-28T14:54:48.097Z",
       "text": "That's food wrapped for tonight\nBread, cheese and a bit of cookie kept you going today\n\n🌙 Nothing more to eat from 10.\n💧 Water's still on 0, so a glass is a nice way to end the day.\n☀️ Bfk tomorrow is the next one."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-11-28 23:54",
+      "utc": "2026-11-28T15:54:47.646Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-28 23:00"
     }
   ]
 }
