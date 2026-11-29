@@ -1351,13 +1351,6 @@
     {
       "id": "week-cal-in-out-3",
       "at": "2026-11-24 23:55",
-      "utc": "2026-11-24T15:55:09.352Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-24 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-24 23:55",
       "utc": "2026-11-24T15:55:26.139Z",
       "text": "Your week, Monday to today\nTwo days in, and every meal logged\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,960 · out none logged · ~760 over\n⚖️ So far: in ~4,040 · out 180\n\n~ some of this is estimated, and part of today is still as planned"
     },
@@ -2030,6 +2023,13 @@
       "at": "2026-11-29 22:55",
       "utc": "2026-11-29T14:55:02.156Z",
       "text": "Food's done for tonight\nEgg salad dinner logged, nice\n\n🌙 That's it till morning.\n😴 Sleep well, and bfk is the first thing tomorrow."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-11-29 23:55",
+      "utc": "2026-11-29T15:55:08.898Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 23:00"
     }
   ]
 }
