@@ -278,10 +278,10 @@
       "lastUtc": "2026-11-15T10:55:26.131Z"
     },
     "workout-week-cal": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-11-15 21:55",
-      "last": "2026-11-22 21:55",
-      "lastUtc": "2026-11-22T13:55:01.941Z"
+      "last": "2026-11-29 21:55",
+      "lastUtc": "2026-11-29T13:55:44.135Z"
     },
     "workout-week-resend-nov16": {
       "sent": 1,
@@ -414,6 +414,12 @@
       "first": "2026-11-29 19:54",
       "last": "2026-11-29 19:54",
       "lastUtc": "2026-11-29T11:54:40.745Z"
+    },
+    "read-books-nov29": {
+      "sent": 1,
+      "first": "2026-11-29 21:55",
+      "last": "2026-11-29 21:55",
+      "lastUtc": "2026-11-29T13:55:45.170Z"
     }
   },
   "sent": [
@@ -2012,6 +2018,18 @@
       "utc": "2026-11-29T13:55:09.409Z",
       "claimed": "cc-routine",
       "due": "2026-11-29 21:30"
+    },
+    {
+      "id": "workout-week-cal",
+      "at": "2026-11-29 21:55",
+      "utc": "2026-11-29T13:55:44.135Z",
+      "text": "Your workouts, 23 to 29 Nov\nThree sessions this week, nicely done 🙌\n\n💪 Mon: cardio and strength, 1 hour\n🏋️ Tue: nothing logged\n🏋️ Wed: upper body at BFT, 1 hour\n😴 Thu: rest\n😴 Fri: rest\n📅 Sat: nothing logged\n🧘 Sun: Reformer Pilates, 1 hour"
+    },
+    {
+      "id": "read-books-nov29",
+      "at": "2026-11-29 21:55",
+      "utc": "2026-11-29T13:55:45.170Z",
+      "text": "Time to read your books. Even a few pages before bed counts."
     }
   ]
 }
