@@ -1311,13 +1311,6 @@
       "text": "Snack before you head home\n\n🥚 Something with protein\n🍌 Plus a piece of fruit\n\nKeeps you going till dinner."
     },
     {
-      "id": "food-breakfast-0753",
-      "at": "2026-11-24 07:54",
-      "utc": "2026-11-23T23:54:36.920Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-24 07:53"
-    },
-    {
       "id": "workout-catchup-cal",
       "at": "2026-11-24 08:54",
       "utc": "2026-11-24T00:54:17.808Z",
@@ -1934,6 +1927,13 @@
       "at": "2026-11-29 07:54",
       "utc": "2026-11-28T23:54:39.563Z",
       "text": "Sunday bfk, a fresh new week ahead\nMorning 🌤️\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nTwo slices of bread with cheese is about 220, simple and filling, with plenty left for lunch and dinner."
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-11-29 08:55",
+      "utc": "2026-11-29T00:55:34.437Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 08:53"
     }
   ]
 }
