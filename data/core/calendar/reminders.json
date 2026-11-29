@@ -178,6 +178,62 @@
       "text": "Pay your IRS tax: last day",
       "at": "2026-11-29 10:53",
       "set": "2026-11-25 09:00"
+    },
+    {
+      "id": "iras-sun-pm",
+      "emoji": "🧾",
+      "text": "Pay your IRAS tax",
+      "at": "2026-11-29 18:53",
+      "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-mon-lunch",
+      "emoji": "🧾",
+      "text": "Pay your IRAS tax: use your break",
+      "at": "2026-11-30 13:53",
+      "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-mon-eve",
+      "emoji": "🧾",
+      "text": "Still to pay: IRAS tax",
+      "at": "2026-11-30 19:53",
+      "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-tue-lunch",
+      "emoji": "🧾",
+      "text": "Pay your IRAS tax: use your break",
+      "at": "2026-12-01 13:53",
+      "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-tue-eve",
+      "emoji": "🧾",
+      "text": "Still to pay: IRAS tax",
+      "at": "2026-12-01 19:53",
+      "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-wed-am",
+      "emoji": "⚠️",
+      "text": "Last day: pay your IRAS tax",
+      "at": "2026-12-02 08:53",
+      "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-wed-lunch",
+      "emoji": "⚠️",
+      "text": "Last day: pay your IRAS tax in your break",
+      "at": "2026-12-02 13:53",
+      "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-wed-last",
+      "emoji": "⚠️",
+      "text": "Last chance: pay your IRAS tax tonight",
+      "at": "2026-12-02 19:53",
+      "set": "2026-11-29 10:05"
     }
   ]
 }
