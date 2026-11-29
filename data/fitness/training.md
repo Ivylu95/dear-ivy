@@ -42,6 +42,7 @@ her words, blank when not said._
 
 | Date | Sleep h | Soreness | Energy | Note |
 |---|---|---|---|---|
+| 2026-11-29 | almost 35 (Fri 9 pm to Sun 8 am) | | *"v sleepy"* | After the concert; *"a bit sick"* (told 2026-11-29) |
 
 ## Log
 

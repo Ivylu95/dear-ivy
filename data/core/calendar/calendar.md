@@ -35,6 +35,7 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-11-30 – 2026-12-04 | MLK staff retreat | From her Google Calendar; she is not going (told 2026-11-29), so work weekdays as usual |
 | 2026-12-03 | Veena's birthday (yearly in her calendar) | From her Google Calendar |
 | 2026-12-05 17:00 | IMH appointment at Clinic B | From her Google Calendar |
+| 2026-12-06 13:00 | Pick Del up; he's back from China | Told 2026-11-29 → data/core/people/del.md |
 | 2026-12-14 – 2026-12-15 | MLK annual leave | From her Google Calendar |
 | 2026-12-17 | K2 Camp | From her Google Calendar |
 | 2026-12-18 | MLK spring cleaning | From her Google Calendar |
