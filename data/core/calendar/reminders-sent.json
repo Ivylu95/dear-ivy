@@ -1646,13 +1646,6 @@
       "text": "Dinner time, nothing logged yet today\n\n🔥 Your 1,200 kcal budget is all still open\n🍽️ Anything from earlier counts, just send it over\n\nA bowl of tofu and veg soup with a small scoop of rice is an easy, warm plate tonight, with good protein. Log it here once you've eaten."
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-27 20:54",
-      "utc": "2026-11-27T12:54:42.902Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:00"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-11-27 20:54",
       "utc": "2026-11-27T12:54:42.960Z",
@@ -1980,6 +1973,27 @@
       "at": "2026-11-29 19:54",
       "utc": "2026-11-29T11:54:40.745Z",
       "text": "Time to move tonight\nA run or a home workout, whichever feels right.\n\nEven 20 minutes counts 💪 Pop it in your log (HCI) after."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-11-29 20:55",
+      "utc": "2026-11-29T12:55:10.276Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-11-29 20:55",
+      "utc": "2026-11-29T12:55:10.328Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-11-29 20:55",
+      "utc": "2026-11-29T12:55:10.394Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 20:53"
     },
     {
       "id": "no-snacks-after-10",
