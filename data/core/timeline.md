@@ -68,3 +68,4 @@ _Anything marked `[inferred]` is my reading, not her words._
 | 2026-11-26 | question | `adhd` | Looking at a private adult ADHD assessment ($2616); asked what happens in each session | → data/therapy/adhd/assessment_options.md |
 | 2026-11-27 (told 2026-11-29) | work | `work` | Her class's concert went ok, her words | → data/core/journal/2026-11-29.md |
 | 2026-11-27 – 2026-11-29 (told 2026-11-29) | health | `sleep` | Very sleepy and a bit sick after the concert; slept almost 35 hours, Fri 9 pm to Sun 8 am; said Saturday felt unproductive | → data/core/journal/2026-11-29.md |
+| 2026-11-29 | feeling | `adhd` | Said she thinks she has AuDHD; asked what sensory overload looks like | → data/core/journal/2026-11-29.md |
