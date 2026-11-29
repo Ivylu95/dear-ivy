@@ -128,10 +128,10 @@
       "lastUtc": "2026-11-11T05:10:39.496Z"
     },
     "food-dinner-1853": {
-      "sent": 18,
+      "sent": 19,
       "first": "2026-11-11 18:55",
-      "last": "2026-11-28 18:55",
-      "lastUtc": "2026-11-28T10:55:01.555Z"
+      "last": "2026-11-29 18:55",
+      "lastUtc": "2026-11-29T10:55:45.437Z"
     },
     "poster-start": {
       "sent": 1,
@@ -402,6 +402,12 @@
       "first": "2026-11-28 10:55",
       "last": "2026-11-28 10:55",
       "lastUtc": "2026-11-28T02:55:01.578Z"
+    },
+    "iras-sun-pm": {
+      "sent": 1,
+      "first": "2026-11-29 18:55",
+      "last": "2026-11-29 18:55",
+      "lastUtc": "2026-11-29T10:55:46.446Z"
     }
   },
   "sent": [
@@ -1331,12 +1337,6 @@
       "text": "Snack time before home\n\n🥚 A bit of protein, like an egg or yogurt\n🍎 And a piece of fruit\n\nDinner is on the light side today, so this helps carry you there."
     },
     {
-      "id": "food-dinner-1853",
-      "at": "2026-11-24 18:55",
-      "utc": "2026-11-24T10:55:47.915Z",
-      "text": "Dinner's in, the whole day is down\nNice swap to tofu and miso tonight 🥢\n\n🍽️ ██████████ 164% · ~1,963 of 1,200 kcal\n🍫 Protein bar still to confirm, 230\n~ some of today is estimated\n\nNothing more is needed tonight. If the protein bar didn't happen, just tell me and I'll take it off."
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-11-24 20:56",
       "utc": "2026-11-24T12:56:51.871Z",
@@ -1967,6 +1967,18 @@
       "utc": "2026-11-29T10:55:25.851Z",
       "claimed": "cc-routine",
       "due": "2026-11-29 18:53"
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-11-29 18:55",
+      "utc": "2026-11-29T10:55:45.437Z",
+      "text": "Dinner's logged, a good day of it\nPilates done, lunch and dinner both in 💪\n\n🍽️ ████████░░ 83% · ~1,000 of 1,200 kcal, ~200 room\n🧘 Pilates: 100 kcal burned, kept on its own line\n~ some of today is estimated\n\nNo need to eat more tonight. If you get peckish, a cup of unsweetened soy milk or a small plain Greek yogurt fits easily and adds a little protein. Breakfast isn't logged yet, so tell me if you had one."
+    },
+    {
+      "id": "iras-sun-pm",
+      "at": "2026-11-29 18:55",
+      "utc": "2026-11-29T10:55:46.446Z",
+      "text": "IRAS tax: last day is Wed 2 Dec\n\n📅 3 days to go\n🧾 If it isn't paid yet, a quiet Sunday evening is a good time to get it done"
     }
   ]
 }
