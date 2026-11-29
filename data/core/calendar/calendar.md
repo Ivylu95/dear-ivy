@@ -32,7 +32,7 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-11-29 | Pay IRS tax, latest by Sunday; she is paid on Sat 28 Nov | Told 2026-11-25 |
 | 2026-11-27 | MLK concert | From her Google Calendar (told 2026-11-06) |
 | 2026-11-30 | MLK school closure; training at HF | From her Google Calendar |
-| 2026-11-30 – 2026-12-04 | MLK staff retreat | From her Google Calendar |
+| 2026-11-30 – 2026-12-04 | MLK staff retreat | From her Google Calendar; she is not going (told 2026-11-29), so work weekdays as usual |
 | 2026-12-03 | Veena's birthday (yearly in her calendar) | From her Google Calendar |
 | 2026-12-05 17:00 | IMH appointment at Clinic B | From her Google Calendar |
 | 2026-12-14 – 2026-12-15 | MLK annual leave | From her Google Calendar |
