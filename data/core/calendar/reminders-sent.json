@@ -1940,6 +1940,13 @@
       "at": "2026-11-29 08:55",
       "utc": "2026-11-29T00:55:52.365Z",
       "text": "Checking on Saturday\n\nNo WO logged for yesterday. Did you train, or was it a rest day before today's Pilates?"
+    },
+    {
+      "id": "irs-sun",
+      "at": "2026-11-29 10:54",
+      "utc": "2026-11-29T02:54:26.892Z",
+      "held": true,
+      "why": "superseded: last day moved, later reminders cover it"
     }
   ]
 }
