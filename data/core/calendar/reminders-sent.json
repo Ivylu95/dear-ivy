@@ -1979,6 +1979,13 @@
       "at": "2026-11-29 18:55",
       "utc": "2026-11-29T10:55:46.446Z",
       "text": "IRAS tax: last day is Wed 2 Dec\n\n📅 3 days to go\n🧾 If it isn't paid yet, a quiet Sunday evening is a good time to get it done"
+    },
+    {
+      "id": "workout-tonight-nov29",
+      "at": "2026-11-29 19:54",
+      "utc": "2026-11-29T11:54:29.285Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 19:00"
     }
   ]
 }
