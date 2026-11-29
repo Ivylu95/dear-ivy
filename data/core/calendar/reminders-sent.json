@@ -1652,13 +1652,6 @@
       "due": "2026-11-27 20:53"
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-27 21:54",
-      "utc": "2026-11-27T13:54:46.952Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:00"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-11-27 21:54",
       "utc": "2026-11-27T13:54:47.017Z",
@@ -2030,6 +2023,13 @@
       "at": "2026-11-29 21:55",
       "utc": "2026-11-29T13:55:45.170Z",
       "text": "Time to read your books. Even a few pages before bed counts."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-11-29 22:54",
+      "utc": "2026-11-29T14:54:45.817Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 22:00"
     }
   ]
 }
