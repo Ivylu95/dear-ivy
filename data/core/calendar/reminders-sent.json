@@ -62,10 +62,10 @@
       "lastUtc": "2026-11-08T04:54:37.480Z"
     },
     "feedback-sunday": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-11-08 17:54",
-      "last": "2026-11-22 17:55",
-      "lastUtc": "2026-11-22T09:55:25.631Z"
+      "last": "2026-11-29 17:54",
+      "lastUtc": "2026-11-29T09:54:51.661Z"
     },
     "food-dinner": {
       "sent": 1,
@@ -1947,6 +1947,12 @@
       "at": "2026-11-29 12:55",
       "utc": "2026-11-29T04:55:12.430Z",
       "text": "Lunch is in, nice work\nPilates on the cards too 🧘‍♀️\n\n🔥 ▰▰▰▰▰▱▱▱▱▱ 50% of 1,200 kcal\n~600 kcal room for the rest of the day\n🥩 Protein about 22 g so far\n🏃‍♀️ Pilates ~100 burned, kept on its own line\n\nProtein is the gap today. Grilled chicken, fish or tofu with a big plate of veg for dinner is about 400 and adds 30 g or so, with room to spare. If you had breakfast, add it in too 🙂\n\n~ some of today is estimated"
+    },
+    {
+      "id": "feedback-sunday",
+      "at": "2026-11-29 17:54",
+      "utc": "2026-11-29T09:54:51.661Z",
+      "text": "Your feedback list, ready to forward\nTwo new ones this week 🙌\n\n🔗 Don't link chats I've archived\n📱 Luna: short phrases, grouped, gaps, an emoji each\n🏋️ My workouts show with my calories\n😊 An emoji on each Luna point\n📱 Luna in short points, space between\n⏰ Luna at the exact time I pick\n🍽️ Food nudges even with nothing logged\n💬 Keep a setup question going if I change topic\n⏰ Reminders right on the time set\n🗓️ Suggest reminders from my calendar\n🔔 Show my reminders after any change\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations in a small phone table\n⏰ Messages on time, never an hour late\n📨 \"Send it now\" means now\n💾 Saves work the first time\n🌙 Only my own things run in the background\n📱 Phone first: lists, not wide tables\n🙈 No tech talk in my chats\n🔒 Only my own notes get changed\n💬 All feedback to my Any Feedback chat"
     }
   ]
 }
