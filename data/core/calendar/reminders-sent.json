@@ -1951,6 +1951,13 @@
     {
       "id": "feedback-sunday",
       "at": "2026-11-29 17:54",
+      "utc": "2026-11-29T09:54:37.068Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-29 17:00"
+    },
+    {
+      "id": "feedback-sunday",
+      "at": "2026-11-29 17:54",
       "utc": "2026-11-29T09:54:51.661Z",
       "text": "Your feedback list, ready to forward\nTwo new ones this week 🙌\n\n🔗 Don't link chats I've archived\n📱 Luna: short phrases, grouped, gaps, an emoji each\n🏋️ My workouts show with my calories\n😊 An emoji on each Luna point\n📱 Luna in short points, space between\n⏰ Luna at the exact time I pick\n🍽️ Food nudges even with nothing logged\n💬 Keep a setup question going if I change topic\n⏰ Reminders right on the time set\n🗓️ Suggest reminders from my calendar\n🔔 Show my reminders after any change\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations in a small phone table\n⏰ Messages on time, never an hour late\n📨 \"Send it now\" means now\n💾 Saves work the first time\n🌙 Only my own things run in the background\n📱 Phone first: lists, not wide tables\n🙈 No tech talk in my chats\n🔒 Only my own notes get changed\n💬 All feedback to my Any Feedback chat"
     }
