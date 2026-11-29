@@ -408,6 +408,12 @@
       "first": "2026-11-29 18:55",
       "last": "2026-11-29 18:55",
       "lastUtc": "2026-11-29T10:55:46.446Z"
+    },
+    "workout-tonight-nov29": {
+      "sent": 1,
+      "first": "2026-11-29 19:54",
+      "last": "2026-11-29 19:54",
+      "lastUtc": "2026-11-29T11:54:40.745Z"
     }
   },
   "sent": [
@@ -1986,6 +1992,12 @@
       "utc": "2026-11-29T11:54:29.285Z",
       "claimed": "cc-routine",
       "due": "2026-11-29 19:00"
+    },
+    {
+      "id": "workout-tonight-nov29",
+      "at": "2026-11-29 19:54",
+      "utc": "2026-11-29T11:54:40.745Z",
+      "text": "Time to move tonight\nA run or a home workout, whichever feels right.\n\nEven 20 minutes counts 💪 Pop it in your log (HCI) after."
     }
   ]
 }
