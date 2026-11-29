@@ -164,10 +164,10 @@
       "lastUtc": "2026-11-12T15:55:07.681Z"
     },
     "food-breakfast-0753": {
-      "sent": 18,
+      "sent": 19,
       "first": "2026-11-12 08:00",
-      "last": "2026-11-29 07:54",
-      "lastUtc": "2026-11-28T23:54:39.563Z"
+      "last": "2026-11-30 07:55",
+      "lastUtc": "2026-11-29T23:55:32.114Z"
     },
     "cancel-classpass": {
       "sent": 1,
@@ -1349,12 +1349,6 @@
       "text": "Snack time before home\n\n🥚 A bit of protein, like an egg or yogurt\n🍎 And a piece of fruit\n\nDinner is on the light side today, so this helps carry you there."
     },
     {
-      "id": "food-breakfast-0753",
-      "at": "2026-11-25 07:54",
-      "utc": "2026-11-24T23:54:58.102Z",
-      "text": "Wednesday bfk, halfway through the week\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour oatmeal with an HM matcha latte is about 290, warm and filling, with lots of room left for the day."
-    },
-    {
       "id": "workout-catchup-cal",
       "at": "2026-11-25 08:55",
       "utc": "2026-11-25T00:55:41.448Z",
@@ -2030,6 +2024,12 @@
       "utc": "2026-11-29T23:54:50.474Z",
       "claimed": "cc-routine",
       "due": "2026-11-30 07:53"
+    },
+    {
+      "id": "food-breakfast-0753",
+      "at": "2026-11-30 07:55",
+      "utc": "2026-11-29T23:55:32.114Z",
+      "text": "Monday bfk, back into the week\nNothing logged yet today\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nAn HM matcha latte with two boiled eggs is about 290, with good protein to carry you through to lunch."
     }
   ]
 }
