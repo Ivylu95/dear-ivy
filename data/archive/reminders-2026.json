@@ -659,6 +659,13 @@
       "text": "Pay your IRS tax: use your break",
       "at": "2026-11-27 13:53",
       "set": "2026-11-25 09:00"
+    },
+    {
+      "id": "irs-sat",
+      "emoji": "💰",
+      "text": "Payday: pay your IRS tax today",
+      "at": "2026-11-28 10:53",
+      "set": "2026-11-25 09:00"
     }
   ]
 }
