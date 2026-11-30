@@ -1363,13 +1363,6 @@
     {
       "id": "food-breakfast-0753",
       "at": "2026-11-26 07:54",
-      "utc": "2026-11-25T23:54:10.014Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-26 07:53"
-    },
-    {
-      "id": "food-breakfast-0753",
-      "at": "2026-11-26 07:54",
       "utc": "2026-11-25T23:54:34.801Z",
       "text": "Thursday bfk, nearly the weekend\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nTwo boiled eggs with a banana is about 245, some protein and a bit of sweetness, with plenty of room left for lunch."
     },
@@ -2075,6 +2068,13 @@
       "at": "2026-11-30 23:55",
       "utc": "2026-11-30T15:55:05.931Z",
       "text": "Your week, Monday so far\nA fresh week, and the HIIT is in 💪\n\n🍽️ Mon: in ~970 · out 200 · ~430 under\n⚖️ Week so far: in ~970 · out 200\n\n~ some of this is estimated, and dinner isn't in yet"
+    },
+    {
+      "id": "food-breakfast-0753",
+      "at": "2026-12-01 07:54",
+      "utc": "2026-11-30T23:54:52.067Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 07:53"
     }
   ]
 }
