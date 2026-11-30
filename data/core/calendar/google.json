@@ -1,5 +1,69 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": null,
-  "events": []
+  "synced_at": "2026-11-30T00:56:07.050Z",
+  "events": [
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "all_day": true,
+      "title": "MLK staff retreat",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-01",
+      "all_day": true,
+      "title": "Meet Robin?",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-01",
+      "all_day": true,
+      "title": "MLK School closure",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "all_day": true,
+      "title": "Meet Lionel?",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "all_day": true,
+      "title": "Veena’s birthday",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-03T19:00:00+08:00",
+      "end": "2026-12-03T20:00:00+08:00",
+      "all_day": false,
+      "title": "Dance @7pm DG",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-05T17:00:00+08:00",
+      "end": "2026-12-05T18:00:00+08:00",
+      "all_day": false,
+      "title": "IMH APPT 5pm @Clinic B",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-06T13:00:00+08:00",
+      "end": "2026-12-06T14:00:00+08:00",
+      "all_day": false,
+      "title": "Pick Del from Airport (1:15pm)",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-10T17:00:00+08:00",
+      "end": "2026-12-10T18:00:00+08:00",
+      "all_day": false,
+      "title": "Facial @YS with Jess. Ask for free eye masks.",
+      "calendar": "ivyyypotatopls@gmail.com"
+    }
+  ]
 }
