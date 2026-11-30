@@ -1362,13 +1362,6 @@
     },
     {
       "id": "week-cal-in-out-3",
-      "at": "2026-11-25 23:54",
-      "utc": "2026-11-25T15:54:52.571Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-25 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3",
       "at": "2026-11-25 23:55",
       "utc": "2026-11-25T15:55:15.319Z",
       "text": "Your week, Monday to Wednesday\nToday's still under your 1,200 so far 👏\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out none logged · ~650 over (tofu and miso taken out)\n🍽️ Wed: in ~1,140 · out none logged · ~60 under\n⚖️ Week so far: in ~5,070 · out 180\n\n~ some of this is estimated"
@@ -2075,6 +2068,13 @@
       "at": "2026-11-30 22:55",
       "utc": "2026-11-30T14:55:14.899Z",
       "text": "Kitchen's closed for tonight\nHIIT and a full day done 💪\n\n🌙 No more food till morning.\n☀️ Bfk is the next one."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-11-30 23:54",
+      "utc": "2026-11-30T15:54:41.518Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-30 23:00"
     }
   ]
 }
