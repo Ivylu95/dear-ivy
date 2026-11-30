@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 44,
+      "sent": 45,
       "first": "2026-11-07 20:56",
-      "last": "2026-11-29 22:55",
-      "lastUtc": "2026-11-29T14:55:02.156Z"
+      "last": "2026-11-30 20:55",
+      "lastUtc": "2026-11-30T12:55:50.823Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -128,10 +128,10 @@
       "lastUtc": "2026-11-11T05:10:39.496Z"
     },
     "food-dinner-1853": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-11-11 18:55",
-      "last": "2026-11-29 18:55",
-      "lastUtc": "2026-11-29T10:55:45.437Z"
+      "last": "2026-11-30 20:55",
+      "lastUtc": "2026-11-30T12:55:41.310Z"
     },
     "poster-start": {
       "sent": 1,
@@ -140,16 +140,16 @@
       "lastUtc": "2026-11-11T11:55:52.005Z"
     },
     "antidepressant-2053": {
-      "sent": 19,
-      "first": "2026-11-11 20:57",
-      "last": "2026-11-29 20:55",
-      "lastUtc": "2026-11-29T12:55:48.302Z"
-    },
-    "workout-ask-cal": {
       "sent": 20,
       "first": "2026-11-11 20:57",
-      "last": "2026-11-29 20:55",
-      "lastUtc": "2026-11-29T12:55:49.126Z"
+      "last": "2026-11-30 20:55",
+      "lastUtc": "2026-11-30T12:55:51.812Z"
+    },
+    "workout-ask-cal": {
+      "sent": 21,
+      "first": "2026-11-11 20:57",
+      "last": "2026-11-30 20:55",
+      "lastUtc": "2026-11-30T12:55:52.721Z"
     },
     "week-cal-now-nov11": {
       "sent": 1,
@@ -426,6 +426,12 @@
       "first": "2026-11-30 13:55",
       "last": "2026-11-30 13:55",
       "lastUtc": "2026-11-30T05:55:30.547Z"
+    },
+    "iras-mon-eve": {
+      "sent": 1,
+      "first": "2026-11-30 20:55",
+      "last": "2026-11-30 20:55",
+      "lastUtc": "2026-11-30T12:55:44.052Z"
     }
   },
   "sent": [
@@ -1355,24 +1361,6 @@
       "text": "Snack before you head home\nA filling lunch today 💪\n\n🥛 Some protein, like Greek yogurt or a boiled egg\n🍊 A piece of fruit on the side\n💧 And a glass of water, since none is logged yet\n\nSomething light keeps you steady till dinner."
     },
     {
-      "id": "food-dinner-1853",
-      "at": "2026-11-25 18:56",
-      "utc": "2026-11-25T10:56:07.303Z",
-      "text": "Dinner time, about 60 kcal of room left\nGood protein from the chicken at lunch 🍗\n\n🍽️ █████████░ 95% · ~1,140 of 1,200 kcal eaten\n🍘 Seaweed cracker counted as one, tell me if it was more\n\nOnly a little room tonight, so keep it light: a bowl of clear soup with greens and a few tofu cubes sits gently inside it. Log it here when you've eaten.\n\n~ some of today is estimated"
-    },
-    {
-      "id": "antidepressant-2053",
-      "at": "2026-11-25 21:55",
-      "utc": "2026-11-25T13:55:18.763Z",
-      "text": "Wednesday wind-down\n\n💊 Tonight's meds, before you turn in."
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-25 21:55",
-      "utc": "2026-11-25T13:55:19.594Z",
-      "text": "Midweek movement check\nNo class on the calendar today\n\n🏋️ Did you do any workout or exercises?\n🚶 A walk or the ankle routine counts too.\n📝 Sets and reps, if you noted them."
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-11-25 23:54",
       "utc": "2026-11-25T15:54:52.571Z",
@@ -1584,12 +1572,6 @@
       "utc": "2026-11-27T14:54:56.094Z",
       "claimed": "cc-routine",
       "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-27 22:55",
-      "utc": "2026-11-27T14:55:41.407Z",
-      "text": "Kitchen's shut for the night\nBig concert day done 🎶\n\n🌙 No more food from here.\n💧 Thirsty? Water is fine.\n☀️ Bfk is the next thing to look forward to."
     },
     {
       "id": "antidepressant-2053",
@@ -2063,6 +2045,36 @@
       "utc": "2026-11-30T12:55:25.064Z",
       "claimed": "cc-routine",
       "due": "2026-11-30 19:53"
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:41.310Z",
+      "text": "Dinner check, about 230 kcal of room\nBfk, two snacks and a full hour of HIIT 💪\n\n🍽️ ████████░░ 81% · ~970 of 1,200 kcal eaten\n🏃 HIIT: 200 kcal burned, on its own line\n💧 Water still at 0 today\n~ some of today is estimated\n\nIf it's the tomato pasta tonight, the seafood one sits lighter than bolognese. A small bowl with extra veg fits the room. Already eaten? Send it over and I'll log it."
+    },
+    {
+      "id": "iras-mon-eve",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:44.052Z",
+      "text": "IRAS tax, if it's still open\nTwo days left, last day Wed 2 Dec\n\n🧾 A few minutes tonight would clear it before the week fills up.\n✅ Paid already? Then nothing more to do."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:50.823Z",
+      "text": "Food winds down at 10 tonight\nA busy Monday with HIIT in it 🔥\n\n🌙 Anything else you want tonight, have it before 10.\n💧 No water logged yet, so a glass now is a good one.\n☀️ After that, rest up till bfk."
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:51.812Z",
+      "text": "Monday night meds\n\n💊 Tonight's, before you get into bed."
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:52.721Z",
+      "text": "Your hour of HIIT is in the log 💪\n\n🚶 Any other moving today? A walk or the ankle routine counts.\n📝 Sets and reps too, if you kept any."
     }
   ]
 }
