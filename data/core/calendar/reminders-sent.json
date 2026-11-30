@@ -1309,13 +1309,6 @@
       "text": "Your week, Mon to Sun\nSeven days logged and three HIITs 💪\n\n📅 Mon: in 2,130 · out 0 · balance 2,130 (930 over)\n📅 Tue: in 2,235 · out 200 · balance 2,035 (835 over)\n📅 Wed: in 2,925 · out 0 · balance 2,925 (1,725 over)\n📅 Thu: in 1,635 · out 200 · balance 1,435 (235 over)\n📅 Fri: in 2,115 · out 0 · balance 2,115 (915 over)\n📅 Sat: in 2,650 · out 200 · balance 2,450 (1,250 over)\n📅 Sun so far: in 2,260 · out 0 · balance 2,260 (1,060 over)\n\n🔥 This week: in 15,950 · out 600\n\nNovember, week by week:\n🗓️ 9 to 15 Nov: in 11,365 · out 825 (Mon 9 part-logged, Tue 10 not logged)\n🗓️ 16 to 22 Nov: in 15,950 · out 600\n\n2026, month by month:\n🗓️ Nov: in 27,315 · out 1,425 (your logs start 9 Nov)\n\n~ some of this week is estimated"
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-11-23 08:54",
-      "utc": "2026-11-23T00:54:49.820Z",
-      "held": true,
-      "why": "yesterday's workout on her calendar; logged"
-    },
-    {
       "id": "snack-before-home",
       "at": "2026-11-23 16:54",
       "utc": "2026-11-23T08:54:35.283Z",
@@ -1347,13 +1340,6 @@
       "at": "2026-11-24 16:55",
       "utc": "2026-11-24T08:55:00.887Z",
       "text": "Snack time before home\n\n🥚 A bit of protein, like an egg or yogurt\n🍎 And a piece of fruit\n\nDinner is on the light side today, so this helps carry you there."
-    },
-    {
-      "id": "food-breakfast-0753",
-      "at": "2026-11-25 07:54",
-      "utc": "2026-11-24T23:54:25.536Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-25 07:53"
     },
     {
       "id": "workout-catchup-cal",
@@ -2037,6 +2023,13 @@
       "at": "2026-11-30 07:55",
       "utc": "2026-11-29T23:55:32.114Z",
       "text": "Monday bfk, back into the week\nNothing logged yet today\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nAn HM matcha latte with two boiled eggs is about 290, with good protein to carry you through to lunch."
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-11-30 08:54",
+      "utc": "2026-11-30T00:54:34.117Z",
+      "held": true,
+      "why": "yesterday's workouts already logged"
     }
   ]
 }
