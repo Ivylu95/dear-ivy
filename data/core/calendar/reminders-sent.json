@@ -116,10 +116,10 @@
       "lastUtc": "2026-11-11T00:39:27.353Z"
     },
     "food-lunch-1253": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-11-11 12:59",
-      "last": "2026-11-29 12:55",
-      "lastUtc": "2026-11-29T04:55:12.430Z"
+      "last": "2026-11-30 13:55",
+      "lastUtc": "2026-11-30T05:55:29.560Z"
     },
     "log-now-nov11": {
       "sent": 1,
@@ -420,6 +420,12 @@
       "first": "2026-11-29 21:55",
       "last": "2026-11-29 21:55",
       "lastUtc": "2026-11-29T13:55:45.170Z"
+    },
+    "iras-mon-lunch": {
+      "sent": 1,
+      "first": "2026-11-30 13:55",
+      "last": "2026-11-30 13:55",
+      "lastUtc": "2026-11-30T05:55:30.547Z"
     }
   },
   "sent": [
@@ -1349,12 +1355,6 @@
       "why": "yesterday's workout on her calendar; logged"
     },
     {
-      "id": "food-lunch-1253",
-      "at": "2026-11-25 12:54",
-      "utc": "2026-11-25T04:54:58.575Z",
-      "text": "Salmon and eggs for lunch\nA strong protein pick 🐟\n\n🔥 ▰▰▰▱▱▱▱▱▱▱ 31% of 1,200 kcal\n~830 kcal room before lunch\n🏃‍♀️ No workout logged today\n\nThe salmon and two eggs come to about 390, with nearly 40 g protein. Some broccoli, cucumber or a few cherry tomatoes alongside would bring the fibre today is short on, and still leave about 440 for dinner. Log it once it's eaten 🙂\n\n~ some of today is estimated"
-    },
-    {
       "id": "snack-before-home",
       "at": "2026-11-25 16:54",
       "utc": "2026-11-25T08:54:44.329Z",
@@ -2030,6 +2030,18 @@
       "utc": "2026-11-30T04:54:34.584Z",
       "claimed": "cc-routine",
       "due": "2026-11-30 12:53"
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-11-30 13:55",
+      "utc": "2026-11-30T05:55:29.560Z",
+      "text": "Lunch time, back into the week\nA good start with bfk and your latte ☕\n\n🔥 ▰▰▰▰▰▱▱▱▱▱ 46% of 1,200 kcal\n~650 kcal room left\n🥩 Protein barely logged so far\n🏃‍♀️ No workout logged today\n\nChicken, fish or eggs with a plate of veg is about 400 and brings in 30 g or so of protein. That still leaves room for dinner. Log it once it's eaten 🙂\n\n~ some of today is estimated"
+    },
+    {
+      "id": "iras-mon-lunch",
+      "at": "2026-11-30 13:55",
+      "utc": "2026-11-30T05:55:30.547Z",
+      "text": "Your break is a good time to pay your IRAS tax\nLast day is Wed 2 Dec. If it's already paid, you're all set ✅"
     }
   ]
 }
