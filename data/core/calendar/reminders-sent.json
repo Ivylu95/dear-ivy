@@ -350,10 +350,10 @@
       "lastUtc": "2026-11-30T08:54:53.642Z"
     },
     "week-cal-in-out-3": {
-      "sent": 7,
+      "sent": 8,
       "first": "2026-11-23 23:55",
-      "last": "2026-11-29 23:55",
-      "lastUtc": "2026-11-29T15:55:20.794Z"
+      "last": "2026-11-30 23:55",
+      "lastUtc": "2026-11-30T15:55:05.931Z"
     },
     "irs-thu": {
       "sent": 1,
@@ -1361,12 +1361,6 @@
       "text": "Snack before you head home\nA filling lunch today 💪\n\n🥛 Some protein, like Greek yogurt or a boiled egg\n🍊 A piece of fruit on the side\n💧 And a glass of water, since none is logged yet\n\nSomething light keeps you steady till dinner."
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-25 23:55",
-      "utc": "2026-11-25T15:55:15.319Z",
-      "text": "Your week, Monday to Wednesday\nToday's still under your 1,200 so far 👏\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out none logged · ~650 over (tofu and miso taken out)\n🍽️ Wed: in ~1,140 · out none logged · ~60 under\n⚖️ Week so far: in ~5,070 · out 180\n\n~ some of this is estimated"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-11-26 07:54",
       "utc": "2026-11-25T23:54:10.014Z",
@@ -2075,6 +2069,12 @@
       "utc": "2026-11-30T15:54:41.518Z",
       "claimed": "cc-routine",
       "due": "2026-11-30 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-11-30 23:55",
+      "utc": "2026-11-30T15:55:05.931Z",
+      "text": "Your week, Monday so far\nA fresh week, and the HIIT is in 💪\n\n🍽️ Mon: in ~970 · out 200 · ~430 under\n⚖️ Week so far: in ~970 · out 200\n\n~ some of this is estimated, and dinner isn't in yet"
     }
   ]
 }
