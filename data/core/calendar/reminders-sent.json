@@ -1553,30 +1553,9 @@
     },
     {
       "id": "food-dinner-1853",
-      "at": "2026-11-27 18:54",
-      "utc": "2026-11-27T10:54:36.047Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 18:53"
-    },
-    {
-      "id": "food-dinner-1853",
       "at": "2026-11-27 18:55",
       "utc": "2026-11-27T10:55:05.468Z",
       "text": "Dinner time, nothing logged yet today\n\n🔥 Your 1,200 kcal budget is all still open\n🍽️ Anything from earlier counts, just send it over\n\nA bowl of tofu and veg soup with a small scoop of rice is an easy, warm plate tonight, with good protein. Log it here once you've eaten."
-    },
-    {
-      "id": "antidepressant-2053",
-      "at": "2026-11-27 20:54",
-      "utc": "2026-11-27T12:54:42.960Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-27 20:54",
-      "utc": "2026-11-27T12:54:43.023Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
     },
     {
       "id": "antidepressant-2053",
@@ -1591,13 +1570,6 @@
       "utc": "2026-11-27T13:54:47.078Z",
       "claimed": "cc-routine",
       "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-27 22:54",
-      "utc": "2026-11-27T14:54:55.960Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 22:00"
     },
     {
       "id": "antidepressant-2053",
@@ -2054,6 +2026,41 @@
       "id": "iras-mon-eve",
       "at": "2026-11-30 19:54",
       "utc": "2026-11-30T11:54:41.665Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-30 19:53"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:24.832Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-30 20:00"
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:24.892Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-30 18:53"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:24.950Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-30 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:25.010Z",
+      "claimed": "cc-routine",
+      "due": "2026-11-30 20:53"
+    },
+    {
+      "id": "iras-mon-eve",
+      "at": "2026-11-30 20:55",
+      "utc": "2026-11-30T12:55:25.064Z",
       "claimed": "cc-routine",
       "due": "2026-11-30 19:53"
     }
