@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-18T03:55:33.591Z"
     },
     "morning-update-3": {
-      "sent": 6,
+      "sent": 7,
       "first": "2026-11-24 09:56",
-      "last": "2026-11-29 08:56",
-      "lastUtc": "2026-11-29T00:56:41.744Z"
+      "last": "2026-11-30 08:57",
+      "lastUtc": "2026-11-30T00:57:02.616Z"
     }
   },
   "sent": [
@@ -170,12 +170,6 @@
     },
     {
       "id": "morning-update-3",
-      "at": "2026-11-25 08:55",
-      "utc": "2026-11-25T00:55:51.210Z",
-      "text": "Good morning, Wed 25 Nov 🌤️\n\n📅 Today\n🎂 A friend's birthday\n🧘 No workout booked\n\n🗓️ Coming up\n🎶 Fri: concert, two days away\n🍽️ Sat evening: dinner, three days away\n\n⏰ Reminders today\n🍱 Food nudges 12:53 and 6:53pm\n🍎 4:30pm: protein and fruit, then home\n🌙 8pm and 10pm: snack cut-off\n🏋️ 8:53pm: today's training, bedtime one\n⚖️ 11pm: your week so far\n\nWant changes? Tap below 👇\n\nHow did you sleep, and is your body rested?"
-    },
-    {
-      "id": "morning-update-3",
       "at": "2026-11-26 08:55",
       "utc": "2026-11-26T00:55:50.293Z",
       "text": "Good morning, Thu 26 Nov 🌞\nHIIT done at 6, nice 💪\n\n📅 Today\nNothing else on\n\n🗓️ Coming up\n🎶 Tomorrow: concert, all day\n\n⏰ Reminders today\n🍽️ Meal and snack pings, as usual\n🧾 1:53pm: pay tax, on break\n🥡 4:53 to 5:40: lunchbox home\n🏋️ 8:53pm: training, bedtime one\n⚖️ 11pm: week in and out\n\nAny tweaks? Just reply in the chat.\n\nSleep okay, and how's the body after HIIT?"
@@ -197,6 +191,12 @@
       "at": "2026-11-29 08:56",
       "utc": "2026-11-29T00:56:41.744Z",
       "text": "Good morning, Sun 29 Nov 🧘\n\n📅 Today\n🧘 Pilates at 9, Star Vista\n📍 10:30: your appointment\n\n🗓️ Coming up\n🏫 Tomorrow: retreat week starts\n🎂 Thu 3: a friend's birthday\n\n⏰ Reminders today\n🧾 10:53: tax, last day\n🍱 Lunch 12:53, dinner 6:53, sn after\n📤 5pm: feedback to send\n🏋️ 8:53pm: today's WO ask\n📊 9:53pm: your week's workouts\n⚖️ 11pm: week in and out\n\nNeed a tweak? Tap the link.\n\nHow did you sleep last night?"
+    },
+    {
+      "id": "morning-update-3",
+      "at": "2026-11-30 08:57",
+      "utc": "2026-11-30T00:57:02.616Z",
+      "text": "Good morning, Mon 30 Nov 🌤️\nPilates and a 5 km run yesterday 💪\n\n📅 Today\n🏫 School closed, training at HF\n👋 Maybe a meetup\n\n🗓️ Coming up\n👋 Wed: maybe another meetup\n💃 Thu 7pm: dance\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n🧾 IRAS tax 1:53, 7:53 (due Wed)\n🌙 No sn after 10\n🏋️ 8:53pm: what WO today?\n📊 11pm: your week's tally\n\nWant a change? Link below.\n\nFeeling less sick today, and slept well?"
     }
   ]
 }
