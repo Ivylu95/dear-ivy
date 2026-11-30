@@ -128,10 +128,10 @@
       "lastUtc": "2026-11-11T05:10:39.496Z"
     },
     "food-dinner-1853": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-11-11 18:55",
-      "last": "2026-11-29 18:55",
-      "lastUtc": "2026-11-29T10:55:45.437Z"
+      "last": "2026-11-30 18:55",
+      "lastUtc": "2026-11-30T10:55:16.997Z"
     },
     "poster-start": {
       "sent": 1,
@@ -1362,12 +1362,6 @@
       "due": "2026-11-25 18:53"
     },
     {
-      "id": "food-dinner-1853",
-      "at": "2026-11-25 18:56",
-      "utc": "2026-11-25T10:56:07.303Z",
-      "text": "Dinner time, about 60 kcal of room left\nGood protein from the chicken at lunch 🍗\n\n🍽️ █████████░ 95% · ~1,140 of 1,200 kcal eaten\n🍘 Seaweed cracker counted as one, tell me if it was more\n\nOnly a little room tonight, so keep it light: a bowl of clear soup with greens and a few tofu cubes sits gently inside it. Log it here when you've eaten.\n\n~ some of today is estimated"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-11-25 21:55",
       "utc": "2026-11-25T13:55:18.763Z",
@@ -2049,6 +2043,12 @@
       "at": "2026-11-30 16:54",
       "utc": "2026-11-30T08:54:53.642Z",
       "text": "Snack before you head home\nNice work on the HIIT today 🔥\n\n🥛 Protein's the light one today, so yogurt or a boiled egg\n🍎 A piece of fruit alongside\n💧 And some water, none logged yet\n\nThat carries you nicely to the pasta tonight."
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-11-30 18:55",
+      "utc": "2026-11-30T10:55:16.997Z",
+      "text": "Dinner time, about 430 kcal of room\nHIIT done, a full hour of it 💪\n\n🔥 ▰▰▰▰▰▰▱▱▱▱ 64% · ~770 net of 1,200 kcal, ~430 room\n🏃 The HIIT took 200 off what you ate\n~ some of today is estimated\n\nThe tomato pasta you had in mind fits. Seafood gives you more protein than bolognese for the same room, and a smaller twirl of pasta with extra veg keeps it comfy. Log it here once you've eaten."
     }
   ]
 }
