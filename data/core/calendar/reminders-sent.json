@@ -128,10 +128,10 @@
       "lastUtc": "2026-11-11T05:10:39.496Z"
     },
     "food-dinner-1853": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-11-11 18:55",
-      "last": "2026-11-29 18:55",
-      "lastUtc": "2026-11-29T10:55:45.437Z"
+      "last": "2026-11-30 19:55",
+      "lastUtc": "2026-11-30T11:55:11.039Z"
     },
     "poster-start": {
       "sent": 1,
@@ -426,6 +426,12 @@
       "first": "2026-11-30 13:55",
       "last": "2026-11-30 13:55",
       "lastUtc": "2026-11-30T05:55:30.547Z"
+    },
+    "iras-mon-eve": {
+      "sent": 1,
+      "first": "2026-11-30 19:55",
+      "last": "2026-11-30 19:55",
+      "lastUtc": "2026-11-30T11:55:15.652Z"
     }
   },
   "sent": [
@@ -1355,12 +1361,6 @@
       "text": "Snack before you head home\nA filling lunch today 💪\n\n🥛 Some protein, like Greek yogurt or a boiled egg\n🍊 A piece of fruit on the side\n💧 And a glass of water, since none is logged yet\n\nSomething light keeps you steady till dinner."
     },
     {
-      "id": "food-dinner-1853",
-      "at": "2026-11-25 18:56",
-      "utc": "2026-11-25T10:56:07.303Z",
-      "text": "Dinner time, about 60 kcal of room left\nGood protein from the chicken at lunch 🍗\n\n🍽️ █████████░ 95% · ~1,140 of 1,200 kcal eaten\n🍘 Seaweed cracker counted as one, tell me if it was more\n\nOnly a little room tonight, so keep it light: a bowl of clear soup with greens and a few tofu cubes sits gently inside it. Log it here when you've eaten.\n\n~ some of today is estimated"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-11-25 21:55",
       "utc": "2026-11-25T13:55:18.763Z",
@@ -2049,6 +2049,18 @@
       "utc": "2026-11-30T10:54:58.288Z",
       "claimed": "cc-routine",
       "due": "2026-11-30 18:53"
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-11-30 19:55",
+      "utc": "2026-11-30T11:55:11.039Z",
+      "text": "Dinner time, about 430 kcal of room\nA full hour of HIIT done 💪\n\n🔥 ▰▰▰▰▰▰▱▱▱▱ 64% · ~770 net of 1,200 kcal\n🏃 HIIT: 200 kcal burned, taken off\n~ some of today is estimated\n\nThe tomato seafood pasta fits nicely: a fist of pasta with prawns or squid, plus some greens on the side. The seafood adds protein, which is light today. Log it here once you've eaten."
+    },
+    {
+      "id": "iras-mon-eve",
+      "at": "2026-11-30 19:55",
+      "utc": "2026-11-30T11:55:15.652Z",
+      "text": "IRAS tax still to pay, due Wed 2 Dec\n\n🧾 A quiet evening is a good time to clear it\n✅ Already done? Then you're all set"
     }
   ]
 }
