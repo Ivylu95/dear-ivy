@@ -680,6 +680,13 @@
       "text": "Pay your IRAS tax",
       "at": "2026-11-29 18:53",
       "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "workout-tonight-nov29",
+      "emoji": "🏃‍♀️",
+      "text": "Run or do a workout this evening",
+      "at": "2026-11-29 19:00",
+      "set": "2026-11-29 12:58"
     }
   ]
 }
