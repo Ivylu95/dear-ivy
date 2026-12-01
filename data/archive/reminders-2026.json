@@ -666,6 +666,13 @@
       "text": "Payday: pay your IRS tax today",
       "at": "2026-11-28 10:53",
       "set": "2026-11-25 09:00"
+    },
+    {
+      "id": "irs-sun",
+      "emoji": "🧾",
+      "text": "Pay your IRS tax: last day",
+      "at": "2026-11-29 10:53",
+      "set": "2026-11-25 09:00"
     }
   ]
 }
