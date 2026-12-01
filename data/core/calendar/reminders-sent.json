@@ -1501,20 +1501,6 @@
     },
     {
       "id": "antidepressant-2053",
-      "at": "2026-11-27 21:54",
-      "utc": "2026-11-27T13:54:47.017Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-27 21:54",
-      "utc": "2026-11-27T13:54:47.078Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "antidepressant-2053",
       "at": "2026-11-27 22:54",
       "utc": "2026-11-27T14:54:56.025Z",
       "claimed": "cc-routine",
@@ -1635,13 +1621,6 @@
       "at": "2026-11-28 20:55",
       "utc": "2026-11-28T12:55:25.102Z",
       "text": "Quick Saturday check\nNo class on the calendar today\n\n🏋️ Did you move at all today?\n🚶 Even a walk or your ankle routine counts.\n📝 Send sets and reps if you have them."
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-28 22:54",
-      "utc": "2026-11-28T14:54:22.494Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-28 22:00"
     },
     {
       "id": "no-snacks-after-10",
@@ -2113,6 +2092,27 @@
       "at": "2026-12-01 19:55",
       "utc": "2026-12-01T11:55:30.887Z",
       "text": "Evening nudge for the IRAS tax\nLast day is Wed 2 Dec\n\n🧾 Paying tonight leaves tomorrow free\n✅ Done already? Then you're all clear"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-01 20:55",
+      "utc": "2026-12-01T12:55:18.342Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-01 20:55",
+      "utc": "2026-12-01T12:55:18.453Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-01 20:55",
+      "utc": "2026-12-01T12:55:18.545Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 20:53"
     }
   ]
 }
