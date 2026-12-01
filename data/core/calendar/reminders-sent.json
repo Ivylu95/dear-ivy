@@ -438,6 +438,12 @@
       "first": "2026-12-01 13:54",
       "last": "2026-12-01 13:54",
       "lastUtc": "2026-12-01T05:54:49.906Z"
+    },
+    "iras-tue-eve": {
+      "sent": 1,
+      "first": "2026-12-01 19:55",
+      "last": "2026-12-01 19:55",
+      "lastUtc": "2026-12-01T11:55:30.887Z"
     }
   },
   "sent": [
@@ -2101,6 +2107,12 @@
       "utc": "2026-12-01T11:55:10.864Z",
       "claimed": "cc-routine",
       "due": "2026-12-01 19:53"
+    },
+    {
+      "id": "iras-tue-eve",
+      "at": "2026-12-01 19:55",
+      "utc": "2026-12-01T11:55:30.887Z",
+      "text": "Evening nudge for the IRAS tax\nLast day is Wed 2 Dec\n\n🧾 Paying tonight leaves tomorrow free\n✅ Done already? Then you're all clear"
     }
   ]
 }
