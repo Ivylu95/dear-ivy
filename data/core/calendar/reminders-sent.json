@@ -1606,13 +1606,6 @@
     },
     {
       "id": "food-lunch-1253",
-      "at": "2026-11-28 13:54",
-      "utc": "2026-11-28T05:54:57.922Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-28 12:53"
-    },
-    {
-      "id": "food-lunch-1253",
       "at": "2026-11-28 14:54",
       "utc": "2026-11-28T06:54:56.792Z",
       "claimed": "cc-routine",
@@ -2075,6 +2068,13 @@
       "utc": "2026-12-01T00:53:55.068Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-12-01 12:54",
+      "utc": "2026-12-01T04:54:23.697Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 12:53"
     }
   ]
 }
