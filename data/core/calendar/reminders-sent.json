@@ -116,10 +116,10 @@
       "lastUtc": "2026-11-11T00:39:27.353Z"
     },
     "food-lunch-1253": {
-      "sent": 20,
+      "sent": 21,
       "first": "2026-11-11 12:59",
-      "last": "2026-11-30 13:55",
-      "lastUtc": "2026-11-30T05:55:29.560Z"
+      "last": "2026-12-01 12:54",
+      "lastUtc": "2026-12-01T04:54:51.826Z"
     },
     "log-now-nov11": {
       "sent": 1,
@@ -1361,12 +1361,6 @@
       "why": "yesterday's workout already logged"
     },
     {
-      "id": "food-lunch-1253",
-      "at": "2026-11-26 12:55",
-      "utc": "2026-11-26T04:55:14.041Z",
-      "text": "Lunch time, HIIT day\nA light, easy start with your matcha ☕\n\n🔥 ▰▰▱▱▱▱▱▱▱▱ 18% of 1,200 kcal\n~985 kcal room, ~535 once the planned cookie is in\n🏃‍♀️ HIIT still to come, kept on its own line\n\nProtein has been light so far, about 7 g. Chicken, fish or eggs with a big pile of veg comes to about 400 and brings it up, with room left for the cookie later. Pop lunch in the log once it's eaten 🙂\n\n~ some of today is estimated"
-    },
-    {
       "id": "irs-thu",
       "at": "2026-11-26 13:54",
       "utc": "2026-11-26T05:54:39.733Z",
@@ -2075,6 +2069,12 @@
       "utc": "2026-12-01T00:53:55.068Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-12-01 12:54",
+      "utc": "2026-12-01T04:54:51.826Z",
+      "text": "Lunch is in, and a BFT HIIT hour done\nThat class is a big one to have ticked off 💪\n\n🔥 ▰▰▰▰▰▰▰▰▱▱ 80% of 1,200 kcal net\neaten ~1,155 − burned 200, ~245 kcal room\n🥩 Protein about 26 g so far\n\nThe morning ran sweet, so protein is the gap now. A palm of grilled chicken or fish, or two eggs, with a big plate of veg is about 250 and adds 25 g or so. That fits inside the room left for tonight.\n\n~ some of today is estimated"
     }
   ]
 }
