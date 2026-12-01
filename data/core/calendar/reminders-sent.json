@@ -438,6 +438,12 @@
       "first": "2026-12-01 13:54",
       "last": "2026-12-01 13:54",
       "lastUtc": "2026-12-01T05:54:49.906Z"
+    },
+    "iras-tue-eve": {
+      "sent": 1,
+      "first": "2026-12-01 19:55",
+      "last": "2026-12-01 19:55",
+      "lastUtc": "2026-12-01T11:55:30.887Z"
     }
   },
   "sent": [
@@ -2094,6 +2100,12 @@
       "at": "2026-12-01 18:55",
       "utc": "2026-12-01T10:55:05.343Z",
       "text": "Every meal's in, plus an hour of HIIT\nA strong workout today 💪\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ 150% · ~600 kcal over 1,200\n🏃 eaten ~2,003 − burned 200\n~ some of today is estimated\n\nToday's budget is used up, so nothing more is needed tonight. If you get peckish later, a glass of water or a cup of unsweetened tea fits with no calories."
+    },
+    {
+      "id": "iras-tue-eve",
+      "at": "2026-12-01 19:55",
+      "utc": "2026-12-01T11:55:30.887Z",
+      "text": "Evening nudge for the IRAS tax\nLast day is Wed 2 Dec\n\n🧾 Paying tonight leaves tomorrow free\n✅ Done already? Then you're all clear"
     }
   ]
 }
