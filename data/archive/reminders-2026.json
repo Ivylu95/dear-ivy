@@ -687,6 +687,13 @@
       "text": "Run or do a workout this evening",
       "at": "2026-11-29 19:00",
       "set": "2026-11-29 12:58"
+    },
+    {
+      "id": "read-books-nov29",
+      "emoji": "📚",
+      "text": "Read your books",
+      "at": "2026-11-29 21:30",
+      "set": "2026-11-29 12:58"
     }
   ]
 }
