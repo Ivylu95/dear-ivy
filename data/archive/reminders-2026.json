@@ -673,6 +673,13 @@
       "text": "Pay your IRS tax: last day",
       "at": "2026-11-29 10:53",
       "set": "2026-11-25 09:00"
+    },
+    {
+      "id": "iras-sun-pm",
+      "emoji": "🧾",
+      "text": "Pay your IRAS tax",
+      "at": "2026-11-29 18:53",
+      "set": "2026-11-29 10:05"
     }
   ]
 }

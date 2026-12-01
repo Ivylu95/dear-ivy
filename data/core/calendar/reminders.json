@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-01 16:53",
+  "sent_through": "2026-12-01 18:54",
   "send": "routine",
   "reminders": [
     {
@@ -157,13 +157,6 @@
       "text": "Snack time: protein and fruit before you head home",
       "cron": "30 16 * * 1-5",
       "set": "2026-11-21 12:40"
-    },
-    {
-      "id": "iras-sun-pm",
-      "emoji": "🧾",
-      "text": "Pay your IRAS tax",
-      "at": "2026-11-29 18:53",
-      "set": "2026-11-29 10:05"
     },
     {
       "id": "iras-mon-lunch",
