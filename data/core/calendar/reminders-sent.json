@@ -1722,13 +1722,6 @@
       "text": "Time to move tonight\nA run or a home workout, whichever feels right.\n\nEven 20 minutes counts 💪 Pop it in your log (HCI) after."
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-29 20:55",
-      "utc": "2026-11-29T12:55:10.276Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-29 20:00"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-11-29 20:55",
       "utc": "2026-11-29T12:55:10.328Z",
@@ -2113,6 +2106,13 @@
       "at": "2026-12-01 20:55",
       "utc": "2026-12-01T12:55:53.381Z",
       "text": "Today's BFT HIIT is already in the log 💪\n\n🚶 Anything else today, like a walk or the ankle routine?\n📝 Add sets and reps if you have them."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-01 22:54",
+      "utc": "2026-12-01T14:54:20.931Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 22:00"
     }
   ]
 }
