@@ -2085,6 +2085,13 @@
     {
       "id": "iras-tue-lunch",
       "at": "2026-12-01 13:54",
+      "utc": "2026-12-01T05:54:33.732Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 13:53"
+    },
+    {
+      "id": "iras-tue-lunch",
+      "at": "2026-12-01 13:54",
       "utc": "2026-12-01T05:54:49.906Z",
       "text": "IRAS tax: tomorrow is the last day\n\nYour lunch break is a good gap to pay it. A few minutes, then it's off your mind."
     }
