@@ -40,3 +40,4 @@ Check-in morning-update-3, asked 2026-11-26 08:58: Sleep okay, and how's the bod
 Check-in morning-update-3 (2026-11-27 09:05): Slept okay before the big day, body feeling good?
 Check-in morning-update-3 (2026-11-28 10:56): Sleep okay after the concert?
 Check-in morning-update-3 (2026-11-30 08:57): Feeling less sick today, and slept well?
+Check-in morning-update-3 (2026-12-01 08:56): Is the IRAS tax paid yet?
