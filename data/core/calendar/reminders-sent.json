@@ -1534,13 +1534,6 @@
     },
     {
       "id": "food-lunch-1253",
-      "at": "2026-11-28 14:54",
-      "utc": "2026-11-28T06:54:56.792Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-28 12:53"
-    },
-    {
-      "id": "food-lunch-1253",
       "at": "2026-11-28 14:55",
       "utc": "2026-11-28T06:55:31.099Z",
       "text": "Lunch is in, nice and logged\nBread, cookie and pear tea all down 🍐\n\n🔥 ▰▰▰▰▰▰▱▱▱▱ 60% of 1,200 kcal\n~480 kcal room left\n🥩 Protein low so far, about 15 g\n🏃‍♀️ No workout logged today\n\nFor dinner, eggs, chicken or fish with veg is about 350 and lifts the protein. That still leaves a little room for a snack 🙂\n\n~ some of today is estimated"
@@ -2126,6 +2119,13 @@
       "at": "2026-12-02 08:55",
       "utc": "2026-12-02T00:55:51.548Z",
       "text": "Today's the last day for your IRAS tax\n\n🧾 Pay it today, Wed 2 Dec\n⏰ More nudges at 1:53 and 7:53\n\nAlready paid? Then you're all set."
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-12-02 12:54",
+      "utc": "2026-12-02T04:54:44.538Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-02 12:53"
     },
     {
       "id": "food-lunch-1253",
