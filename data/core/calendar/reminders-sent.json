@@ -128,10 +128,10 @@
       "lastUtc": "2026-11-11T05:10:39.496Z"
     },
     "food-dinner-1853": {
-      "sent": 21,
+      "sent": 22,
       "first": "2026-11-11 18:55",
-      "last": "2026-12-01 18:55",
-      "lastUtc": "2026-12-01T10:55:05.343Z"
+      "last": "2026-12-02 18:54",
+      "lastUtc": "2026-12-02T10:54:46.540Z"
     },
     "poster-start": {
       "sent": 1,
@@ -1442,12 +1442,6 @@
       "text": "Quick snack before home\n\n🧀 Something with protein, a cheese stick or some yogurt\n🍇 A handful of fruit too\n\nA small bite now makes the evening easier."
     },
     {
-      "id": "food-dinner-1853",
-      "at": "2026-11-27 18:55",
-      "utc": "2026-11-27T10:55:05.468Z",
-      "text": "Dinner time, nothing logged yet today\n\n🔥 Your 1,200 kcal budget is all still open\n🍽️ Anything from earlier counts, just send it over\n\nA bowl of tofu and veg soup with a small scoop of rice is an easy, warm plate tonight, with good protein. Log it here once you've eaten."
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-11-27 22:54",
       "utc": "2026-11-27T14:54:56.025Z",
@@ -2151,6 +2145,12 @@
       "at": "2026-12-02 16:54",
       "utc": "2026-12-02T08:54:59.635Z",
       "text": "A bite before the ride home\nLunch was a proper plate 🍳\n\n🔥 ▓▓▓▓░░░░░░ 41%, about 710 kcal of room left\n~ some of today is estimated\n\n🍓 Berries with a small pot of Greek yogurt would do nicely, light and steadying till dinner."
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-12-02 18:54",
+      "utc": "2026-12-02T10:54:46.540Z",
+      "text": "Dinner time, about 710 kcal of room\nLunch is in, a good spread ✍️\n\n🍽️ ▰▰▰▰▱▱▱▱▱▱ 41% · ~490 of 1,200 kcal\n🏃 Cardio U was on this morning, send it if it happened\n💧 Water still at 0\n~ some of today is estimated\n\nThere's room for a proper plate tonight: chicken or fish, plenty of veg and a bowl of rice. Had a breakfast too? Add it in with dinner."
     }
   ]
 }
