@@ -1448,20 +1448,6 @@
       "text": "Quick snack before home\n\n🧀 Something with protein, a cheese stick or some yogurt\n🍇 A handful of fruit too\n\nA small bite now makes the evening easier."
     },
     {
-      "id": "antidepressant-2053",
-      "at": "2026-11-27 22:54",
-      "utc": "2026-11-27T14:54:56.025Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-27 22:54",
-      "utc": "2026-11-27T14:54:56.094Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-11-27 23:54",
       "utc": "2026-11-27T15:54:54.354Z",
@@ -1708,13 +1694,6 @@
       "text": "Time to read your books. Even a few pages before bed counts."
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-29 22:54",
-      "utc": "2026-11-29T14:54:45.817Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-29 22:00"
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-11-29 23:55",
       "utc": "2026-11-29T15:55:08.898Z",
@@ -1813,13 +1792,6 @@
       "utc": "2026-11-30T11:54:41.665Z",
       "claimed": "cc-routine",
       "due": "2026-11-30 19:53"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-30 20:55",
-      "utc": "2026-11-30T12:55:24.832Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-30 20:00"
     },
     {
       "id": "food-dinner-1853",
@@ -2191,6 +2163,13 @@
       "at": "2026-12-02 20:55",
       "utc": "2026-12-02T12:55:38.388Z",
       "text": "Three workouts in the log today 💪\nSpin, BFT HIIT and some bouldering\n\n🧗 Roughly how long did you boulder? Then I can count it.\n🚶 Anything else, like a walk or the ankle routine?"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-02 22:54",
+      "utc": "2026-12-02T14:54:57.983Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-02 22:00"
     }
   ]
 }
