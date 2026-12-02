@@ -1449,20 +1449,6 @@
     },
     {
       "id": "antidepressant-2053",
-      "at": "2026-11-27 22:54",
-      "utc": "2026-11-27T14:54:56.025Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-27 22:54",
-      "utc": "2026-11-27T14:54:56.094Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 20:53"
-    },
-    {
-      "id": "antidepressant-2053",
       "at": "2026-11-27 22:55",
       "utc": "2026-11-27T14:55:42.434Z",
       "text": "Friday night meds\n\n💊 Take tonight's before you head to sleep."
@@ -1718,13 +1704,6 @@
       "at": "2026-11-29 21:55",
       "utc": "2026-11-29T13:55:45.170Z",
       "text": "Time to read your books. Even a few pages before bed counts."
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-29 22:54",
-      "utc": "2026-11-29T14:54:45.817Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-29 22:00"
     },
     {
       "id": "no-snacks-after-10",
@@ -2170,6 +2149,27 @@
       "at": "2026-12-02 19:55",
       "utc": "2026-12-02T11:55:34.234Z",
       "text": "Tonight's the last chance for your IRAS tax\n\n🧾 Pay it before midnight\n✅ Already sorted? Ignore this one"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-02 20:55",
+      "utc": "2026-12-02T12:55:09.834Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-02 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-02 20:55",
+      "utc": "2026-12-02T12:55:09.892Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-02 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-02 20:55",
+      "utc": "2026-12-02T12:55:09.953Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-02 20:53"
     }
   ]
 }
