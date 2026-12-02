@@ -450,6 +450,12 @@
       "first": "2026-12-02 08:55",
       "last": "2026-12-02 08:55",
       "lastUtc": "2026-12-02T00:55:51.548Z"
+    },
+    "iras-wed-lunch": {
+      "sent": 1,
+      "first": "2026-12-02 13:54",
+      "last": "2026-12-02 13:54",
+      "lastUtc": "2026-12-02T05:54:47.904Z"
     }
   },
   "sent": [
@@ -2139,6 +2145,12 @@
       "utc": "2026-12-02T05:54:33.903Z",
       "claimed": "cc-routine",
       "due": "2026-12-02 13:53"
+    },
+    {
+      "id": "iras-wed-lunch",
+      "at": "2026-12-02 13:54",
+      "utc": "2026-12-02T05:54:47.904Z",
+      "text": "Last day for your IRAS tax\n\n🧾 Your lunch break is a good window to pay it\n⏰ One more nudge at 7:53 tonight\n\nPaid already? Then you're done."
     }
   ]
 }

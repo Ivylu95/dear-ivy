@@ -694,6 +694,13 @@
       "text": "Read your books",
       "at": "2026-11-29 21:30",
       "set": "2026-11-29 12:58"
+    },
+    {
+      "id": "iras-mon-lunch",
+      "emoji": "🧾",
+      "text": "Pay your IRAS tax: use your break",
+      "at": "2026-11-30 13:53",
+      "set": "2026-11-29 10:05"
     }
   ]
 }
