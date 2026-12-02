@@ -1448,20 +1448,6 @@
       "text": "Quick snack before home\n\n🧀 Something with protein, a cheese stick or some yogurt\n🍇 A handful of fruit too\n\nA small bite now makes the evening easier."
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-27 23:54",
-      "utc": "2026-11-27T15:54:54.354Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 23:00"
-    },
-    {
-      "id": "food-breakfast-0753",
-      "at": "2026-11-28 07:54",
-      "utc": "2026-11-27T23:54:58.078Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-28 07:53"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-11-28 07:55",
       "utc": "2026-11-27T23:55:24.085Z",
@@ -2177,6 +2163,13 @@
       "at": "2026-12-02 23:55",
       "utc": "2026-12-02T15:55:29.677Z",
       "text": "Your week, Monday to Wednesday\nSpin, HIIT and bouldering today, a big one 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,340 · out 480 · ~340 under\n⚖️ Week so far: in ~5,710 · out 880\n\n~ some of this is estimated, and today's breakfast isn't in"
+    },
+    {
+      "id": "food-breakfast-0753",
+      "at": "2026-12-03 07:54",
+      "utc": "2026-12-02T23:54:59.784Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 07:53"
     }
   ]
 }
