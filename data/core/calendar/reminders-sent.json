@@ -1346,13 +1346,6 @@
     },
     {
       "id": "snack-before-home",
-      "at": "2026-11-25 16:54",
-      "utc": "2026-11-25T08:54:44.329Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-25 16:30"
-    },
-    {
-      "id": "snack-before-home",
       "at": "2026-11-25 16:55",
       "utc": "2026-11-25T08:55:16.161Z",
       "text": "Snack before you head home\nA filling lunch today 💪\n\n🥛 Some protein, like Greek yogurt or a boiled egg\n🍊 A piece of fruit on the side\n💧 And a glass of water, since none is logged yet\n\nSomething light keeps you steady till dinner."
@@ -2151,6 +2144,13 @@
       "at": "2026-12-02 13:54",
       "utc": "2026-12-02T05:54:47.904Z",
       "text": "Last day for your IRAS tax\n\n🧾 Your lunch break is a good window to pay it\n⏰ One more nudge at 7:53 tonight\n\nPaid already? Then you're done."
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-02 16:54",
+      "utc": "2026-12-02T08:54:34.273Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-02 16:30"
     }
   ]
 }
