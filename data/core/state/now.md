@@ -29,3 +29,11 @@ _Appointments, dates, anything approaching._
 _What lands badly, what she's asked you not to push on, what's raw at the moment._
 
 -
+
+## Next session opens with
+
+Check-in morning-update-3 (2026-12-02 08:57): How did you sleep, and how are your legs?
+Check-in afternoon (2026-11-18 16:56): How about two glasses before 6, then tell me?
+Check-in morning-update-2 (2026-11-23 08:58): How did you sleep, and how does your body feel after Pilates?
+Check-in midday (2026-11-10 12:55): How many glasses have you got in since you woke up?
+Check-in midday-1153 (2026-11-18 11:56): Can you finish a glass with lunch before the poster?
