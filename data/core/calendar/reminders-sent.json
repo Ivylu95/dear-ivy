@@ -456,6 +456,12 @@
       "first": "2026-12-02 13:54",
       "last": "2026-12-02 13:54",
       "lastUtc": "2026-12-02T05:54:47.904Z"
+    },
+    "iras-wed-last": {
+      "sent": 1,
+      "first": "2026-12-02 19:55",
+      "last": "2026-12-02 19:55",
+      "lastUtc": "2026-12-02T11:55:34.234Z"
     }
   },
   "sent": [
@@ -2151,6 +2157,12 @@
       "at": "2026-12-02 18:54",
       "utc": "2026-12-02T10:54:46.540Z",
       "text": "Dinner time, about 710 kcal of room\nLunch is in, a good spread ✍️\n\n🍽️ ▰▰▰▰▱▱▱▱▱▱ 41% · ~490 of 1,200 kcal\n🏃 Cardio U was on this morning, send it if it happened\n💧 Water still at 0\n~ some of today is estimated\n\nThere's room for a proper plate tonight: chicken or fish, plenty of veg and a bowl of rice. Had a breakfast too? Add it in with dinner."
+    },
+    {
+      "id": "iras-wed-last",
+      "at": "2026-12-02 19:55",
+      "utc": "2026-12-02T11:55:34.234Z",
+      "text": "Tonight's the last chance for your IRAS tax\n\n🧾 Pay it before midnight\n✅ Already sorted? Ignore this one"
     }
   ]
 }
