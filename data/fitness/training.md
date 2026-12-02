@@ -57,6 +57,9 @@ her words, blank when not said._
 - 2026-11-12 (Thu, told 7:14 am) · Cardio and strength at BFT, 50 min. Her words: *"Log my workout for the day 50 minutes cardio strength training at bft"*
 - 2026-11-13 (Fri, told 9:06 am) · Light training at BFT, mostly stretching; length not given. Her words: *"light training at bft, probably burned only 80-100c bc it's more of stretching?"*
 - 2026-11-14 (Sat, told 2026-11-15) · HIIT strength workout, 1 hour; 200 kcal burned, her figure. Her words: *"worked out 200 calories out"*, then *"Did a hiit strength work out for an [hour] yesterday"* (voice-typed "out" for "hour")
+- 2026-12-02 (Wed, told 2026-12-02) · Spin, 1 hour; 180 kcal burned, her spin figure. Her words: *"I did spin, bft hiit, and bouldered a little today"*
+- 2026-12-02 (Wed, told 2026-12-02) · HIIT at BFT, 1 hour; 200 kcal burned, her cardio figure (same message)
+- 2026-12-02 (Wed, told 2026-12-02) · Bouldering, *"a little"*; length not given, no burn counted (same message)
 - 2026-12-01 (Tue, told 2026-12-01) · HIIT at BFT, 1 hour; 200 kcal burned, her cardio figure. Her words: *"Worked out at bft hiit 1hr"* (read as today's, as Monday's was already logged)
 - 2026-11-30 (Mon, told 2026-11-30) · HIIT, 1 hour; 200 kcal burned, her cardio figure. Her words: *"WO 1 hour hiit"*
 - 2026-11-29 (Sun, told 2026-11-29) · Pilates, 1 hour (her usual length); 100 kcal burned, her Pilates figure. Her words: *"Today add pilates for work out"*
