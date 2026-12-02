@@ -350,10 +350,10 @@
       "lastUtc": "2026-12-02T08:54:59.635Z"
     },
     "week-cal-in-out-3": {
-      "sent": 9,
+      "sent": 10,
       "first": "2026-11-23 23:55",
-      "last": "2026-12-01 23:55",
-      "lastUtc": "2026-12-01T15:55:42.426Z"
+      "last": "2026-12-02 23:55",
+      "lastUtc": "2026-12-02T15:55:29.677Z"
     },
     "irs-thu": {
       "sent": 1,
@@ -1455,12 +1455,6 @@
       "due": "2026-11-27 23:00"
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-27 23:55",
-      "utc": "2026-11-27T15:55:29.548Z",
-      "text": "Your week, Monday to Friday\nThursday's HIIT is in, so that day sits under 💪\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out none logged · ~650 over\n🍽️ Wed: in ~2,230 · out 150 · ~880 over\n🍽️ Thu: in ~1,290 · out 200 · ~110 under\n🍽️ Fri: no food logged today\n⚖️ Monday to now: in ~7,450 · out 530\n\n~ some of this is estimated"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-11-28 07:54",
       "utc": "2026-11-27T23:54:58.078Z",
@@ -2170,6 +2164,12 @@
       "at": "2026-12-02 22:55",
       "utc": "2026-12-02T14:55:17.918Z",
       "text": "That's food done for tonight\nSpin, HIIT and bouldering all in one day 💪\n\n🌙 Nothing more to eat till morning.\n💧 Water's still on 0, so a glass before bed is a nice finish.\n😴 Sleep well, bfk is up next."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-02 23:55",
+      "utc": "2026-12-02T15:55:29.677Z",
+      "text": "Your week, Monday to Wednesday\nSpin, HIIT and bouldering today, a big one 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,340 · out 480 · ~340 under\n⚖️ Week so far: in ~5,710 · out 880\n\n~ some of this is estimated, and today's breakfast isn't in"
     }
   ]
 }
