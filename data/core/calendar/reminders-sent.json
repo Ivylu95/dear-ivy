@@ -1449,13 +1449,6 @@
     },
     {
       "id": "week-cal-in-out-3",
-      "at": "2026-11-27 23:54",
-      "utc": "2026-11-27T15:54:54.354Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3",
       "at": "2026-11-27 23:55",
       "utc": "2026-11-27T15:55:29.548Z",
       "text": "Your week, Monday to Friday\nThursday's HIIT is in, so that day sits under 💪\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out none logged · ~650 over\n🍽️ Wed: in ~2,230 · out 150 · ~880 over\n🍽️ Thu: in ~1,290 · out 200 · ~110 under\n🍽️ Fri: no food logged today\n⚖️ Monday to now: in ~7,450 · out 530\n\n~ some of this is estimated"
@@ -2170,6 +2163,13 @@
       "at": "2026-12-02 22:55",
       "utc": "2026-12-02T14:55:17.918Z",
       "text": "That's food done for tonight\nSpin, HIIT and bouldering all in one day 💪\n\n🌙 Nothing more to eat till morning.\n💧 Water's still on 0, so a glass before bed is a nice finish.\n😴 Sleep well, bfk is up next."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-02 23:55",
+      "utc": "2026-12-02T15:55:08.911Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-02 23:00"
     }
   ]
 }
