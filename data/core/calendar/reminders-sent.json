@@ -456,6 +456,12 @@
       "first": "2026-12-02 13:54",
       "last": "2026-12-02 13:54",
       "lastUtc": "2026-12-02T05:54:47.904Z"
+    },
+    "iras-wed-last": {
+      "sent": 1,
+      "first": "2026-12-02 19:55",
+      "last": "2026-12-02 19:55",
+      "lastUtc": "2026-12-02T11:55:34.234Z"
     }
   },
   "sent": [
@@ -2158,6 +2164,12 @@
       "utc": "2026-12-02T11:55:13.246Z",
       "claimed": "cc-routine",
       "due": "2026-12-02 19:53"
+    },
+    {
+      "id": "iras-wed-last",
+      "at": "2026-12-02 19:55",
+      "utc": "2026-12-02T11:55:34.234Z",
+      "text": "Tonight's the last chance for your IRAS tax\n\n🧾 Pay it before midnight\n✅ Already sorted? Ignore this one"
     }
   ]
 }
