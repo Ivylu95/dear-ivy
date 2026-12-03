@@ -18,6 +18,8 @@
 - Brain stimulation matters a lot to her: *"having my brain stimulated it's very important to me"* (2026-10-05, said about Eugene).
 
 ## Where it stands (newest first)
+- 2026-12-03: Told me she's been talking to and seeing other guys from Hinge while he's away, and made out with one. He has said that if she made out with or saw other guys, he wouldn't want this anymore. Unsure whether to tell him → `data/core/journal/2026-12-03.md`.
+- 2026-11-21 (told 2026-12-03): He asked her to be his girlfriend; she said yes. *"We are currently supposedly exclusive."*
 - 2026-11-29: He is in China, coming back on Sun 6 Dec. She will pick him up at 1 pm (told 2026-11-29).
 - 2026-11-10: Her words: *"I'm seeing del somewhat exclusively rn"*. Whether they've talked about it together: not yet known.
 - 2026-11-07: Starting things with him, after ending things with Eugene. Her words: *"start ng things w Del"*. Exclusive or not: not yet known.
