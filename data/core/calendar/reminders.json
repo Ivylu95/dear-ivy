@@ -208,6 +208,13 @@
         "url": "https://claude.ai/code/session_01LwMBzJowLSHhLcVvr1LV5m",
         "title": "Ivy introduction"
       }
+    },
+    {
+      "id": "pause-starts-dec13",
+      "emoji": "🎯",
+      "text": "Your plan to focus on Del starts today",
+      "at": "2026-12-13 09:00",
+      "set": "2026-12-03 23:30"
     }
   ]
 }
