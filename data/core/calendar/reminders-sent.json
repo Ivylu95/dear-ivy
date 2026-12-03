@@ -1455,13 +1455,6 @@
     },
     {
       "id": "week-cal-in-out-3",
-      "at": "2026-11-28 23:54",
-      "utc": "2026-11-28T15:54:47.646Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-28 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3",
       "at": "2026-11-28 23:55",
       "utc": "2026-11-28T15:55:22.837Z",
       "text": "Your week, Monday to Saturday\nToday's sitting well under your 1,200 👏\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out none logged · ~650 over\n🍽️ Wed: in ~2,230 · out 150 · ~880 over\n🍽️ Thu: in 3,000 · out none · 1,800 over (your total, now in)\n🍽️ Fri: in 3,000 · out none · 1,800 over\n🍽️ Sat: in ~720 · out none logged · ~480 under\n⚖️ Monday to now: in ~12,880 · out 330\n\n~ some of this is estimated"
@@ -2170,6 +2163,13 @@
       "at": "2026-12-03 22:54",
       "utc": "2026-12-03T14:54:51.122Z",
       "text": "Kitchen's closed for tonight\nStrength and dance both done today 💪\n\n🌙 No more food till breakfast.\n💧 No water logged yet, so a glass before bed.\n😴 Rest up, Pilates is Saturday morning."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-03 23:55",
+      "utc": "2026-12-03T15:55:07.338Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 23:00"
     }
   ]
 }
