@@ -4,21 +4,21 @@
   "send": "routine",
   "reminders": [
     {
-      "id": "news-of-the-day",
+      "id": "news-of-the-day-2",
       "emoji": "📰",
-      "text": "News of the day: a short summary of 3 or 4 interesting stories, world and Singapore, each with a little background in simple words, from a fresh web search, with sources",
+      "text": "News of the day: a short summary of a few interesting stories, with a little background in simple words, from a fresh web search, with sources. Cover world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
       "cron": "53 13 * * *",
-      "set": "2026-12-03 22:20"
+      "set": "2026-12-03 22:40"
     },
     {
-      "id": "words-of-the-day",
+      "id": "words-of-the-day-2pm",
       "emoji": "📖",
       "text": "Words and phrases of the day: 3 new big words and 2 new phrases that sound impressive but natural in everyday talk, each with a meaning and an example, none already on her list",
-      "cron": "53 12 * * *",
+      "cron": "53 13 * * *",
       "reads": [
         "data/core/me/words_and_phrases.md"
       ],
-      "set": "2026-12-03 22:00"
+      "set": "2026-12-03 22:40"
     },
     {
       "id": "feedback-sunday",
