@@ -1364,13 +1364,6 @@
       "text": "Pay your IRS tax on your break today\n\n📅 Last day is Sun 29 Nov\n💵 Pay comes in Sat, if you'd rather wait for it"
     },
     {
-      "id": "snack-before-home",
-      "at": "2026-11-26 16:55",
-      "utc": "2026-11-26T08:55:20.703Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-26 16:30"
-    },
-    {
       "id": "lunchbox-1653",
       "at": "2026-11-26 16:55",
       "utc": "2026-11-26T08:55:20.763Z",
@@ -2170,6 +2163,13 @@
       "at": "2026-12-03 12:55",
       "utc": "2026-12-03T04:55:19.230Z",
       "text": "Lunch time, nothing logged yet today\nPump this morning and dance tonight, a busy one 💃\n\n🔥 ▱▱▱▱▱▱▱▱▱▱ 0% of 1,200 kcal, all room for now\n🥩 Protein not started yet\n🏃‍♀️ Pump not logged yet, add it if you went\n\nChicken or fish with rice and a big plate of veg is about 450 and around 30 g of protein, good fuel before dance. If you had bfk, log that too 🙂"
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-03 16:54",
+      "utc": "2026-12-03T08:54:49.521Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 16:30"
     }
   ]
 }
