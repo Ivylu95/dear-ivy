@@ -4,6 +4,13 @@
   "send": "routine",
   "reminders": [
     {
+      "id": "news-of-the-day",
+      "emoji": "📰",
+      "text": "News of the day: a short summary of 3 or 4 interesting stories, world and Singapore, each with a little background in simple words, from a fresh web search, with sources",
+      "cron": "53 13 * * *",
+      "set": "2026-12-03 22:20"
+    },
+    {
       "id": "words-of-the-day",
       "emoji": "📖",
       "text": "Words and phrases of the day: 3 new big words and 2 new phrases that sound impressive but natural in everyday talk, each with a meaning and an example, none already on her list",
