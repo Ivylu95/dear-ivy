@@ -1839,13 +1839,6 @@
       "text": "Evening nudge for the IRAS tax\nLast day is Wed 2 Dec\n\n🧾 Paying tonight leaves tomorrow free\n✅ Done already? Then you're all clear"
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-01 20:55",
-      "utc": "2026-12-01T12:55:18.342Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-01 20:00"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-01 20:55",
       "utc": "2026-12-01T12:55:18.453Z",
@@ -2170,6 +2163,13 @@
       "at": "2026-12-03 20:55",
       "utc": "2026-12-03T12:55:41.884Z",
       "text": "Pump and Dance count for today 💪\nPump this morning, Dance at 7, both on your calendar\n\n🚶 Anything else, like a walk or the ankle routine?\n📝 Sets and reps too, if you kept them."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-03 22:54",
+      "utc": "2026-12-03T14:54:28.731Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 22:00"
     }
   ]
 }
