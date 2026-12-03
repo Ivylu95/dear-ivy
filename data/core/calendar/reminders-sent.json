@@ -1708,13 +1708,6 @@
       "text": "Snack before you head home\nNice work on the HIIT today 🔥\n\n🥛 Protein's the light one today, so yogurt or a boiled egg\n🍎 A piece of fruit alongside\n💧 And some water, none logged yet\n\nThat carries you nicely to the pasta tonight."
     },
     {
-      "id": "food-dinner-1853",
-      "at": "2026-11-30 19:54",
-      "utc": "2026-11-30T11:54:41.602Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-30 18:53"
-    },
-    {
       "id": "iras-mon-eve",
       "at": "2026-11-30 19:54",
       "utc": "2026-11-30T11:54:41.665Z",
@@ -2162,6 +2155,13 @@
       "id": "food-dinner-1853",
       "at": "2026-12-03 18:54",
       "utc": "2026-12-03T10:54:59.521Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 18:53"
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-12-03 19:55",
+      "utc": "2026-12-03T11:55:12.664Z",
       "claimed": "cc-routine",
       "due": "2026-12-03 18:53"
     },

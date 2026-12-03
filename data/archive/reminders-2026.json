@@ -715,6 +715,13 @@
       "text": "Pay your IRAS tax: use your break",
       "at": "2026-12-01 13:53",
       "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-tue-eve",
+      "emoji": "🧾",
+      "text": "Still to pay: IRAS tax",
+      "at": "2026-12-01 19:53",
+      "set": "2026-11-29 10:05"
     }
   ]
 }
