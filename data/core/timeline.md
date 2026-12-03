@@ -71,3 +71,4 @@ _Anything marked `[inferred]` is my reading, not her words._
 | 2026-11-27 – 2026-11-29 (told 2026-11-29) | health | `sleep` | Very sleepy and a bit sick after the concert; slept almost 35 hours, Fri 9 pm to Sun 8 am; said Saturday felt unproductive | → data/core/journal/2026-11-29.md |
 | 2026-11-29 | feeling | `adhd` | Said she thinks she has AuDHD; asked what sensory overload looks like | → data/core/journal/2026-11-29.md |
 | 2026-12-03 | question | `dating` | While Del is away, has been seeing others and made out with one; unsure about him and whether to tell him | → data/core/journal/2026-12-03.md |
+| 2026-12-03 | update | `dating` | Decided to pause seeing others for 3 weeks to a month and focus on Del; his trip is extended to 2 weeks; feels she's missing out over the holidays and her birthday | → data/core/journal/2026-12-03.md |

@@ -18,6 +18,7 @@
 - Brain stimulation matters a lot to her: *"having my brain stimulated it's very important to me"* (2026-10-05, said about Eugene).
 
 ## Where it stands (newest first)
+- 2026-12-03 (later): Decided to stop seeing others for 3 weeks to a month and focus on him once he's back. His trip is now 2 weeks: 1 week holiday in China, 1 week urgent work trip, so his return is later than 6 Dec; new date not yet known. Her words: *"I feel like I'm missing out esp during this holiday period and my birthday.. (26 Dec)"*. → `data/core/journal/2026-12-03.md`.
 - 2026-12-03 (later): *"I think I want Dell a lot. Out of all the people I've spoken to, I think Dell is the one that I click most with."* Still wants to see others too, without him knowing; asked how to avoid him finding out. I said once that I won't help hide it and offered honest routes → `data/core/journal/2026-12-03.md`.
 - 2026-12-03: Told me she's been talking to and seeing other guys from Hinge while he's away, and made out with one. He has said that if she made out with or saw other guys, he wouldn't want this anymore. Unsure whether to tell him → `data/core/journal/2026-12-03.md`.
 - 2026-11-21 (told 2026-12-03): He asked her to be his girlfriend; she said yes. *"We are currently supposedly exclusive."*
