@@ -1552,13 +1552,6 @@
     },
     {
       "id": "food-lunch-1253",
-      "at": "2026-11-29 12:54",
-      "utc": "2026-11-29T04:54:44.993Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-29 12:53"
-    },
-    {
-      "id": "food-lunch-1253",
       "at": "2026-11-29 12:55",
       "utc": "2026-11-29T04:55:12.430Z",
       "text": "Lunch is in, nice work\nPilates on the cards too 🧘‍♀️\n\n🔥 ▰▰▰▰▰▱▱▱▱▱ 50% of 1,200 kcal\n~600 kcal room for the rest of the day\n🥩 Protein about 22 g so far\n🏃‍♀️ Pilates ~100 burned, kept on its own line\n\nProtein is the gap today. Grilled chicken, fish or tofu with a big plate of veg for dinner is about 400 and adds 30 g or so, with room to spare. If you had breakfast, add it in too 🙂\n\n~ some of today is estimated"
@@ -2170,6 +2163,13 @@
       "utc": "2026-12-03T00:54:18.727Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-12-03 12:54",
+      "utc": "2026-12-03T04:54:48.738Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 12:53"
     }
   ]
 }
