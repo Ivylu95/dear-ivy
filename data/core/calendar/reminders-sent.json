@@ -164,10 +164,10 @@
       "lastUtc": "2026-11-12T15:55:07.681Z"
     },
     "food-breakfast-0753": {
-      "sent": 22,
+      "sent": 23,
       "first": "2026-11-12 08:00",
-      "last": "2026-12-03 07:55",
-      "lastUtc": "2026-12-02T23:55:21.657Z"
+      "last": "2026-12-04 07:54",
+      "lastUtc": "2026-12-03T23:54:59.856Z"
     },
     "cancel-classpass": {
       "sent": 1,
@@ -1454,12 +1454,6 @@
       "text": "Payday today – a good day to clear the tax\nNice one getting paid 🙌\n\n💰 Pay the IRS today\n📅 Last day is tomorrow, Sunday"
     },
     {
-      "id": "food-breakfast-0753",
-      "at": "2026-11-29 07:54",
-      "utc": "2026-11-28T23:54:39.563Z",
-      "text": "Sunday bfk, a fresh new week ahead\nMorning 🌤️\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nTwo slices of bread with cheese is about 220, simple and filling, with plenty left for lunch and dinner."
-    },
-    {
       "id": "workout-catchup-cal",
       "at": "2026-11-29 08:55",
       "utc": "2026-11-29T00:55:34.437Z",
@@ -2170,6 +2164,12 @@
       "utc": "2026-12-03T23:54:38.618Z",
       "claimed": "cc-routine",
       "due": "2026-12-04 07:53"
+    },
+    {
+      "id": "food-breakfast-0753",
+      "at": "2026-12-04 07:54",
+      "utc": "2026-12-03T23:54:59.856Z",
+      "text": "Friday bfk, the last stretch of the week\nNothing logged yet today\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour HM matcha latte with a boiled egg is about 230, a bit of protein to start, and it leaves plenty of room for lunch and dinner."
     }
   ]
 }
