@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-18T03:55:33.591Z"
     },
     "morning-update-3": {
-      "sent": 9,
+      "sent": 10,
       "first": "2026-11-24 09:56",
-      "last": "2026-12-02 08:56",
-      "lastUtc": "2026-12-02T00:56:16.115Z"
+      "last": "2026-12-03 09:55",
+      "lastUtc": "2026-12-03T01:55:21.219Z"
     }
   },
   "sent": [
@@ -170,12 +170,6 @@
     },
     {
       "id": "morning-update-3",
-      "at": "2026-11-28 10:56",
-      "utc": "2026-11-28T02:56:40.299Z",
-      "text": "Good morning, Sat 28 Nov 🌤️\nPayday today 🙌\n\n📅 Today\n🍽️ 6pm: dinner out\n\n🗓️ Coming up\n🧘 Tomorrow 9am: Reformer Pilates\n📍 Tomorrow 10:30: your appointment\n\n⏰ Reminders today\n🍱 Lunch 12:53, dinner 6:53\n🏋️ 8:53pm: workout check\n🧾 Tax: last day tomorrow\n\nChange any? Tap below.\n\nSleep okay after the concert?"
-    },
-    {
-      "id": "morning-update-3",
       "at": "2026-11-29 08:56",
       "utc": "2026-11-29T00:56:41.744Z",
       "text": "Good morning, Sun 29 Nov 🧘\n\n📅 Today\n🧘 Pilates at 9, Star Vista\n📍 10:30: your appointment\n\n🗓️ Coming up\n🏫 Tomorrow: retreat week starts\n🎂 Thu 3: a friend's birthday\n\n⏰ Reminders today\n🧾 10:53: tax, last day\n🍱 Lunch 12:53, dinner 6:53, sn after\n📤 5pm: feedback to send\n🏋️ 8:53pm: today's WO ask\n📊 9:53pm: your week's workouts\n⚖️ 11pm: week in and out\n\nNeed a tweak? Tap the link.\n\nHow did you sleep last night?"
@@ -197,6 +191,12 @@
       "at": "2026-12-02 08:56",
       "utc": "2026-12-02T00:56:16.115Z",
       "text": "Good morning, Wed 2 Dec ☀️\nTwo HIIT days in a row 💪\n\n📅 Today\n🏃 Cardio U, 8:20\n🏫 Work as usual\n👋 Maybe a meetup\n\n🗓️ Coming up\n🎂 Tomorrow: a friend's birthday\n💃 Tomorrow 7pm: dance\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n🧾 IRAS last day: 1:53, 7:53\n🌙 Sn close 8, shut 10\n📊 Week tally at 11\n\nSwap any? Tap the link.\n\nHow did you sleep, and how are your legs?"
+    },
+    {
+      "id": "morning-update-3",
+      "at": "2026-12-03 09:55",
+      "utc": "2026-12-03T01:55:21.219Z",
+      "text": "Good morning, Thu 3 Dec 🌤️\nSpin, HIIT and a bit of bouldering 💪\n\n📅 Today\n🏋️ Pump, 8:20\n🎂 A friend's birthday\n💃 7pm: dance\n\n🗓️ Coming up\n📅 Fri: nothing on\n🧘 Sun: Pilates 9, pickup 1pm\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n🌙 Sn close 8, shut 10\n🏋️ 8:53pm: WO check\n📊 Week tally at 11\n\nDifferent times? Tap below.\n\nSlept okay, and how did Pump feel?"
     }
   ]
 }
