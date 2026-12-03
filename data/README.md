@@ -32,6 +32,7 @@ Carried from the old index on 2026-11-06; its last version is `archive/2026-11-0
 | `core/calendar/calendar.md` | What's coming, and hard anniversaries. | 2026-08-30 |
 | `therapy/what_im_working_on.md` | Current clinical focus. | — |
 | `fitness/daily_log.md` | HCI (her name: Health Check In). Daily E · C · M · G she reports, and weekly summaries. | 2026-10-14 |
+| `core/me/words_and_phrases.md` | Words and phrases already sent in her daily 1 pm message, so none repeat. Asked for 2026-12-03. | 2026-12-03 |
 | `core/me/my_topics.md` | Her own readable page: a summary of every topic we've covered. Update when a topic changes. Asked for 2026-10-09. | 2026-10-09 |
 | `core/people/eugene.md` | Eugene — dating since before Oct 2026; kind, good looking, conversation feels shallow to her. | 2026-10-12 |
 | `core/people/del.md` | Del — dating, met once; smart, banters, but short (160 cm). | 2026-10-12 |
