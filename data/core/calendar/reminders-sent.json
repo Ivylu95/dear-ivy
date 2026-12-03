@@ -1455,20 +1455,6 @@
     },
     {
       "id": "antidepressant-2053",
-      "at": "2026-11-28 20:54",
-      "utc": "2026-11-28T12:54:54.092Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-28 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-28 20:54",
-      "utc": "2026-11-28T12:54:54.154Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-28 20:53"
-    },
-    {
-      "id": "antidepressant-2053",
       "at": "2026-11-28 20:55",
       "utc": "2026-11-28T12:55:24.298Z",
       "text": "Saturday wind-down\n\n💊 Tonight's meds, once you start getting ready for bed."
@@ -1765,13 +1751,6 @@
       "at": "2026-11-30 20:55",
       "utc": "2026-11-30T12:55:52.721Z",
       "text": "Your hour of HIIT is in the log 💪\n\n🚶 Any other moving today? A walk or the ankle routine counts.\n📝 Sets and reps too, if you kept any."
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-11-30 22:54",
-      "utc": "2026-11-30T14:54:29.295Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-30 22:00"
     },
     {
       "id": "no-snacks-after-10",
@@ -2170,6 +2149,27 @@
       "at": "2026-12-03 19:55",
       "utc": "2026-12-03T11:55:30.825Z",
       "text": "Dinner's in, all three meals logged\nBfk, lunch and dinner all down ✍️\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ 97% · ~1,160 of 1,200 kcal, ~40 room\n🏋️ Pump this morning and Dance tonight: send them if they happened\n💧 Water still at 0 today\n~ some of today is estimated\n\nNo need to eat more tonight. A big glass of water after Dance is the one thing left for today."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-03 20:55",
+      "utc": "2026-12-03T12:55:20.043Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-03 20:55",
+      "utc": "2026-12-03T12:55:20.135Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-03 20:55",
+      "utc": "2026-12-03T12:55:20.233Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 20:53"
     }
   ]
 }
