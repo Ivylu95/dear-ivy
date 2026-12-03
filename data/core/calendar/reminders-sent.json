@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 51,
+      "sent": 52,
       "first": "2026-11-07 20:56",
-      "last": "2026-12-03 20:55",
-      "lastUtc": "2026-12-03T12:55:39.628Z"
+      "last": "2026-12-03 22:54",
+      "lastUtc": "2026-12-03T14:54:51.122Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -1853,12 +1853,6 @@
       "due": "2026-12-01 20:53"
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-01 20:55",
-      "utc": "2026-12-01T12:55:43.656Z",
-      "text": "Two hours left for food tonight\nHIIT at BFT done today 💪\n\n🌙 Anything else you want, have it before 10.\n💧 Water's on 0 today, so a glass now would be good.\n☀️ After that, rest up for tomorrow."
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-01 20:55",
       "utc": "2026-12-01T12:55:48.376Z",
@@ -2170,6 +2164,12 @@
       "utc": "2026-12-03T14:54:28.731Z",
       "claimed": "cc-routine",
       "due": "2026-12-03 22:00"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-03 22:54",
+      "utc": "2026-12-03T14:54:51.122Z",
+      "text": "Kitchen's closed for tonight\nStrength and dance both done today 💪\n\n🌙 No more food till breakfast.\n💧 No water logged yet, so a glass before bed.\n😴 Rest up, Pilates is Saturday morning."
     }
   ]
 }
