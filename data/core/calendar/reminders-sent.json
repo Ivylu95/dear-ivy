@@ -2168,6 +2168,13 @@
     {
       "id": "week-cal-in-out-3",
       "at": "2026-12-03 23:55",
+      "utc": "2026-12-03T15:55:07.338Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-03 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-03 23:55",
       "utc": "2026-12-03T15:55:27.758Z",
       "text": "Your week, Monday to Thursday\nDance and BFT strength today 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under (supper and rice now in)\n🍽️ Thu: in ~1,660 · out 250 · ~210 over\n⚖️ Week so far: in ~7,570 · out 1,130\n\n~ some of this is estimated"
     }
