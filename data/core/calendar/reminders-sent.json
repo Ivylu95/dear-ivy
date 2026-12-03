@@ -350,10 +350,10 @@
       "lastUtc": "2026-12-03T08:55:14.977Z"
     },
     "week-cal-in-out-3": {
-      "sent": 10,
+      "sent": 11,
       "first": "2026-11-23 23:55",
-      "last": "2026-12-02 23:55",
-      "lastUtc": "2026-12-02T15:55:29.677Z"
+      "last": "2026-12-03 23:55",
+      "lastUtc": "2026-12-03T15:55:27.758Z"
     },
     "irs-thu": {
       "sent": 1,
@@ -1454,12 +1454,6 @@
       "text": "Payday today – a good day to clear the tax\nNice one getting paid 🙌\n\n💰 Pay the IRS today\n📅 Last day is tomorrow, Sunday"
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-28 23:55",
-      "utc": "2026-11-28T15:55:22.837Z",
-      "text": "Your week, Monday to Saturday\nToday's sitting well under your 1,200 👏\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out none logged · ~650 over\n🍽️ Wed: in ~2,230 · out 150 · ~880 over\n🍽️ Thu: in 3,000 · out none · 1,800 over (your total, now in)\n🍽️ Fri: in 3,000 · out none · 1,800 over\n🍽️ Sat: in ~720 · out none logged · ~480 under\n⚖️ Monday to now: in ~12,880 · out 330\n\n~ some of this is estimated"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-11-29 07:54",
       "utc": "2026-11-28T23:54:22.147Z",
@@ -2170,6 +2164,12 @@
       "utc": "2026-12-03T15:55:07.338Z",
       "claimed": "cc-routine",
       "due": "2026-12-03 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-03 23:55",
+      "utc": "2026-12-03T15:55:27.758Z",
+      "text": "Your week, Monday to Thursday\nDance and BFT strength today 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under (supper and rice now in)\n🍽️ Thu: in ~1,660 · out 250 · ~210 over\n⚖️ Week so far: in ~7,570 · out 1,130\n\n~ some of this is estimated"
     }
   ]
 }
