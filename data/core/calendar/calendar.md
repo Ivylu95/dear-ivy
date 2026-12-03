@@ -35,7 +35,9 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-11-30 – 2026-12-04 | MLK staff retreat | From her Google Calendar; she is not going (told 2026-11-29), so work weekdays as usual |
 | 2026-12-03 | Veena's birthday (yearly in her calendar) | From her Google Calendar |
 | 2026-12-05 17:00 | IMH appointment at Clinic B | From her Google Calendar |
-| ~2026-12-13 | Del back from his trip | She said *"He will be back on the 13th I think"* (told 2026-12-03). Moved from 2026-12-06 13:00 airport pickup (1 week holiday + 1 week urgent work trip). Her Google Calendar still shows the old pickup; not changed without her yes → data/core/people/del.md |
+| 2026-12-06 13:00 | Pick Del up at the airport (1:15pm in her Google Calendar); he's back from China | Told 2026-11-29. Corrected 2026-12-03: still on. I had wrongly moved it; she said *"6th still. I'm picking him up then he will be flying off again the next day."* → data/core/people/del.md |
+| 2026-12-07 | Del flies off again (urgent work trip) | Told 2026-12-03 |
+| ~2026-12-13 | Del back from his work trip | She said *"He will be back on the 13th I think"* (told 2026-12-03) → data/core/people/del.md |
 | 2026-12-26 | Her birthday | Told 2026-12-03. Same weekend as the JB trip (26–27 Dec) |
 | 2026-12-14 – 2026-12-15 | MLK annual leave | From her Google Calendar |
 | 2026-12-17 | K2 Camp | From her Google Calendar |
