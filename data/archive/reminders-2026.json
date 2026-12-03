@@ -741,6 +741,14 @@
       ],
       "set": "2026-12-03 22:00",
       "ended": "2026-12-03"
+    },
+    {
+      "id": "news-of-the-day-2",
+      "emoji": "📰",
+      "text": "News of the day: a short summary of a few interesting stories, with a little background in simple words, from a fresh web search, with sources. Cover world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
+      "cron": "53 13 * * *",
+      "set": "2026-12-03 22:40",
+      "ended": "2026-12-03"
     }
   ]
 }

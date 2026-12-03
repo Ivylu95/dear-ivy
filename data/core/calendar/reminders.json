@@ -4,11 +4,11 @@
   "send": "routine",
   "reminders": [
     {
-      "id": "news-of-the-day-2",
+      "id": "news-of-the-day-3",
       "emoji": "📰",
-      "text": "News of the day: a short summary of a few interesting stories, with a little background in simple words, from a fresh web search, with sources. Cover world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
+      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. A little background in simple words, from a fresh web search, with sources. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
       "cron": "53 13 * * *",
-      "set": "2026-12-03 22:40"
+      "set": "2026-12-03 23:00"
     },
     {
       "id": "words-of-the-day-2pm",
