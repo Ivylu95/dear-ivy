@@ -32,6 +32,7 @@ is marked ended, never removed._
 - 2026-11-16, strength: *"Strength be 150 cal? That's about right?"* Strength is 150 for an hour, her figure, now in place of the research lower end. A session with her own figure, such as the 200 she gave for HIIT strength on 2026-11-14, keeps that figure.
 - 2026-11-17: a workout she tells me about before it happens is logged ahead, marked as to be confirmed. Her words: *"Ty, love that you pre logged it"*. If it doesn't happen she tells me, and it comes out.
 - 2026-11-16: how to ask. Her words: *"You can ask me whether this is a strength or cardio workout whenever you find something in my calendar that you are unsure of before logging it. You can also ask me for the time and pacing."* A workout is one hour unless she says otherwise. A run is never assumed: ask distance and time, since it can be 30 minutes, an hour or a half marathon.
+- 2026-12-03: **no water.** Her words: *"Stop logging water. Don't remind or log water in Luna either"*. Water is not logged on any day page from now on (the old "Water: 0 L" line is dropped from new pages), and no reminder, check-in or Luna message asks about it or carries it. If she mentions water, I do not ask for amounts or add it up. Days before this keep what was written.
 
 ## Usual meal times
 
