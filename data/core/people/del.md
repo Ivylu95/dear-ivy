@@ -18,6 +18,8 @@
 - Brain stimulation matters a lot to her: *"having my brain stimulated it's very important to me"* (2026-10-05, said about Eugene).
 
 ## Where it stands (newest first)
+- 2026-12-03 (told 2026-12-04): He raised his voice at her; *"I went v scared and quiet. It almost triggered a shut down."* What it was about, and whether in person or on a call: not yet known.
+- (told 2026-12-04): He has said she *"kept spiraling when there is nothing to spiral about"*; he thinks *"it could be my ADHD brain talking"* → `data/therapy/adhd/to_tell_mwm.md`.
 - 2026-12-04 (told): He noticed her tracing patterns on the blanket while talking to him, in the cozy room → `data/therapy/adhd/to_tell_mwm.md`.
 - 2026-12-03 (later): Decided to stop seeing others for 3 weeks to a month and focus on him once he's back. His trip is now 2 weeks: 1 week holiday in China, 1 week urgent work trip, so the plan is: back 6 Dec (she picks him up), flies off again 7 Dec, back about 13 Dec (*"He will be back on the 13th I think"*). I first read it as one trip back on the 13th and was wrong; corrected the same day. Her words: *"I feel like I'm missing out esp during this holiday period and my birthday.. (26 Dec)"*. → `data/core/journal/2026-12-03.md`.
 - 2026-12-03 (later): *"I think I want Dell a lot. Out of all the people I've spoken to, I think Dell is the one that I click most with."* Still wants to see others too, without him knowing; asked how to avoid him finding out. I said once that I won't help hide it and offered honest routes → `data/core/journal/2026-12-03.md`.

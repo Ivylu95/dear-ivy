@@ -77,3 +77,6 @@ _Anything marked `[inferred]` is my reading, not her words._
 | 2026-12-04 (told 2026-12-04) | update | `therapy` · `adhd` | Said her confirmed diagnosis is double depression / dysthymia; suspects AuDHD and BPD; squeezes or strokes her plushie when distressed | → data/therapy/adhd/to_tell_mwm.md |
 | 2026-12-04 (told 2026-12-04) | update | `therapy` · `adhd` | Said her therapist advised the ADHD assessment first; wants MWM to know she could have both; named getting fixated, meltdowns and shutdowns, with examples | → data/therapy/adhd/to_tell_mwm.md |
 | 2026-12-04 (told 2026-12-04) | update | `adhd` | Said people being disappointed in her affects her a lot; wondered if it's rejection sensitivity; added to what to tell MWM | → data/therapy/adhd/to_tell_mwm.md |
+| 2026-12-03 (told 2026-12-04) | event | `dating` | Del raised his voice at her; she got very scared and quiet and nearly shut down | → data/core/people/del.md |
+| unknown (told 2026-12-04) | event | `therapy` | Named past verbal and physical abuse by Joel; when not yet known | → data/core/people/joel.md |
+| 2026-12-04 (told 2026-12-04) | update | `therapy` · `adhd` | Del says she spirals when there's nothing to spiral about; she wonders if it's ADHD or protecting herself from closeness | → data/therapy/adhd/to_tell_mwm.md |

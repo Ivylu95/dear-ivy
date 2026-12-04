@@ -41,3 +41,15 @@ Things she wants the psychologist at Mind What Matters to hear. Intake: Sat 19 D
 - *"I also don't like it when ppl are disappointed in me. It affects me a lot."*
 - Her question: *"Rejection sensitivity?"*
 - An example: not yet given.
+
+## Nearly shutting down when Del raised his voice (told 2026-12-04)
+
+- 2026-12-03: *"when del raised his voice at me, I went v scared and quiet. It almost triggered a shut down."*
+- Her question: *"Not sure if this was from the verbal and in physical abuse by Joel in the past so it's like a ptsd thing or it could it part of an autism thing."*
+
+## Spiraling when things are fine (told 2026-12-04)
+
+- Del noticed it: *"Dell mentioned that I kept spiraling when there is nothing to spiral about."*
+- *"when things are alright, I'll think of the worst case scenario."* E.g. the relationship is going well, but she keeps thinking up scenarios and raising them with Del, *"letting him know that I don't want this."*
+- Del's reading: *"it could be my ADHD brain talking"*.
+- Her reading: *"that could be true, but maybe it is also a depressive mechanism where I am trying to set boundaries and protect myself, so I don't want to get too close to people. I don't know what is it."*
