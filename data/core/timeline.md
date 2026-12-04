@@ -72,3 +72,4 @@ _Anything marked `[inferred]` is my reading, not her words._
 | 2026-11-29 | feeling | `adhd` | Said she thinks she has AuDHD; asked what sensory overload looks like | → data/core/journal/2026-11-29.md |
 | 2026-12-03 | question | `dating` | While Del is away, has been seeing others and made out with one; unsure about him and whether to tell him | → data/core/journal/2026-12-03.md |
 | 2026-12-03 | update | `dating` | Decided to pause seeing others for 3 weeks to a month and focus on Del; his trip is extended to 2 weeks; feels she's missing out over the holidays and her birthday | → data/core/journal/2026-12-03.md |
+| 2026-12-04 | update | `therapy` | Said the IMH appointment on 5 Dec is no longer on; next IMH 19 Feb 2027, ADHD intake at MWM 19 Dec | → data/core/calendar/calendar.md |
