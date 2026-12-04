@@ -1395,13 +1395,6 @@
       "text": "Last call 🍱\nLunchbox, now!"
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-11-27 08:54",
-      "utc": "2026-11-27T00:54:15.613Z",
-      "held": true,
-      "why": "workout on calendar, logged"
-    },
-    {
       "id": "irs-fri",
       "at": "2026-11-27 13:54",
       "utc": "2026-11-27T05:54:53.220Z",
@@ -2170,6 +2163,13 @@
       "at": "2026-12-04 07:54",
       "utc": "2026-12-03T23:54:59.856Z",
       "text": "Friday bfk, the last stretch of the week\nNothing logged yet today\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour HM matcha latte with a boiled egg is about 230, a bit of protein to start, and it leaves plenty of room for lunch and dinner."
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-04 08:54",
+      "utc": "2026-12-04T00:54:03.324Z",
+      "held": true,
+      "why": "yesterday already logged"
     }
   ]
 }
