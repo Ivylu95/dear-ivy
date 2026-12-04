@@ -2185,6 +2185,20 @@
     },
     {
       "id": "news-of-the-day-3",
+      "at": "2026-12-04 13:54",
+      "utc": "2026-12-04T05:54:53.567Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-04 13:53"
+    },
+    {
+      "id": "words-of-the-day-2pm",
+      "at": "2026-12-04 13:54",
+      "utc": "2026-12-04T05:54:53.628Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-04 13:53"
+    },
+    {
+      "id": "news-of-the-day-3",
       "at": "2026-12-04 13:55",
       "utc": "2026-12-04T05:55:11.746Z",
       "text": "Today's news, just three\n\n🚆 Circle Line: smoke in a train carriage this morning. Riders had to get off at Caldecott. Worth checking the SMRT app before you travel today.\nSource: mothership.sg\n\n🧑‍🏫 For preschool teachers: from 1 Nov 2027, every educator gets at least 2 hours a week of non-teaching time, for planning and admin. ECDA says it must be inside working hours, not added on after.\nSource: asiaone.com/singapore/early-childhood-educators-non-contact-time-ecda-masagos-zulkifli\n\n👶 Infant care is hiring: ECDA wants 1,800 more infant care educators by 2030, after the cut in preschool fees. A bigger hiring grant for centres started in September, so infant care roles may open up more.\nSource: news.theonlinecitizen.com/2026/08/28/ecda-aims-to-recruit-1-800-more-infant-care-educators-by-2030"
