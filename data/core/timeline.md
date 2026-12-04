@@ -73,3 +73,4 @@ _Anything marked `[inferred]` is my reading, not her words._
 | 2026-12-03 | question | `dating` | While Del is away, has been seeing others and made out with one; unsure about him and whether to tell him | → data/core/journal/2026-12-03.md |
 | 2026-12-03 | update | `dating` | Decided to pause seeing others for 3 weeks to a month and focus on Del; his trip is extended to 2 weeks; feels she's missing out over the holidays and her birthday | → data/core/journal/2026-12-03.md |
 | 2026-12-04 | update | `therapy` | Said the IMH appointment on 5 Dec is no longer on; next IMH 19 Feb 2027, ADHD intake at MWM 19 Dec | → data/core/calendar/calendar.md |
+| 2026-12-04 | update | `adhd` | Listed what to tell MWM: Del and Joel notice she traces the same patterns when talked to or uncomfortable; thinks she might be AuDHD | → data/therapy/adhd/to_tell_mwm.md |

@@ -1,0 +1,12 @@
+# To tell MWM at the assessment
+
+Things she wants the psychologist at Mind What Matters to hear. Intake: Sat 19 Dec 2026, 1–4 pm (→ `data/core/calendar/calendar.md`). Newest last. Her words kept as she wrote them.
+
+## Tracing patterns (told 2026-12-04)
+
+- Del and Joel have both noticed it. When someone talks to her, or when she feels uncomfortable (*"not necessary that"*), she traces patterns with her finger on whatever is near.
+- Del noticed it in the cozy room: she was tracing patterns on the blanket while talking to him. When: not yet known.
+- When Joel was scolding her, she drew circles with her fingers over and over on her bedsheet. When: not yet known.
+- *"They said that I always trace patterns in a specific way and it's always the same shape etc."*
+- Her question: *"not sure if this is a repetitive action to calm myself down bc of autism or an action I do to stay focus bc of adhd."*
+- She wants them to know: *"I think I might be audhd, not just solely adhd or autism"*.

@@ -9,7 +9,7 @@ content has been written into a real file.
 
 ## Before her next appointment
 
-- [ ]
+- [ ] MWM ADHD intake, 19 Dec: tell them about tracing patterns, and that she thinks she might be AuDHD → `data/therapy/adhd/to_tell_mwm.md`
 
 ## Cold
 
