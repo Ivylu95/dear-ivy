@@ -35,3 +35,9 @@ Things she wants the psychologist at Mind What Matters to hear. Intake: Sat 19 D
 
 - *"Emotions tend to hit me harder than others, and also I go into a meltdown / shutdown easily."*
 - *"Cannot process and hear anything when I'm in that state"*.
+
+## When people are disappointed in her (told 2026-12-04)
+
+- *"I also don't like it when ppl are disappointed in me. It affects me a lot."*
+- Her question: *"Rejection sensitivity?"*
+- An example: not yet given.
