@@ -9,6 +9,7 @@ content has been written into a real file.
 
 ## Before her next appointment
 
+- [ ] For her therapist: why the ADHD assessment first, and not autism at the same time? Her words: *"Not sure why I can't get assessed for both at the same time."* (2026-12-04)
 - [ ] MWM ADHD intake, 19 Dec: tell them about tracing patterns, and that she thinks she might be AuDHD → `data/therapy/adhd/to_tell_mwm.md`
 
 ## Cold

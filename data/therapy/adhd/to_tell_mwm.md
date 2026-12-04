@@ -16,3 +16,22 @@ Things she wants the psychologist at Mind What Matters to hear. Intake: Sat 19 D
 - *"when I am feeling emotional destress, I would squeeze my plushie or stroke it non stop. Not sure why."*
 - Her question: *"Could this be a audhd thing or maybe it's link to depression?"*
 - Her confirmed diagnosis, for context: double depression / dysthymia. Suspected, not diagnosed: AuDHD, autism or ADHD alone, and BPD (her words).
+
+## Why she wants them to know she could have both (told 2026-12-04)
+
+- The 19 Dec assessment is for ADHD only. She told her therapist she thinks she might have both autism and ADHD; her therapist said to do the ADHD assessment first. Her words: *"Not sure why I can't get assessed for both at the same time."*
+- She still wants MWM to know she could have both, and to highlight these:
+
+### Getting fixated and not able to move on
+
+- *"I get very fixated on things and I cannot move on bc it's too painful. Might go into a meltdown."*
+- Her examples, as she named them:
+  - The cookie incident with Joel, when her cookie was out of stock.
+  - A phone charging port incident at school, and one with Joel.
+  - Losing her keys, or a dress: *"I can't move on and is in v big distress until I get it fixed/find it"*.
+- When each happened: not yet known.
+
+### Emotions, meltdowns and shutdowns
+
+- *"Emotions tend to hit me harder than others, and also I go into a meltdown / shutdown easily."*
+- *"Cannot process and hear anything when I'm in that state"*.
