@@ -350,10 +350,10 @@
       "lastUtc": "2026-12-04T08:55:11.116Z"
     },
     "week-cal-in-out-3": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-11-23 23:55",
-      "last": "2026-12-03 23:55",
-      "lastUtc": "2026-12-03T15:55:27.758Z"
+      "last": "2026-12-04 23:54",
+      "lastUtc": "2026-12-04T15:54:43.826Z"
     },
     "irs-thu": {
       "sent": 1,
@@ -1538,12 +1538,6 @@
       "due": "2026-11-29 23:00"
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-11-29 23:55",
-      "utc": "2026-11-29T15:55:20.794Z",
-      "text": "Your week, Monday to Sunday\nPilates and a 5 km run today 💪\n\n🍽️ Mon: in ~2,080 · out 180 · ~700 over\n🍽️ Tue: in ~1,850 · out 200 · ~450 over (BFT cardio now in)\n🍽️ Wed: in ~2,230 · out 150 · ~880 over\n🍽️ Thu: in 3,000 · out none · 1,800 over\n🍽️ Fri: in 3,000 · out none · 1,800 over\n🍽️ Sat: in ~1,620 · out none · ~420 over (dinner and supper now in)\n🍽️ Sun: in ~1,250 · out 300 · ~250 under\n⚖️ This week: in ~15,030 · out 830\n\n📅 November, week by week\n- Week to 15 Nov: in ~11,370 · out 825 (10 Nov not logged)\n- Week to 22 Nov: in ~15,950 · out 700\n- Week to 29 Nov: in ~15,030 · out 830\n- Weeks to 1 and 8 Nov: nothing logged\n\n~ some of this is estimated"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-11-30 07:54",
       "utc": "2026-11-29T23:54:50.474Z",
@@ -2208,6 +2202,12 @@
       "at": "2026-12-04 22:54",
       "utc": "2026-12-04T14:54:41.789Z",
       "text": "Kitchen's closed for tonight\n\n🌙 Nothing more to eat till bfk.\n💧 A glass of water before bed would be good.\n😴 Go easy on yourself tonight, and rest well."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-04 23:54",
+      "utc": "2026-12-04T15:54:43.826Z",
+      "text": "Your week, Monday to Friday\nTwo HIIT sessions today 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under\n🍽️ Thu: in ~1,960 · out 250 · ~510 over (last night's snacks now in)\n🍽️ Fri: in ~1,980 · out 400 · ~380 over\n⚖️ Week so far: in ~9,850 · out 1,530\n\n~ some of this is estimated"
     }
   ]
 }
