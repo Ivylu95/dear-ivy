@@ -41,11 +41,26 @@
       ],
       "closed": "2026-11-24",
       "note": "She archived it (told 2026-11-24); workouts now go to Calories and nutrition."
+    },
+    {
+      "url": "https://claude.ai/code/session_01RkebH4TjkAsD42GrwEZxMb",
+      "title": "Therapy",
+      "title_from": "app",
+      "for": "her therapy: her appointments and what she means to bring to them",
+      "kind": "everyday",
+      "state": "open",
+      "modules": [
+        "therapy"
+      ]
     }
   ],
   "offers": {
     "fitness": {
       "date": "2026-11-06",
+      "answer": "this chat"
+    },
+    "therapy": {
+      "date": "2026-12-04",
       "answer": "this chat"
     }
   }
