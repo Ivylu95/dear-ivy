@@ -1421,13 +1421,6 @@
     },
     {
       "id": "snack-before-home",
-      "at": "2026-11-27 16:54",
-      "utc": "2026-11-27T08:54:35.573Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-27 16:30"
-    },
-    {
-      "id": "snack-before-home",
       "at": "2026-11-27 16:55",
       "utc": "2026-11-27T08:55:05.836Z",
       "text": "Quick snack before home\n\n🧀 Something with protein, a cheese stick or some yogurt\n🍇 A handful of fruit too\n\nA small bite now makes the evening easier."
@@ -2208,6 +2201,13 @@
       "at": "2026-12-04 13:55",
       "utc": "2026-12-04T05:55:16.890Z",
       "text": "Your words for today\n\n🗣️ Gregarious: loves being around people.\n\"She's so gregarious, she knows everyone at the party.\"\n\n🌍 Ubiquitous: seen everywhere.\n\"Bubble tea shops are ubiquitous in Singapore.\"\n\n✅ Conscientious: careful and does things properly.\n\"He's very conscientious, he always checks twice.\"\n\n🔥 Strike while the iron is hot: act while the chance is there.\n\"They're hiring now, so strike while the iron is hot.\"\n\n🔍 Leave no stone unturned: try every possible way.\n\"I left no stone unturned looking for my keys.\""
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-04 16:54",
+      "utc": "2026-12-04T08:54:39.258Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-04 16:30"
     }
   ]
 }
