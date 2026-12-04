@@ -1890,13 +1890,6 @@
       "text": "Tonight's the last chance for your IRAS tax\n\n🧾 Pay it before midnight\n✅ Already sorted? Ignore this one"
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-02 20:55",
-      "utc": "2026-12-02T12:55:09.834Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-02 20:00"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-02 20:55",
       "utc": "2026-12-02T12:55:09.892Z",
@@ -2208,6 +2201,13 @@
       "at": "2026-12-04 20:54",
       "utc": "2026-12-04T12:54:54.425Z",
       "text": "Morning and evening HIIT, both logged 💪\n\n🦶 Any extra moving today? A walk or ankle routine counts.\n📝 Got sets and reps? Send them over."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-04 22:54",
+      "utc": "2026-12-04T14:54:25.061Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-04 22:00"
     }
   ]
 }
