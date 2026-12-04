@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-04 07:54",
+  "sent_through": "2026-12-04 08:53",
   "send": "routine",
   "reminders": [
     {
@@ -176,13 +176,6 @@
       "set": "2026-11-21 12:40"
     },
     {
-      "id": "iras-wed-am",
-      "emoji": "⚠️",
-      "text": "Last day: pay your IRAS tax",
-      "at": "2026-12-02 08:53",
-      "set": "2026-11-29 10:05"
-    },
-    {
       "id": "iras-wed-lunch",
       "emoji": "⚠️",
       "text": "Last day: pay your IRAS tax in your break",
@@ -215,6 +208,34 @@
       "text": "Your plan to focus on Del starts today",
       "at": "2026-12-13 09:00",
       "set": "2026-12-03 23:30"
+    },
+    {
+      "id": "mwm-intake-eve",
+      "emoji": "🧠",
+      "text": "ADHD intake at MWM tomorrow, 1 to 4 pm",
+      "at": "2026-12-18 20:00",
+      "set": "2026-12-04 09:10"
+    },
+    {
+      "id": "mwm-intake-day",
+      "emoji": "🧠",
+      "text": "ADHD intake at MWM today, 1 to 4 pm",
+      "at": "2026-12-19 10:00",
+      "set": "2026-12-04 09:10"
+    },
+    {
+      "id": "imh-feb-eve",
+      "emoji": "🏥",
+      "text": "IMH appointment tomorrow at 9:30 am",
+      "at": "2027-02-18 20:00",
+      "set": "2026-12-04 09:10"
+    },
+    {
+      "id": "imh-feb-day",
+      "emoji": "🏥",
+      "text": "IMH appointment today at 9:30 am",
+      "at": "2027-02-19 07:30",
+      "set": "2026-12-04 09:10"
     }
   ]
 }
