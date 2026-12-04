@@ -10,3 +10,9 @@ Things she wants the psychologist at Mind What Matters to hear. Intake: Sat 19 D
 - *"They said that I always trace patterns in a specific way and it's always the same shape etc."*
 - Her question: *"not sure if this is a repetitive action to calm myself down bc of autism or an action I do to stay focus bc of adhd."*
 - She wants them to know: *"I think I might be audhd, not just solely adhd or autism"*.
+
+## Squeezing or stroking her plushie (told 2026-12-04)
+
+- *"when I am feeling emotional destress, I would squeeze my plushie or stroke it non stop. Not sure why."*
+- Her question: *"Could this be a audhd thing or maybe it's link to depression?"*
+- Her confirmed diagnosis, for context: double depression / dysthymia. Suspected, not diagnosed: AuDHD, autism or ADHD alone, and BPD (her words).

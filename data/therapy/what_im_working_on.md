@@ -5,6 +5,7 @@ detail lives in `sessions/`.
 
 ## Right now
 
+- 2026-12-04: Her confirmed diagnosis: double depression / dysthymia (her words). Who gave it and when: not yet known. Suspects BPD too (*"I think I might have bpd too"*); asked me to help rule things out. I said I can't diagnose; IMH or a psychiatrist answers BPD, MWM the ADHD/autism question.
 - 2026-10-03: She is seeing a therapist / psychologist. Her words: *"I don't think they are very helpful"*. Why: not yet asked. Focus of the work: unknown.
 
 ## What's shifted
