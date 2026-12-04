@@ -756,6 +756,13 @@
       "text": "Last day: pay your IRAS tax",
       "at": "2026-12-02 08:53",
       "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "iras-wed-lunch",
+      "emoji": "⚠️",
+      "text": "Last day: pay your IRAS tax in your break",
+      "at": "2026-12-02 13:53",
+      "set": "2026-11-29 10:05"
     }
   ]
 }
