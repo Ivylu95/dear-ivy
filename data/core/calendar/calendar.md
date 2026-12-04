@@ -43,6 +43,8 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-12-17 | K2 Camp | From her Google Calendar |
 | 2026-12-18 | MLK spring cleaning | From her Google Calendar |
 | 2026-12-19 | MLK PTC | From her Google Calendar |
+| 2026-12-19 13:00–16:00 | MWM: ADHD intake assessment | Told 2026-12-04 (same day as MLK PTC) → data/therapy/adhd/assessment_options.md |
+| 2027-02-19 09:30 | IMH appointment | Told 2026-12-04 |
 | 2026-12-21 | MLK class promotion day | From her Google Calendar |
 | 2026-12-28 10:00 | MLK BL (marked "???" in her calendar) | From her Google Calendar |
 | 2026-12-26 – 2026-12-27 | JB trip | Told 2026-11-29; asked what to do there |
