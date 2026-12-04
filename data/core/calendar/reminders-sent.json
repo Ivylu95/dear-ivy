@@ -1598,13 +1598,6 @@
     },
     {
       "id": "food-lunch-1253",
-      "at": "2026-11-30 12:54",
-      "utc": "2026-11-30T04:54:34.584Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-30 12:53"
-    },
-    {
-      "id": "food-lunch-1253",
       "at": "2026-11-30 13:54",
       "utc": "2026-11-30T05:54:56.781Z",
       "claimed": "cc-routine",
@@ -2164,6 +2157,13 @@
       "utc": "2026-12-04T00:54:03.324Z",
       "held": true,
       "why": "yesterday already logged"
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-12-04 12:54",
+      "utc": "2026-12-04T04:54:26.929Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-04 12:53"
     },
     {
       "id": "food-lunch-1253",
