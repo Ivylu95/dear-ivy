@@ -10,6 +10,7 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 |---|---|
 | 2026-12-03 | Nuanced · Meticulous · Candid · Resilient · Pragmatic · Impeccable · Endearing · Poignant · Whimsical · Serene · Tedious · Ambivalent · Exhilarating · Articulate |
 | 2026-12-04 | Gregarious · Ubiquitous · Conscientious |
+| 2026-12-05 | Eloquent · Tenacious · Serendipity |
 
 ## Phrases given
 
