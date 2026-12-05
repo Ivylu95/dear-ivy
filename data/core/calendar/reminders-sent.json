@@ -474,6 +474,12 @@
       "first": "2026-12-04 13:55",
       "last": "2026-12-05 13:55",
       "lastUtc": "2026-12-05T05:55:05.653Z"
+    },
+    "appraisal-sat": {
+      "sent": 1,
+      "first": "2026-12-05 19:54",
+      "last": "2026-12-05 19:54",
+      "lastUtc": "2026-12-05T11:54:55.408Z"
     }
   },
   "sent": [
@@ -2241,6 +2247,12 @@
       "utc": "2026-12-05T11:54:22.439Z",
       "claimed": "cc-routine",
       "due": "2026-12-05 19:53"
+    },
+    {
+      "id": "appraisal-sat",
+      "at": "2026-12-05 19:54",
+      "utc": "2026-12-05T11:54:55.408Z",
+      "text": "Time to start your MLK appraisal\n\n📅 Due Mon 7 Dec\n🎯 Aim: done by Sun night\n\nJust opening it tonight counts. A first few lines makes tomorrow lighter."
     }
   ]
 }
