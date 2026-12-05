@@ -464,16 +464,16 @@
       "lastUtc": "2026-12-02T11:55:34.234Z"
     },
     "news-of-the-day-3": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-04 13:55",
-      "lastUtc": "2026-12-04T05:55:11.746Z"
+      "last": "2026-12-05 13:55",
+      "lastUtc": "2026-12-05T05:55:04.674Z"
     },
     "words-of-the-day-2pm": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-04 13:55",
-      "lastUtc": "2026-12-04T05:55:16.890Z"
+      "last": "2026-12-05 13:55",
+      "lastUtc": "2026-12-05T05:55:05.653Z"
     }
   },
   "sent": [
@@ -2208,6 +2208,18 @@
       "at": "2026-12-05 12:54",
       "utc": "2026-12-05T04:54:48.614Z",
       "text": "Lunch time, nothing logged yet today\nHope H.I.R.T went well this morning 💪\n\n🔥 ▱▱▱▱▱▱▱▱▱▱ 0 of 1,200 kcal eaten, all room\n🏃‍♀️ H.I.R.T at 9:30 on your calendar, not in the log yet\n\nGrilled fish or chicken with rice and a plate of veg is about 450 and around 30 g protein, good after a class. If you had bfk, pop that in too 🙂"
+    },
+    {
+      "id": "news-of-the-day-3",
+      "at": "2026-12-05 13:55",
+      "utc": "2026-12-05T05:55:04.674Z",
+      "text": "Your news for Friday\n\n💰 Pay rises for lower-wage workers: new wage guidelines started on 1 Dec. If you earn up to $2,800 a month, the advice is a raise of 6% to 8%, or at least $135 to $170. Firms doing badly should still give at least $120. Worth watching your next payslip.\nSource: mom.gov.sg/newsroom/press-releases/2026/1019-nwc-guidelines-for-2026-2027\n\n🔐 Data leaks at investment firms: MAS has put banks and finance firms on \"heightened alert\" after hackers hit some Singapore investment firms. Be extra careful with calls, SMS or emails asking for your bank or login details.\nSource: mothership.sg\n\n🦕 Something fun: the Evolution Garden at the Botanic Gardens has reopened, now with dinosaur and giant insect sculptures. Free to walk in, nice for a weekend stroll.\nSource: asiaone.com/singapore"
+    },
+    {
+      "id": "words-of-the-day-2pm",
+      "at": "2026-12-05 13:55",
+      "utc": "2026-12-05T05:55:05.653Z",
+      "text": "Three words, two phrases\n\n🎤 Eloquent: speaks clearly and well.\n\"She was so eloquent at the parents' meeting.\"\n\n💪 Tenacious: does not give up easily.\n\"He's tenacious, he kept trying till the puzzle was done.\"\n\n🍀 Serendipity: a lucky surprise you didn't plan.\n\"Bumping into my old friend there was pure serendipity.\"\n\n🏃 Go the extra mile: do more than you have to.\n\"She always goes the extra mile for the kids.\"\n\n🔁 Back to square one: start again from the beginning.\n\"The file didn't save, so I'm back to square one.\""
     }
   ]
 }
