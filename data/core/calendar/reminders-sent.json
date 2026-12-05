@@ -164,10 +164,10 @@
       "lastUtc": "2026-11-12T15:55:07.681Z"
     },
     "food-breakfast-0753": {
-      "sent": 24,
+      "sent": 25,
       "first": "2026-11-12 08:00",
-      "last": "2026-12-05 07:55",
-      "lastUtc": "2026-12-04T23:55:02.750Z"
+      "last": "2026-12-06 07:54",
+      "lastUtc": "2026-12-05T23:54:58.678Z"
     },
     "cancel-classpass": {
       "sent": 1,
@@ -1583,12 +1583,6 @@
       "text": "IRAS tax, if it's still open\nTwo days left, last day Wed 2 Dec\n\n🧾 A few minutes tonight would clear it before the week fills up.\n✅ Paid already? Then nothing more to do."
     },
     {
-      "id": "food-breakfast-0753",
-      "at": "2026-12-01 07:55",
-      "utc": "2026-11-30T23:55:17.869Z",
-      "text": "Tuesday bfk, a fresh day\nNothing logged yet today\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nA yoghurt with a boiled egg is about 220, a little protein to start, and lots of room left for lunch and dinner."
-    },
-    {
       "id": "workout-catchup-cal",
       "at": "2026-12-01 08:53",
       "utc": "2026-12-01T00:53:55.068Z",
@@ -2253,6 +2247,12 @@
       "utc": "2026-12-05T23:54:39.066Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 07:53"
+    },
+    {
+      "id": "food-breakfast-0753",
+      "at": "2026-12-06 07:54",
+      "utc": "2026-12-05T23:54:58.678Z",
+      "text": "Sunday bfk, Pilates at 9\nA fresh Sunday, nothing logged yet\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nA banana with a boiled egg is about 175, light enough before Pilates, and it leaves plenty of room for lunch and dinner."
     }
   ]
 }
