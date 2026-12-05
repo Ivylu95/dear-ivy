@@ -1,6 +1,6 @@
 # Del
 
-**Who they are to me:** the person she's now starting things with (told 2026-11-07). Earlier: someone I'm dating; met once, he wants to meet again (told 2026-10-12). Likely from a dating app [inferred].
+**Who they are to me:** my boyfriend (she said so herself, 2026-12-05: *"Del is my boyf"*; he asked her to be his girlfriend on 2026-11-21). Earlier: the person she was starting things with (told 2026-11-07). I wrongly called him her friend on 2026-12-05 and she corrected me. Earlier: someone I'm dating; met once, he wants to meet again (told 2026-10-12). Likely from a dating app [inferred].
 
 ## What's good
 - *"kind of my type in terms of the way he talks"*. *"very intellectually smart and he stimulates my brain"* (2026-10-12).
