@@ -116,10 +116,10 @@
       "lastUtc": "2026-11-11T00:39:27.353Z"
     },
     "food-lunch-1253": {
-      "sent": 24,
+      "sent": 25,
       "first": "2026-11-11 12:59",
-      "last": "2026-12-04 12:54",
-      "lastUtc": "2026-12-04T04:54:49.887Z"
+      "last": "2026-12-05 12:54",
+      "lastUtc": "2026-12-05T04:54:48.614Z"
     },
     "log-now-nov11": {
       "sent": 1,
@@ -1538,12 +1538,6 @@
       "due": "2026-11-30 13:53"
     },
     {
-      "id": "food-lunch-1253",
-      "at": "2026-11-30 13:55",
-      "utc": "2026-11-30T05:55:29.560Z",
-      "text": "Lunch time, back into the week\nA good start with bfk and your latte ☕\n\n🔥 ▰▰▰▰▰▱▱▱▱▱ 46% of 1,200 kcal\n~650 kcal room left\n🥩 Protein barely logged so far\n🏃‍♀️ No workout logged today\n\nChicken, fish or eggs with a plate of veg is about 400 and brings in 30 g or so of protein. That still leaves room for dinner. Log it once it's eaten 🙂\n\n~ some of today is estimated"
-    },
-    {
       "id": "iras-mon-lunch",
       "at": "2026-11-30 13:55",
       "utc": "2026-11-30T05:55:30.547Z",
@@ -2208,6 +2202,12 @@
       "utc": "2026-12-05T04:54:28.612Z",
       "claimed": "cc-routine",
       "due": "2026-12-05 12:53"
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-12-05 12:54",
+      "utc": "2026-12-05T04:54:48.614Z",
+      "text": "Lunch time, nothing logged yet today\nHope H.I.R.T went well this morning 💪\n\n🔥 ▱▱▱▱▱▱▱▱▱▱ 0 of 1,200 kcal eaten, all room\n🏃‍♀️ H.I.R.T at 9:30 on your calendar, not in the log yet\n\nGrilled fish or chicken with rice and a plate of veg is about 450 and around 30 g protein, good after a class. If you had bfk, pop that in too 🙂"
     }
   ]
 }
