@@ -1916,13 +1916,6 @@
       "text": "Dinner's in, all three meals logged\nBfk, lunch and dinner all down ✍️\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ 97% · ~1,160 of 1,200 kcal, ~40 room\n🏋️ Pump this morning and Dance tonight: send them if they happened\n💧 Water still at 0 today\n~ some of today is estimated\n\nNo need to eat more tonight. A big glass of water after Dance is the one thing left for today."
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-03 20:55",
-      "utc": "2026-12-03T12:55:20.043Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-03 20:00"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-03 20:55",
       "utc": "2026-12-03T12:55:20.135Z",
@@ -2253,6 +2246,13 @@
       "at": "2026-12-05 20:54",
       "utc": "2026-12-05T12:54:59.452Z",
       "text": "BFT strength and Pilates are in the log 💪\n\n🚶 Anything else today? A walk or the ankle routine counts.\n📝 Send sets and reps if you noted any."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-05 22:54",
+      "utc": "2026-12-05T14:54:32.406Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-05 22:00"
     }
   ]
 }
