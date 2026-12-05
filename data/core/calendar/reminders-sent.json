@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 54,
+      "sent": 55,
       "first": "2026-11-07 20:56",
-      "last": "2026-12-04 22:54",
-      "lastUtc": "2026-12-04T14:54:41.789Z"
+      "last": "2026-12-05 20:54",
+      "lastUtc": "2026-12-05T12:54:57.602Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -140,16 +140,16 @@
       "lastUtc": "2026-11-11T11:55:52.005Z"
     },
     "antidepressant-2053": {
-      "sent": 24,
-      "first": "2026-11-11 20:57",
-      "last": "2026-12-04 20:54",
-      "lastUtc": "2026-12-04T12:54:53.562Z"
-    },
-    "workout-ask-cal": {
       "sent": 25,
       "first": "2026-11-11 20:57",
-      "last": "2026-12-04 20:54",
-      "lastUtc": "2026-12-04T12:54:54.425Z"
+      "last": "2026-12-05 20:54",
+      "lastUtc": "2026-12-05T12:54:58.590Z"
+    },
+    "workout-ask-cal": {
+      "sent": 26,
+      "first": "2026-11-11 20:57",
+      "last": "2026-12-05 20:54",
+      "lastUtc": "2026-12-05T12:54:59.452Z"
     },
     "week-cal-now-nov11": {
       "sent": 1,
@@ -1597,18 +1597,6 @@
       "text": "IRAS tax, if it's still open\nTwo days left, last day Wed 2 Dec\n\n🧾 A few minutes tonight would clear it before the week fills up.\n✅ Paid already? Then nothing more to do."
     },
     {
-      "id": "antidepressant-2053",
-      "at": "2026-11-30 20:55",
-      "utc": "2026-11-30T12:55:51.812Z",
-      "text": "Monday night meds\n\n💊 Tonight's, before you get into bed."
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-11-30 20:55",
-      "utc": "2026-11-30T12:55:52.721Z",
-      "text": "Your hour of HIIT is in the log 💪\n\n🚶 Any other moving today? A walk or the ankle routine counts.\n📝 Sets and reps too, if you kept any."
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-11-30 23:54",
       "utc": "2026-11-30T15:54:41.518Z",
@@ -1868,12 +1856,6 @@
       "utc": "2026-12-02T14:54:57.983Z",
       "claimed": "cc-routine",
       "due": "2026-12-02 22:00"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-02 22:55",
-      "utc": "2026-12-02T14:55:17.918Z",
-      "text": "That's food done for tonight\nSpin, HIIT and bouldering all in one day 💪\n\n🌙 Nothing more to eat till morning.\n💧 Water's still on 0, so a glass before bed is a nice finish.\n😴 Sleep well, bfk is up next."
     },
     {
       "id": "week-cal-in-out-3",
@@ -2253,6 +2235,24 @@
       "at": "2026-12-05 19:54",
       "utc": "2026-12-05T11:54:55.408Z",
       "text": "Time to start your MLK appraisal\n\n📅 Due Mon 7 Dec\n🎯 Aim: done by Sun night\n\nJust opening it tonight counts. A first few lines makes tomorrow lighter."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-05 20:54",
+      "utc": "2026-12-05T12:54:57.602Z",
+      "text": "Last call for food tonight\nStrength and Pilates in one day, nicely done 💪\n\n🥗 Your salad's still waiting, so have it soon.\n🌙 Kitchen closes at 10."
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-05 20:54",
+      "utc": "2026-12-05T12:54:58.590Z",
+      "text": "Saturday night meds\n\n💊 Tonight's, before you turn in."
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-05 20:54",
+      "utc": "2026-12-05T12:54:59.452Z",
+      "text": "BFT strength and Pilates are in the log 💪\n\n🚶 Anything else today? A walk or the ankle routine counts.\n📝 Send sets and reps if you noted any."
     }
   ]
 }
