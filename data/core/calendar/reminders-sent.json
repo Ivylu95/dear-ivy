@@ -1682,13 +1682,6 @@
     },
     {
       "id": "food-dinner-1853",
-      "at": "2026-12-01 18:54",
-      "utc": "2026-12-01T10:54:41.833Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-01 18:53"
-    },
-    {
-      "id": "food-dinner-1853",
       "at": "2026-12-01 18:55",
       "utc": "2026-12-01T10:55:05.343Z",
       "text": "Every meal's in, plus an hour of HIIT\nA strong workout today 💪\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ 150% · ~600 kcal over 1,200\n🏃 eaten ~2,003 − burned 200\n~ some of today is estimated\n\nToday's budget is used up, so nothing more is needed tonight. If you get peckish later, a glass of water or a cup of unsweetened tea fits with no calories."
@@ -2234,6 +2227,13 @@
       "at": "2026-12-05 13:55",
       "utc": "2026-12-05T05:55:05.653Z",
       "text": "Three words, two phrases\n\n🎤 Eloquent: speaks clearly and well.\n\"She was so eloquent at the parents' meeting.\"\n\n💪 Tenacious: does not give up easily.\n\"He's tenacious, he kept trying till the puzzle was done.\"\n\n🍀 Serendipity: a lucky surprise you didn't plan.\n\"Bumping into my old friend there was pure serendipity.\"\n\n🏃 Go the extra mile: do more than you have to.\n\"She always goes the extra mile for the kids.\"\n\n🔁 Back to square one: start again from the beginning.\n\"The file didn't save, so I'm back to square one.\""
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-12-05 18:54",
+      "utc": "2026-12-05T10:54:21.091Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-05 18:53"
     }
   ]
 }
