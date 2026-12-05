@@ -222,6 +222,34 @@
       "text": "IMH appointment today at 9:30 am",
       "at": "2027-02-19 07:30",
       "set": "2026-12-04 09:10"
+    },
+    {
+      "id": "appraisal-sat",
+      "emoji": "📋",
+      "text": "Start your MLK appraisal",
+      "at": "2026-12-05 19:53",
+      "set": "2026-12-05 15:10"
+    },
+    {
+      "id": "appraisal-sun-am",
+      "emoji": "📋",
+      "text": "Work on your MLK appraisal",
+      "at": "2026-12-06 08:53",
+      "set": "2026-12-05 15:10"
+    },
+    {
+      "id": "appraisal-sun-pm",
+      "emoji": "📋",
+      "text": "Finish your MLK appraisal tonight",
+      "at": "2026-12-06 19:53",
+      "set": "2026-12-05 15:10"
+    },
+    {
+      "id": "appraisal-mon",
+      "emoji": "⚠️",
+      "text": "Submit your MLK appraisal today",
+      "at": "2026-12-07 08:53",
+      "set": "2026-12-05 15:10"
     }
   ]
 }
