@@ -2251,6 +2251,13 @@
     {
       "id": "week-cal-in-out-3",
       "at": "2026-12-05 23:54",
+      "utc": "2026-12-05T15:54:15.752Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-05 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-05 23:54",
       "utc": "2026-12-05T15:54:39.992Z",
       "text": "Your week, Monday to Saturday\nBFT strength and Pilates today, a full one 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under\n🍽️ Thu: in ~1,960 · out 250 · ~510 over\n🍽️ Fri: in ~1,980 · out 400 · ~380 over\n🍽️ Sat: in ~1,160 · out 250 · ~290 under, before the salad\n⚖️ Week so far: in ~11,010 · out 1,780\n\nThe salad isn't counted yet; once you've had it, Saturday lands around ~310 over.\n~ some of this is estimated"
     }
