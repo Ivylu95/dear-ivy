@@ -474,6 +474,12 @@
       "first": "2026-12-04 13:55",
       "last": "2026-12-05 13:55",
       "lastUtc": "2026-12-05T05:55:05.653Z"
+    },
+    "appraisal-sat": {
+      "sent": 1,
+      "first": "2026-12-05 19:54",
+      "last": "2026-12-05 19:54",
+      "lastUtc": "2026-12-05T11:54:55.408Z"
     }
   },
   "sent": [
@@ -2234,6 +2240,12 @@
       "at": "2026-12-05 18:54",
       "utc": "2026-12-05T10:54:44.934Z",
       "text": "Salad time, as you asked this morning\nStrength and Pilates both done today 💪\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ 97% · ~1,160 of 1,200 kcal eaten so far\n🥗 Salad pre-logged at 600, so today lands near ~1,760\n🏋️ BFT and Pilates: 250 kcal burned, on its own line\n~ some of today is estimated\n\nEnjoy the salad tonight. Had something else instead? Send it over and I'll swap it in."
+    },
+    {
+      "id": "appraisal-sat",
+      "at": "2026-12-05 19:54",
+      "utc": "2026-12-05T11:54:55.408Z",
+      "text": "Time to start your MLK appraisal\n\n📅 Due Mon 7 Dec\n🎯 Aim: done by Sun night\n\nJust opening it tonight counts. A first few lines makes tomorrow lighter."
     }
   ]
 }
