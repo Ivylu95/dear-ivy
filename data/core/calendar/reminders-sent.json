@@ -1584,13 +1584,6 @@
     },
     {
       "id": "week-cal-in-out-3",
-      "at": "2026-11-30 23:54",
-      "utc": "2026-11-30T15:54:41.518Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-30 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3",
       "at": "2026-11-30 23:55",
       "utc": "2026-11-30T15:55:05.931Z",
       "text": "Your week, Monday so far\nA fresh week, and the HIIT is in 💪\n\n🍽️ Mon: in ~970 · out 200 · ~430 under\n⚖️ Week so far: in ~970 · out 200\n\n~ some of this is estimated, and dinner isn't in yet"
@@ -2253,6 +2246,13 @@
       "at": "2026-12-05 22:54",
       "utc": "2026-12-05T14:54:52.697Z",
       "text": "Food's done for today\nBFT plus Pilates, a big Saturday 💪\n\n🌙 Nothing more till bfk.\n😴 An early night sets you up for Pilates at 9."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-05 23:54",
+      "utc": "2026-12-05T15:54:15.752Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-05 23:00"
     }
   ]
 }
