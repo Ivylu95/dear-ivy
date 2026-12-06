@@ -480,6 +480,12 @@
       "first": "2026-12-05 19:54",
       "last": "2026-12-05 19:54",
       "lastUtc": "2026-12-05T11:54:55.408Z"
+    },
+    "appraisal-sun-am": {
+      "sent": 1,
+      "first": "2026-12-06 08:55",
+      "last": "2026-12-06 08:55",
+      "lastUtc": "2026-12-06T00:55:17.748Z"
     }
   },
   "sent": [
@@ -2260,6 +2266,12 @@
       "utc": "2026-12-06T00:54:32.934Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 08:53"
+    },
+    {
+      "id": "appraisal-sun-am",
+      "at": "2026-12-06 08:55",
+      "utc": "2026-12-06T00:55:17.748Z",
+      "text": "MLK appraisal, morning slot\n\n🕘 A quiet window before you head out at 1\n✍️ Aim to have it done tonight\n📤 It goes in tomorrow"
     }
   ]
 }
