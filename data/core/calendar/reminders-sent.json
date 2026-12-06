@@ -62,10 +62,10 @@
       "lastUtc": "2026-11-08T04:54:37.480Z"
     },
     "feedback-sunday": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-11-08 17:54",
-      "last": "2026-11-29 17:54",
-      "lastUtc": "2026-11-29T09:54:51.661Z"
+      "last": "2026-12-06 17:54",
+      "lastUtc": "2026-12-06T09:54:52.850Z"
     },
     "food-dinner": {
       "sent": 1,
@@ -2324,6 +2324,12 @@
       "utc": "2026-12-06T09:54:31.920Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 17:00"
+    },
+    {
+      "id": "feedback-sunday",
+      "at": "2026-12-06 17:54",
+      "utc": "2026-12-06T09:54:52.850Z",
+      "text": "Sunday's feedback list, ready to forward\nNo new ones this week, so it's the same set 👍\n\n🔗 Archived chats never get linked\n📱 Luna: short phrases, grouped, gaps, an emoji each\n🏋️ Workouts shown alongside my calories\n😊 One emoji per Luna point\n📱 Luna in short points with space between\n⏰ Luna on the exact minute I choose\n🍽️ Food nudges even when nothing's logged\n💬 A setup question stays open if I switch topic\n⏰ Reminders right on their set time\n🗓️ Reminder ideas from my calendar\n🔔 My reminders shown after every change\n📊 The 3-column table for ideas and reminders\n📊 Recommendations in a small phone table\n⏰ Messages on time, never an hour late\n📨 Send it now = send it now\n💾 Saves land the first time\n🌙 Only my own jobs run in the background\n📱 Phone first: lists, not wide tables\n🙈 No tech talk in my chats\n🔒 Only my own notes change\n💬 All feedback to my Any Feedback chat"
     }
   ]
 }
