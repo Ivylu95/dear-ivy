@@ -2349,6 +2349,13 @@
       "at": "2026-12-06 20:55",
       "utc": "2026-12-06T12:55:18.399Z",
       "text": "No workout on your calendar today\n\n🏋️ Did you get any exercise in today?\n🦶 Walks and ankle work count too.\n📝 Sets and reps, if you have them."
+    },
+    {
+      "id": "workout-week-cal",
+      "at": "2026-12-06 21:54",
+      "utc": "2026-12-06T13:54:44.058Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-06 21:53"
     }
   ]
 }
