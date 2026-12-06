@@ -44,3 +44,4 @@ Check-in morning-update-3 (2026-12-01 08:56): Is the IRAS tax paid yet?
 Check-in morning-update-3 (2026-12-02 08:57): How did you sleep, and how are your legs?
 Check-in morning-update-3 (2026-12-03 09:57): Slept okay, and how did Pump feel?
 Check-in morning-update-3 (2026-12-04 08:56): Slept well, and legs ready for HIIT?
+Check-in morning-update-3 (2026-12-05 08:56): How did you sleep, and is your body up for 9:30?
