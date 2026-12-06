@@ -350,10 +350,10 @@
       "lastUtc": "2026-12-04T08:55:11.116Z"
     },
     "week-cal-in-out-3": {
-      "sent": 13,
+      "sent": 14,
       "first": "2026-11-23 23:55",
-      "last": "2026-12-05 23:54",
-      "lastUtc": "2026-12-05T15:54:39.992Z"
+      "last": "2026-12-06 23:55",
+      "lastUtc": "2026-12-06T15:55:18.157Z"
     },
     "irs-thu": {
       "sent": 1,
@@ -1647,12 +1647,6 @@
       "due": "2026-12-01 23:00"
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-12-01 23:55",
-      "utc": "2026-12-01T15:55:42.426Z",
-      "text": "Your week, Monday to Tuesday\nTwo HIIT sessions in two days 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over (dinner and Yochi now in)\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n⚖️ Week so far: in ~4,370 · out 400\n\n~ some of this is estimated"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-12-02 07:55",
       "utc": "2026-12-01T23:55:08.541Z",
@@ -2362,6 +2356,12 @@
       "at": "2026-12-06 22:54",
       "utc": "2026-12-06T14:54:40.192Z",
       "text": "10 pm, food's wrapped for today\n\n🌙 Nothing more till bfk tomorrow.\n💧 Thirsty? Water's always fine.\n😴 Wind down and sleep well."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-06 23:55",
+      "utc": "2026-12-06T15:55:18.157Z",
+      "text": "Your week, Monday to Sunday\nEleven sessions across six days 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under\n🍽️ Thu: in ~1,960 · out 250 · ~510 over\n🍽️ Fri: in ~1,980 · out 400 · ~380 over\n🍽️ Sat: in ~1,160 · out 250 · ~290 under\n🍽️ Sun: in ~350 · out 0 · breakfast only so far\n⚖️ This week: in ~11,360 · out 1,780\n📅 December so far, week to the 6th: in ~11,360 · out 1,780\n\nSaturday's salad and anything since breakfast today aren't in yet; tell me and the week updates.\n~ some of this is estimated"
     }
   ]
 }
