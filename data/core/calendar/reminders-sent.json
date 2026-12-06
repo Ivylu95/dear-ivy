@@ -492,6 +492,12 @@
       "first": "2026-12-06 11:54",
       "last": "2026-12-06 11:54",
       "lastUtc": "2026-12-06T03:54:51.542Z"
+    },
+    "appraisal-sun-pm": {
+      "sent": 1,
+      "first": "2026-12-06 19:55",
+      "last": "2026-12-06 19:55",
+      "lastUtc": "2026-12-06T11:55:12.676Z"
     }
   },
   "sent": [
@@ -2337,6 +2343,12 @@
       "utc": "2026-12-06T11:54:52.754Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 19:53"
+    },
+    {
+      "id": "appraisal-sun-pm",
+      "at": "2026-12-06 19:55",
+      "utc": "2026-12-06T11:55:12.676Z",
+      "text": "Last stretch on your MLK appraisal\nYou've already put in two sessions on it 👏\n\n✍️ Wrap up the last bits tonight\n📤 Submit it first thing Monday\n\nFinish it, then let yourself rest."
     }
   ]
 }
