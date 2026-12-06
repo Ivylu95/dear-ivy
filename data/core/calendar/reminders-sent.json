@@ -2272,6 +2272,13 @@
       "at": "2026-12-06 08:55",
       "utc": "2026-12-06T00:55:17.748Z",
       "text": "MLK appraisal, morning slot\n\n🕘 A quiet window before you head out at 1\n✍️ Aim to have it done tonight\n📤 It goes in tomorrow"
+    },
+    {
+      "id": "airport-pickup-dec6",
+      "at": "2026-12-06 11:54",
+      "utc": "2026-12-06T03:54:35.168Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-06 11:00"
     }
   ]
 }
