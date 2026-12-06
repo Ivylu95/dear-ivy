@@ -1642,20 +1642,6 @@
     {
       "id": "antidepressant-2053",
       "at": "2026-12-01 20:55",
-      "utc": "2026-12-01T12:55:18.453Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-01 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-12-01 20:55",
-      "utc": "2026-12-01T12:55:18.545Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-01 20:53"
-    },
-    {
-      "id": "antidepressant-2053",
-      "at": "2026-12-01 20:55",
       "utc": "2026-12-01T12:55:48.376Z",
       "text": "Tuesday night meds\n\n💊 Tonight's, once you're winding down for bed."
     },
@@ -1899,13 +1885,6 @@
       "at": "2026-12-03 20:55",
       "utc": "2026-12-03T12:55:41.884Z",
       "text": "Pump and Dance count for today 💪\nPump this morning, Dance at 7, both on your calendar\n\n🚶 Anything else, like a walk or the ankle routine?\n📝 Sets and reps too, if you kept them."
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-03 22:54",
-      "utc": "2026-12-03T14:54:28.731Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-03 22:00"
     },
     {
       "id": "no-snacks-after-10",
@@ -2349,6 +2328,27 @@
       "at": "2026-12-06 19:55",
       "utc": "2026-12-06T11:55:12.676Z",
       "text": "Last stretch on your MLK appraisal\nYou've already put in two sessions on it 👏\n\n✍️ Wrap up the last bits tonight\n📤 Submit it first thing Monday\n\nFinish it, then let yourself rest."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-06 20:54",
+      "utc": "2026-12-06T12:54:55.394Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-06 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-06 20:54",
+      "utc": "2026-12-06T12:54:55.487Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-06 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-06 20:54",
+      "utc": "2026-12-06T12:54:55.581Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-06 20:53"
     }
   ]
 }
