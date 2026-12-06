@@ -16,7 +16,8 @@
       "for": "setting, seeing and changing her reminders, and anything about her Telegram messages",
       "kind": "everyday",
       "state": "open",
-      "modules": []
+      "modules": [],
+      "title_from": "app"
     },
     {
       "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
