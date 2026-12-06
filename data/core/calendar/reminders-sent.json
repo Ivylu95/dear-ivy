@@ -486,6 +486,12 @@
       "first": "2026-12-06 08:55",
       "last": "2026-12-06 08:55",
       "lastUtc": "2026-12-06T00:55:17.748Z"
+    },
+    "airport-pickup-dec6": {
+      "sent": 1,
+      "first": "2026-12-06 11:54",
+      "last": "2026-12-06 11:54",
+      "lastUtc": "2026-12-06T03:54:51.542Z"
     }
   },
   "sent": [
@@ -2272,6 +2278,12 @@
       "at": "2026-12-06 08:55",
       "utc": "2026-12-06T00:55:17.748Z",
       "text": "MLK appraisal, morning slot\n\n🕘 A quiet window before you head out at 1\n✍️ Aim to have it done tonight\n📤 It goes in tomorrow"
+    },
+    {
+      "id": "airport-pickup-dec6",
+      "at": "2026-12-06 11:54",
+      "utc": "2026-12-06T03:54:51.542Z",
+      "text": "Airport pickup at 1 pm today"
     }
   ]
 }
