@@ -273,11 +273,18 @@
       "set": "2026-12-06 22:15"
     },
     {
-      "id": "appraisal-tue-last",
+      "id": "appraisal-tue-lunch",
       "emoji": "⚠️",
-      "text": "Last chance: submit your MLK appraisal now",
+      "text": "Submit your MLK appraisal: use your break",
       "at": "2026-12-08 13:53",
-      "set": "2026-12-06 22:15"
+      "set": "2026-12-06 22:20"
+    },
+    {
+      "id": "appraisal-tue-final",
+      "emoji": "🚨",
+      "text": "Final: submit your MLK appraisal tonight",
+      "at": "2026-12-08 21:53",
+      "set": "2026-12-06 22:20"
     }
   ]
 }

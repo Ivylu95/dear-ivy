@@ -770,6 +770,14 @@
       "text": "Last chance: pay your IRAS tax tonight",
       "at": "2026-12-02 19:53",
       "set": "2026-11-29 10:05"
+    },
+    {
+      "id": "appraisal-tue-last",
+      "emoji": "⚠️",
+      "text": "Last chance: submit your MLK appraisal now",
+      "at": "2026-12-08 13:53",
+      "set": "2026-12-06 22:15",
+      "ended": "2026-12-06"
     }
   ]
 }
