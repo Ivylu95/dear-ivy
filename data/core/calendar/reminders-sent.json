@@ -480,6 +480,12 @@
       "first": "2026-12-05 19:54",
       "last": "2026-12-05 19:54",
       "lastUtc": "2026-12-05T11:54:55.408Z"
+    },
+    "appraisal-sun-am": {
+      "sent": 1,
+      "first": "2026-12-06 08:55",
+      "last": "2026-12-06 08:55",
+      "lastUtc": "2026-12-06T00:55:17.748Z"
     }
   },
   "sent": [
@@ -1583,13 +1589,6 @@
       "text": "IRAS tax, if it's still open\nTwo days left, last day Wed 2 Dec\n\n🧾 A few minutes tonight would clear it before the week fills up.\n✅ Paid already? Then nothing more to do."
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-12-01 08:53",
-      "utc": "2026-12-01T00:53:55.068Z",
-      "held": true,
-      "why": "yesterday's workout already logged"
-    },
-    {
       "id": "food-lunch-1253",
       "at": "2026-12-01 12:54",
       "utc": "2026-12-01T04:54:23.697Z",
@@ -2253,6 +2252,19 @@
       "at": "2026-12-06 07:54",
       "utc": "2026-12-05T23:54:58.678Z",
       "text": "Sunday bfk, Pilates at 9\nA fresh Sunday, nothing logged yet\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nA banana with a boiled egg is about 175, light enough before Pilates, and it leaves plenty of room for lunch and dinner."
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-06 08:54",
+      "utc": "2026-12-06T00:54:20.119Z",
+      "held": true,
+      "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "appraisal-sun-am",
+      "at": "2026-12-06 08:55",
+      "utc": "2026-12-06T00:55:17.748Z",
+      "text": "MLK appraisal, morning slot\n\n🕘 A quiet window before you head out at 1\n✍️ Aim to have it done tonight\n📤 It goes in tomorrow"
     }
   ]
 }
