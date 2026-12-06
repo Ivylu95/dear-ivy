@@ -1,21 +1,7 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-05T00:54:58.900Z",
+  "synced_at": "2026-12-06T01:54:04.643Z",
   "events": [
-    {
-      "start": "2026-12-05T09:30:00+08:00",
-      "end": "2026-12-05T10:35:00+08:00",
-      "all_day": false,
-      "title": "H.I.R.T",
-      "calendar": "ivyyypotatopls@gmail.com"
-    },
-    {
-      "start": "2026-12-06T09:00:00+08:00",
-      "end": "2026-12-06T10:00:00+08:00",
-      "all_day": false,
-      "title": "Pilates (Reformer) Fit & Tone 60",
-      "calendar": "ivyyypotatopls@gmail.com"
-    },
     {
       "start": "2026-12-06T13:00:00+08:00",
       "end": "2026-12-06T14:00:00+08:00",
@@ -42,6 +28,13 @@
       "end": "2026-12-19",
       "all_day": true,
       "title": "MLK Spring cleaning",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-19T13:00:00+08:00",
+      "end": "2026-12-19T14:00:00+08:00",
+      "all_day": false,
+      "title": "MWM ADHD Assessment (4 hrs)",
       "calendar": "ivyyypotatopls@gmail.com"
     }
   ]
