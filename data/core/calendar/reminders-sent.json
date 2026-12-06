@@ -1753,13 +1753,6 @@
     {
       "id": "food-dinner-1853",
       "at": "2026-12-02 18:54",
-      "utc": "2026-12-02T10:54:26.656Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-02 18:53"
-    },
-    {
-      "id": "food-dinner-1853",
-      "at": "2026-12-02 18:54",
       "utc": "2026-12-02T10:54:46.540Z",
       "text": "Dinner time, about 710 kcal of room\nLunch is in, a good spread ✍️\n\n🍽️ ▰▰▰▰▱▱▱▱▱▱ 41% · ~490 of 1,200 kcal\n🏃 Cardio U was on this morning, send it if it happened\n💧 Water still at 0\n~ some of today is estimated\n\nThere's room for a proper plate tonight: chicken or fish, plenty of veg and a bowl of rice. Had a breakfast too? Add it in with dinner."
     },
@@ -2330,6 +2323,13 @@
       "at": "2026-12-06 17:54",
       "utc": "2026-12-06T09:54:52.850Z",
       "text": "Sunday's feedback list, ready to forward\nNo new ones this week, so it's the same set 👍\n\n🔗 Archived chats never get linked\n📱 Luna: short phrases, grouped, gaps, an emoji each\n🏋️ Workouts shown alongside my calories\n😊 One emoji per Luna point\n📱 Luna in short points with space between\n⏰ Luna on the exact minute I choose\n🍽️ Food nudges even when nothing's logged\n💬 A setup question stays open if I switch topic\n⏰ Reminders right on their set time\n🗓️ Reminder ideas from my calendar\n🔔 My reminders shown after every change\n📊 The 3-column table for ideas and reminders\n📊 Recommendations in a small phone table\n⏰ Messages on time, never an hour late\n📨 Send it now = send it now\n💾 Saves land the first time\n🌙 Only my own jobs run in the background\n📱 Phone first: lists, not wide tables\n🙈 No tech talk in my chats\n🔒 Only my own notes change\n💬 All feedback to my Any Feedback chat"
+    },
+    {
+      "id": "food-dinner-1853",
+      "at": "2026-12-06 18:54",
+      "utc": "2026-12-06T10:54:19.654Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-06 18:53"
     }
   ]
 }
