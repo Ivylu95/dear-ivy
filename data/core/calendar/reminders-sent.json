@@ -2339,6 +2339,16 @@
     },
     {
       "id": "appraisal-sun-pm",
+<<<<<<< HEAD
+=======
+      "at": "2026-12-06 19:54",
+      "utc": "2026-12-06T11:54:52.754Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-06 19:53"
+    },
+    {
+      "id": "appraisal-sun-pm",
+>>>>>>> origin/main
       "at": "2026-12-06 19:55",
       "utc": "2026-12-06T11:55:12.676Z",
       "text": "Last stretch on your MLK appraisal\nYou've already put in two sessions on it 👏\n\n✍️ Wrap up the last bits tonight\n📤 Submit it first thing Monday\n\nFinish it, then let yourself rest."
