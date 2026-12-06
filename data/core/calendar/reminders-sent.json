@@ -164,10 +164,10 @@
       "lastUtc": "2026-11-12T15:55:07.681Z"
     },
     "food-breakfast-0753": {
-      "sent": 25,
+      "sent": 26,
       "first": "2026-11-12 08:00",
-      "last": "2026-12-06 07:54",
-      "lastUtc": "2026-12-05T23:54:58.678Z"
+      "last": "2026-12-07 07:55",
+      "lastUtc": "2026-12-06T23:55:22.613Z"
     },
     "cancel-classpass": {
       "sent": 1,
@@ -1647,12 +1647,6 @@
       "due": "2026-12-02 07:53"
     },
     {
-      "id": "food-breakfast-0753",
-      "at": "2026-12-02 07:55",
-      "utc": "2026-12-01T23:55:37.323Z",
-      "text": "Wednesday bfk, middle of the week\nHalfway there 🙌\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nTwo eggs with a slice of your Gouda is about 200, with good protein to start. Add your HM matcha latte and it's about 350, with lots of room left for lunch and dinner."
-    },
-    {
       "id": "workout-catchup-cal",
       "at": "2026-12-02 08:55",
       "utc": "2026-12-02T00:55:33.490Z",
@@ -2362,6 +2356,12 @@
       "at": "2026-12-06 23:55",
       "utc": "2026-12-06T15:55:18.157Z",
       "text": "Your week, Monday to Sunday\nEleven sessions across six days 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under\n🍽️ Thu: in ~1,960 · out 250 · ~510 over\n🍽️ Fri: in ~1,980 · out 400 · ~380 over\n🍽️ Sat: in ~1,160 · out 250 · ~290 under\n🍽️ Sun: in ~350 · out 0 · breakfast only so far\n⚖️ This week: in ~11,360 · out 1,780\n📅 December so far, week to the 6th: in ~11,360 · out 1,780\n\nSaturday's salad and anything since breakfast today aren't in yet; tell me and the week updates.\n~ some of this is estimated"
+    },
+    {
+      "id": "food-breakfast-0753",
+      "at": "2026-12-07 07:55",
+      "utc": "2026-12-06T23:55:22.613Z",
+      "text": "Monday bfk, appraisal night ahead\nA new week, nothing logged yet\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour usual egg with butter and a Gouda slice is about 180, some protein to carry you into a busy Monday, with lots of room left for lunch and dinner."
     }
   ]
 }
