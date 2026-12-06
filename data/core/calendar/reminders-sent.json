@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 57,
+      "sent": 58,
       "first": "2026-11-07 20:56",
-      "last": "2026-12-06 20:55",
-      "lastUtc": "2026-12-06T12:55:15.998Z"
+      "last": "2026-12-06 22:54",
+      "lastUtc": "2026-12-06T14:54:40.192Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -1987,12 +1987,6 @@
       "due": "2026-12-04 20:53"
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-04 20:54",
-      "utc": "2026-12-04T12:54:52.537Z",
-      "text": "Kitchen closes at 10 tonight\nTwo HIITs in one day, nicely done 💪\n\n🌙 Still fancy something? Have it before 10.\n😴 After that, rest easy till bfk."
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-04 20:54",
       "utc": "2026-12-04T12:54:53.562Z",
@@ -2362,6 +2356,12 @@
       "utc": "2026-12-06T14:54:19.580Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 22:00"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-06 22:54",
+      "utc": "2026-12-06T14:54:40.192Z",
+      "text": "10 pm, food's wrapped for today\n\n🌙 Nothing more till bfk tomorrow.\n💧 Thirsty? Water's always fine.\n😴 Wind down and sleep well."
     }
   ]
 }
