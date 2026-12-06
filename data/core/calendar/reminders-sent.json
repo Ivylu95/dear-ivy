@@ -492,6 +492,12 @@
       "first": "2026-12-06 11:54",
       "last": "2026-12-06 11:54",
       "lastUtc": "2026-12-06T03:54:51.542Z"
+    },
+    "appraisal-sun-pm": {
+      "sent": 1,
+      "first": "2026-12-06 19:55",
+      "last": "2026-12-06 19:55",
+      "lastUtc": "2026-12-06T11:55:12.676Z"
     }
   },
   "sent": [
@@ -2330,6 +2336,12 @@
       "at": "2026-12-06 18:54",
       "utc": "2026-12-06T10:54:44.510Z",
       "text": "Dinner time, about 850 kcal of room\nBreakfast is logged, a good start ✍️\n\n🍽️ ▰▰▰▱▱▱▱▱▱▱ 29% · ~350 of 1,200 kcal\n🥪 Lunch isn't in yet\n~ some of today is estimated\n\nIf you did have lunch, send it along with dinner so the day adds up. If not, there's room for a proper plate tonight: lean meat or tofu with veg and a bowl of rice."
+    },
+    {
+      "id": "appraisal-sun-pm",
+      "at": "2026-12-06 19:55",
+      "utc": "2026-12-06T11:55:12.676Z",
+      "text": "Last stretch on your MLK appraisal\nYou've already put in two sessions on it 👏\n\n✍️ Wrap up the last bits tonight\n📤 Submit it first thing Monday\n\nFinish it, then let yourself rest."
     }
   ]
 }
