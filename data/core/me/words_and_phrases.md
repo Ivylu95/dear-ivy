@@ -11,6 +11,7 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-03 | Nuanced · Meticulous · Candid · Resilient · Pragmatic · Impeccable · Endearing · Poignant · Whimsical · Serene · Tedious · Ambivalent · Exhilarating · Articulate |
 | 2026-12-04 | Gregarious · Ubiquitous · Conscientious |
 | 2026-12-05 | Eloquent · Tenacious · Serendipity |
+| 2026-12-06 | Intuitive · Resourceful · Diligent |
 
 ## Phrases given
 
@@ -19,3 +20,4 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-03 | Live vicariously through someone · A blessing in disguise · Read between the lines · The elephant in the room · A double-edged sword · Take it with a grain of salt · On the same wavelength · Bite off more than you can chew · The silver lining · Go down a rabbit hole · Hit the nail on the head · A breath of fresh air · Wear your heart on your sleeve · Food for thought · Cut to the chase · In hindsight |
 | 2026-12-04 | Strike while the iron is hot · Leave no stone unturned |
 | 2026-12-05 | Go the extra mile · Back to square one |
+| 2026-12-06 | Play it by ear · Take it in stride |

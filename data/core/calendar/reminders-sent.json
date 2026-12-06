@@ -464,16 +464,16 @@
       "lastUtc": "2026-12-02T11:55:34.234Z"
     },
     "news-of-the-day-3": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-05 13:55",
-      "lastUtc": "2026-12-05T05:55:04.674Z"
+      "last": "2026-12-06 13:54",
+      "lastUtc": "2026-12-06T05:54:52.457Z"
     },
     "words-of-the-day-2pm": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-05 13:55",
-      "lastUtc": "2026-12-05T05:55:05.653Z"
+      "last": "2026-12-06 13:54",
+      "lastUtc": "2026-12-06T05:54:58.954Z"
     },
     "appraisal-sat": {
       "sent": 1,
@@ -2305,6 +2305,18 @@
       "utc": "2026-12-06T05:54:30.286Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 13:53"
+    },
+    {
+      "id": "news-of-the-day-3",
+      "at": "2026-12-06 13:54",
+      "utc": "2026-12-06T05:54:52.457Z",
+      "text": "Your Sunday news, just three\n\n🚗 Tuas Checkpoint jam: ICA asks drivers to skip non-essential trips to Johor via Tuas for now. The roads are badly backed up. If you planned a JB trip, check the traffic first.\nSource: asiaone.com/singapore\n\n💼 Jobs in 2026: MOM says fewer people changed jobs this year, 5.7% against 6.2% last year. Job security was the top reason people stayed. Job openings also dropped a little, so it's a steadier but slower market.\nSource: mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026\n\n🏢 HDB ceiling fall: part of a lift lobby ceiling in a Jurong West block came down, showing metal bars and wires. No one was reported hurt. If you see cracks or bulging in your block, you can report it on the OneService app.\nSource: mothership.sg"
+    },
+    {
+      "id": "words-of-the-day-2pm",
+      "at": "2026-12-06 13:54",
+      "utc": "2026-12-06T05:54:58.954Z",
+      "text": "Today's words and phrases\n\n🧭 Intuitive: you just sense what's right, without being told.\n\"She's so intuitive with the kids, she knows when one needs a hug.\"\n\n🛠️ Resourceful: good at finding a way with what you have.\n\"No glue? She used tape. So resourceful.\"\n\n🌱 Diligent: works hard and steady, step by step.\n\"He's diligent, he finishes his work every single day.\"\n\n🎵 Play it by ear: decide as you go, no fixed plan.\n\"Not sure what we'll do after lunch, let's play it by ear.\"\n\n🚶 Take it in stride: handle something calmly, without fuss.\n\"The plan changed last minute, but she took it in stride.\""
     }
   ]
 }
