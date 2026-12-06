@@ -44,7 +44,7 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-12-18 | MLK spring cleaning | From her Google Calendar |
 | 2026-12-19 | ~~MLK PTC~~ — no longer on (told 2026-12-04) | From her Google Calendar |
 | 2026-12-19 13:00–16:00 | MWM: ADHD intake assessment | Told 2026-12-04 (her Google Calendar shows 1–2 pm, titled 4 hrs) → data/therapy/adhd/assessment_options.md |
-| 2026-12-07 | Submit MLK appraisal (aim: done by Sun 6 Dec night) | Told 2026-12-05 |
+| 2026-12-07 | Submit MLK appraisal: aim Mon 7 Dec night, latest Tue 8 Dec lunch time (moved on 2026-12-06) | Told 2026-12-05 |
 | 2026-12-06 13:00 | Pick Del up from the airport; no Pilates on Sunday anymore (told 2026-12-05) | Told 2026-12-05 |
 | 2027-02-19 09:30 | IMH appointment | Told 2026-12-04 |
 | 2026-12-21 | MLK class promotion day | From her Google Calendar |
