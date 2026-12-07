@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 59,
+      "sent": 60,
       "first": "2026-11-07 20:56",
-      "last": "2026-12-07 20:55",
-      "lastUtc": "2026-12-07T12:55:09.346Z"
+      "last": "2026-12-07 22:54",
+      "lastUtc": "2026-12-07T14:54:47.154Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -2045,12 +2045,6 @@
       "due": "2026-12-05 20:53"
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-05 20:54",
-      "utc": "2026-12-05T12:54:57.602Z",
-      "text": "Last call for food tonight\nStrength and Pilates in one day, nicely done 💪\n\n🥗 Your salad's still waiting, so have it soon.\n🌙 Kitchen closes at 10."
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-05 20:54",
       "utc": "2026-12-05T12:54:58.590Z",
@@ -2446,6 +2440,12 @@
       "utc": "2026-12-07T14:54:33.403Z",
       "claimed": "cc-routine",
       "due": "2026-12-07 22:00"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-07 22:54",
+      "utc": "2026-12-07T14:54:47.154Z",
+      "text": "Kitchen's shut for tonight\n\n🌙 Food's done till bfk tomorrow.\n🍵 A warm drink is fine if you want something.\n😴 Sleep well."
     }
   ]
 }
