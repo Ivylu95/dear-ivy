@@ -510,6 +510,12 @@
       "first": "2026-12-07 19:55",
       "last": "2026-12-07 19:55",
       "lastUtc": "2026-12-07T11:55:03.885Z"
+    },
+    "food-breakfast-diet": {
+      "sent": 1,
+      "first": "2026-12-08 07:54",
+      "last": "2026-12-08 07:54",
+      "lastUtc": "2026-12-07T23:54:59.283Z"
     }
   },
   "sent": [
@@ -1704,13 +1710,6 @@
       "text": "Tonight's the last chance for your IRAS tax\n\n🧾 Pay it before midnight\n✅ Already sorted? Ignore this one"
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-12-02 23:55",
-      "utc": "2026-12-02T15:55:08.911Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-02 23:00"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-12-03 07:54",
       "utc": "2026-12-02T23:54:59.784Z",
@@ -2453,6 +2452,12 @@
       "at": "2026-12-07 23:55",
       "utc": "2026-12-07T15:55:16.156Z",
       "text": "Your week, Monday so far\nA fresh week starts today\n\n🍽️ Mon: in ~2,710 · out 0 · ~1,510 over\n⚖️ Week so far: in ~2,710 · out 0\n\nThis morning's Power isn't counted yet; tell me if you went and Monday updates.\n~ some of this is estimated"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-08 07:54",
+      "utc": "2026-12-07T23:54:59.283Z",
+      "text": "Morning! Breakfast time soon\n\n🍽️ Nothing logged yet today\n🔥 1,200 kcal of room for the day\n\nSomething with protein to start, like eggs with your HM matcha latte, then send it over to log.\n\n🌱 Eat slowly today, and stop when you feel comfortably full."
     }
   ]
 }
