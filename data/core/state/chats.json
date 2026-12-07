@@ -21,13 +21,19 @@
     },
     {
       "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-      "title": "🍽️ Calories and Fitness",
+      "title": "🥦 Calories and Fitness 🏋🏻‍♀️",
       "title_from": "app",
       "for": "calories, nutrition and fitness: what she eats, drinks and takes, plus her workouts, training plan, sets and reps, and ankle routine",
       "kind": "everyday",
       "state": "open",
       "modules": [
         "fitness"
+      ],
+      "formerly": [
+        {
+          "title": "🍽️ Calories and Fitness",
+          "until": "2026-12-07"
+        }
       ]
     },
     {
