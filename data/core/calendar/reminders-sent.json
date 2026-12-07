@@ -464,16 +464,16 @@
       "lastUtc": "2026-12-02T11:55:34.234Z"
     },
     "news-of-the-day-3": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-06 13:54",
-      "lastUtc": "2026-12-06T05:54:52.457Z"
+      "last": "2026-12-07 13:55",
+      "lastUtc": "2026-12-07T05:55:18.018Z"
     },
     "words-of-the-day-2pm": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-06 13:54",
-      "lastUtc": "2026-12-06T05:54:58.954Z"
+      "last": "2026-12-07 13:55",
+      "lastUtc": "2026-12-07T05:55:23.441Z"
     },
     "appraisal-sat": {
       "sent": 1,
@@ -2394,6 +2394,18 @@
       "at": "2026-12-07 12:55",
       "utc": "2026-12-07T04:55:04.891Z",
       "text": "Lunch soon, bfk and a snack are in\nA steady start to the day ☀️\n\n🔥 ▰▰▰▰▰▱▱▱▱▱ 52% of 1,200 kcal\n~580 kcal room for the rest of today\n🏃‍♀️ Power at 6am isn't logged yet, add it if you went\n\nProtein is low so far. Sliced fish soup with rice, or yong tau foo in clear soup, is about 400 and adds around 25 g, with room left for dinner.\n\n~ some of today is estimated"
+    },
+    {
+      "id": "news-of-the-day-3",
+      "at": "2026-12-07 13:55",
+      "utc": "2026-12-07T05:55:18.018Z",
+      "text": "Your Monday news, three quick ones\n\n🍜 Hawker centres closing this week for cleaning: Old Airport Road (to 10 Dec), Bedok Interchange (to 11 Dec), Newton, Adam Road and Bukit Panjang (7 to 8 Dec), Amoy Street (12 to 13 Dec). Check before you head out for lunch.\nSource: sethlui.com/hawker-centre-closure-guide-2026-singapore\n\n🕒 Overtime rules under review: a work group is looking at Part 4 of the Employment Act. That's the part that gives overtime pay and rest days to workers earning up to $2,600. No new numbers or start date yet, so nothing changes for now.\nSource: dentons.rodyk.com/en/insights/alerts/2026/november/2/singapore-employment-law-in-2026\n\n🚨 Scam warning: a man is being charged over calls pretending to be from MAS and OCBC. Real banks and MAS never ask you to move money or share your OTP. If unsure, hang up and call the bank's own number.\nSource: asiaone.com/singapore"
+    },
+    {
+      "id": "words-of-the-day-2pm",
+      "at": "2026-12-07 13:55",
+      "utc": "2026-12-07T05:55:23.441Z",
+      "text": "Monday's words and phrases\n\n🤝 Diplomatic: says hard things in a kind, careful way.\n\"She was very diplomatic when the parents disagreed.\"\n\n🎉 Spontaneous: done on the spot, without planning.\n\"We made a spontaneous trip to the beach after work.\"\n\n☀️ Exuberant: full of energy and joy.\n\"The kids were so exuberant on sports day.\"\n\n🧊 Break the ice: get people chatting when it feels awkward.\n\"I told a silly joke to break the ice at the meeting.\"\n\n⚽ Get the ball rolling: start something off.\n\"Let's get the ball rolling on the Christmas party plans.\""
     }
   ]
 }
