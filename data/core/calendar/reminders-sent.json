@@ -1706,20 +1706,6 @@
     {
       "id": "antidepressant-2053",
       "at": "2026-12-02 20:55",
-      "utc": "2026-12-02T12:55:09.892Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-02 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-12-02 20:55",
-      "utc": "2026-12-02T12:55:09.953Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-02 20:53"
-    },
-    {
-      "id": "antidepressant-2053",
-      "at": "2026-12-02 20:55",
       "utc": "2026-12-02T12:55:37.345Z",
       "text": "Wednesday night meds\n\n💊 Take tonight's as you get ready for bed."
     },
@@ -1957,13 +1943,6 @@
       "at": "2026-12-04 20:54",
       "utc": "2026-12-04T12:54:54.425Z",
       "text": "Morning and evening HIIT, both logged 💪\n\n🦶 Any extra moving today? A walk or ankle routine counts.\n📝 Got sets and reps? Send them over."
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-04 22:54",
-      "utc": "2026-12-04T14:54:25.061Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-04 22:00"
     },
     {
       "id": "no-snacks-after-10",
@@ -2446,6 +2425,27 @@
       "at": "2026-12-07 19:55",
       "utc": "2026-12-07T11:55:03.885Z",
       "text": "Dinner's logged, thanks for keeping up\nAll three meals in today\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ ~188%\n🍽️ eaten ~2,250 of 1,200 · ~1,050 over\n🏋️ no workout logged today yet\n\nNo room left in today's budget, so no food to suggest tonight. ~ some of today is estimated\n\nTomorrow's a fresh page. One steady meal at a time is all it takes."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-07 20:54",
+      "utc": "2026-12-07T12:54:48.803Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-07 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-07 20:54",
+      "utc": "2026-12-07T12:54:48.894Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-07 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-07 20:54",
+      "utc": "2026-12-07T12:54:48.983Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-07 20:53"
     }
   ]
 }
