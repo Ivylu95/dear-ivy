@@ -2443,6 +2443,13 @@
     },
     {
       "id": "week-cal-in-out-3",
+      "at": "2026-12-07 23:54",
+      "utc": "2026-12-07T15:54:45.754Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-07 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3",
       "at": "2026-12-07 23:55",
       "utc": "2026-12-07T15:55:16.156Z",
       "text": "Your week, Monday so far\nA fresh week starts today\n\n🍽️ Mon: in ~2,710 · out 0 · ~1,510 over\n⚖️ Week so far: in ~2,710 · out 0\n\nThis morning's Power isn't counted yet; tell me if you went and Monday updates.\n~ some of this is estimated"
