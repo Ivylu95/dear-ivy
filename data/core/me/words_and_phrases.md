@@ -12,6 +12,7 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-04 | Gregarious · Ubiquitous · Conscientious |
 | 2026-12-05 | Eloquent · Tenacious · Serendipity |
 | 2026-12-06 | Intuitive · Resourceful · Diligent |
+| 2026-12-07 | Diplomatic · Spontaneous · Exuberant |
 
 ## Phrases given
 
@@ -21,3 +22,4 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-04 | Strike while the iron is hot · Leave no stone unturned |
 | 2026-12-05 | Go the extra mile · Back to square one |
 | 2026-12-06 | Play it by ear · Take it in stride |
+| 2026-12-07 | Break the ice · Get the ball rolling |
