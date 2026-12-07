@@ -2031,13 +2031,6 @@
       "text": "Time to start your MLK appraisal\n\n📅 Due Mon 7 Dec\n🎯 Aim: done by Sun night\n\nJust opening it tonight counts. A first few lines makes tomorrow lighter."
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-05 20:54",
-      "utc": "2026-12-05T12:54:42.029Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-05 20:00"
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-05 20:54",
       "utc": "2026-12-05T12:54:42.102Z",
@@ -2446,6 +2439,13 @@
       "at": "2026-12-07 20:55",
       "utc": "2026-12-07T12:55:11.657Z",
       "text": "Power was on your calendar this morning 💪\n\n🏋️ Did you go? Strength or cardio, so I log it right.\n🚶 Anything else today? A walk or ankle routine counts.\n📝 Sets and reps too, if you kept any."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-07 22:54",
+      "utc": "2026-12-07T14:54:33.403Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-07 22:00"
     }
   ]
 }
