@@ -392,10 +392,10 @@
       "lastUtc": "2026-11-27T05:55:12.681Z"
     },
     "workout-catchup-cal": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-11-28 08:54",
-      "last": "2026-11-29 08:55",
-      "lastUtc": "2026-11-29T00:55:52.365Z"
+      "last": "2026-12-07 08:55",
+      "lastUtc": "2026-12-07T00:55:14.308Z"
     },
     "irs-sat": {
       "sent": 1,
@@ -498,6 +498,12 @@
       "first": "2026-12-06 19:55",
       "last": "2026-12-06 19:55",
       "lastUtc": "2026-12-06T11:55:12.676Z"
+    },
+    "appraisal-mon": {
+      "sent": 1,
+      "first": "2026-12-07 08:55",
+      "last": "2026-12-07 08:55",
+      "lastUtc": "2026-12-07T00:55:15.619Z"
     }
   },
   "sent": [
@@ -2362,6 +2368,18 @@
       "at": "2026-12-07 07:55",
       "utc": "2026-12-06T23:55:22.613Z",
       "text": "Monday bfk, appraisal night ahead\nA new week, nothing logged yet\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour usual egg with butter and a Gouda slice is about 180, some protein to carry you into a busy Monday, with lots of room left for lunch and dinner."
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-07 08:55",
+      "utc": "2026-12-07T00:55:14.308Z",
+      "text": "Sunday's WO?\n\n🏋️ Nothing logged for yesterday.\n\nWhat did you do, or was it a rest after Saturday's BFT and Pilates?"
+    },
+    {
+      "id": "appraisal-mon",
+      "at": "2026-12-07 08:55",
+      "utc": "2026-12-07T00:55:15.619Z",
+      "text": "Appraisal day\n\n📝 Submit your MLK appraisal today\n⏳ Before work ends"
     }
   ]
 }
