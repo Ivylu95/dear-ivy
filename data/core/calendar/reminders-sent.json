@@ -116,10 +116,10 @@
       "lastUtc": "2026-11-11T00:39:27.353Z"
     },
     "food-lunch-1253": {
-      "sent": 26,
+      "sent": 27,
       "first": "2026-11-11 12:59",
-      "last": "2026-12-06 12:54",
-      "lastUtc": "2026-12-06T04:54:51.304Z"
+      "last": "2026-12-07 12:55",
+      "lastUtc": "2026-12-07T04:55:04.891Z"
     },
     "log-now-nov11": {
       "sent": 1,
@@ -1666,12 +1666,6 @@
       "text": "Today's the last day for your IRAS tax\n\n🧾 Pay it today, Wed 2 Dec\n⏰ More nudges at 1:53 and 7:53\n\nAlready paid? Then you're all set."
     },
     {
-      "id": "food-lunch-1253",
-      "at": "2026-12-02 12:55",
-      "utc": "2026-12-02T04:55:05.509Z",
-      "text": "Lunch is in, a good spread\nEggs, ham and cheese, a solid protein start 💪\n\n🔥 ▰▰▰▰▱▱▱▱▱▱ 41% of 1,200 kcal\n~710 kcal room left\n🏃‍♀️ No workout logged yet, add Cardio U if you went\n\nBreakfast isn't in the log either, so pop it in if you had one. For dinner, fish or tofu with rice and a big plate of veg is about 450 and sits well inside the room left.\n\n~ some of today is estimated"
-    },
-    {
       "id": "iras-wed-lunch",
       "at": "2026-12-02 13:54",
       "utc": "2026-12-02T05:54:33.903Z",
@@ -2394,6 +2388,12 @@
       "utc": "2026-12-07T04:54:36.071Z",
       "claimed": "cc-routine",
       "due": "2026-12-07 12:53"
+    },
+    {
+      "id": "food-lunch-1253",
+      "at": "2026-12-07 12:55",
+      "utc": "2026-12-07T04:55:04.891Z",
+      "text": "Lunch soon, bfk and a snack are in\nA steady start to the day ☀️\n\n🔥 ▰▰▰▰▰▱▱▱▱▱ 52% of 1,200 kcal\n~580 kcal room for the rest of today\n🏃‍♀️ Power at 6am isn't logged yet, add it if you went\n\nProtein is low so far. Sliced fish soup with rice, or yong tau foo in clear soup, is about 400 and adds around 25 g, with room left for dinner.\n\n~ some of today is estimated"
     }
   ]
 }
