@@ -22,3 +22,4 @@ delete the old version.
 
 ## What I'm not willing to trade for it
 
+- 2026-12-07: She is on a weight loss journey and wants to be reminded to mind what she eats, at least twice a day. Her words: *"remind me that I'm on a weight loss journey and mind what I eat"*, *"can remind me of my diet at least twice a day"*. The meal nudges carry a short diet line, worded differently each day, as she asked.
