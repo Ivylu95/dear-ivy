@@ -504,6 +504,12 @@
       "first": "2026-12-07 08:55",
       "last": "2026-12-07 08:55",
       "lastUtc": "2026-12-07T00:55:15.619Z"
+    },
+    "food-dinner-diet": {
+      "sent": 1,
+      "first": "2026-12-07 18:54",
+      "last": "2026-12-07 18:54",
+      "lastUtc": "2026-12-07T10:54:52.882Z"
     }
   },
   "sent": [
@@ -2420,6 +2426,12 @@
       "at": "2026-12-07 17:55",
       "utc": "2026-12-07T09:55:00.151Z",
       "text": "Small snack on the way home\nPorridge made a good warm lunch 🥣\n\n🔥 ▓▓▓▓▓▓▓▓▓░ 93%, about 80 kcal of room left\n~ some of today is estimated\n\n🥚 Protein is light today. A boiled egg fits that room nicely, or half a small pot of plain Greek yogurt."
+    },
+    {
+      "id": "food-dinner-diet",
+      "at": "2026-12-07 18:54",
+      "utc": "2026-12-07T10:54:52.882Z",
+      "text": "Dinner's logged, thanks for keeping up\nEvery meal down today, nothing missed\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ ~188%\n🍽️ Eaten ~2,250 · no exercise figure\n📊 ~1,050 past your 1,200\n\n~ some of today is estimated\n\nToday's 1,200 is used up, so no more food is suggested tonight. Tomorrow's breakfast is a fresh page.\n\n🌱 Each day you log is a step on your journey, and today counts too."
     }
   ]
 }
