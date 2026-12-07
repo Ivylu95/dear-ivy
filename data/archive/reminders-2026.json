@@ -878,6 +878,13 @@
       },
       "bot": "main",
       "ended": "2026-12-07"
+    },
+    {
+      "id": "appraisal-sat",
+      "emoji": "📋",
+      "text": "Start your MLK appraisal",
+      "at": "2026-12-05 19:53",
+      "set": "2026-12-05 15:10"
     }
   ]
 }
