@@ -2362,6 +2362,20 @@
       "at": "2026-12-07 07:55",
       "utc": "2026-12-06T23:55:22.613Z",
       "text": "Monday bfk, appraisal night ahead\nA new week, nothing logged yet\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour usual egg with butter and a Gouda slice is about 180, some protein to carry you into a busy Monday, with lots of room left for lunch and dinner."
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-07 08:54",
+      "utc": "2026-12-07T00:54:44.477Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-07 08:53"
+    },
+    {
+      "id": "appraisal-mon",
+      "at": "2026-12-07 08:54",
+      "utc": "2026-12-07T00:54:44.544Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-07 08:53"
     }
   ]
 }
