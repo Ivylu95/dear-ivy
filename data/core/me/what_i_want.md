@@ -15,11 +15,10 @@ delete the old version.
   - 2026-11-12: asked again for 1,000, as a stricter line to keep herself on track while still eating 1,200. Her words: *"I know I'm supposed to consume 1200 calories, but could you just change my total intake to 1000? I will still consume 1200 on my own accords, but I just want to put 1000 on the lower side so I can keep myself on track."* Kept 1,200; pointed her to a doctor or dietitian for anything lower, without arguing it again. Minutes later, on seeing the table: *"No, it should be versus 1000 cal. Please change it and calculate accordingly."* Kept 1,200 again, briefly.
   - 2026-11-16: she said *"I'm 45kg"*, which is below the 46 kg the plan of 2026-10-03 was set to stop at; I had said then that I would stop helping with weight loss at 46 kg. Said once, kindly, that I'm keeping to that and that a GP or dietitian is the right person to be alongside her now. Her response: not yet known.
   - 2026-11-21: *"I think I'm like 53kg now. Gonna go down to my usual weight of 45kg. Remind me to eat lesser, half portion etc."* This doesn't match 2026-11-16 (*"I'm 45kg"*); which she meant: not yet known. I said I won't set a reminder to eat less or at half portions (already on 1,200 and training; night eating follows eating too little). Offered a reminder for her afternoon snack instead. Her response: not yet known → `data/core/journal/2026-11-21.md`.
+  - 2026-12-07: She is on a weight loss journey and wants to be reminded to mind what she eats, at least twice a day. Her words: *"remind me that I'm on a weight loss journey and mind what I eat"*, *"can remind me of my diet at least twice a day"*. The meal nudges carry a short diet line, worded differently each day, as she asked.
 
 - **In a partner (told 2026-10-05):** *"I think having my brain stimulated it's very important to me."*
 
 ## What I want from myself
 
 ## What I'm not willing to trade for it
-
-- 2026-12-07: She is on a weight loss journey and wants to be reminded to mind what she eats, at least twice a day. Her words: *"remind me that I'm on a weight loss journey and mind what I eat"*, *"can remind me of my diet at least twice a day"*. The meal nudges carry a short diet line, worded differently each day, as she asked.
