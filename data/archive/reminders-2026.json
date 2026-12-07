@@ -778,6 +778,46 @@
       "at": "2026-12-08 13:53",
       "set": "2026-12-06 22:15",
       "ended": "2026-12-06"
+    },
+    {
+      "id": "appraisal-mon-lunch",
+      "emoji": "📋",
+      "text": "Submit your MLK appraisal: use your break",
+      "at": "2026-12-07 13:53",
+      "set": "2026-12-06 22:15",
+      "ended": "2026-12-07"
+    },
+    {
+      "id": "appraisal-mon-eve",
+      "emoji": "📋",
+      "text": "Submit your MLK appraisal tonight",
+      "at": "2026-12-07 19:53",
+      "set": "2026-12-06 22:15",
+      "ended": "2026-12-07"
+    },
+    {
+      "id": "appraisal-mon-late",
+      "emoji": "⚠️",
+      "text": "Submit your MLK appraisal: before bed, latest tomorrow lunch",
+      "at": "2026-12-07 21:53",
+      "set": "2026-12-06 22:15",
+      "ended": "2026-12-07"
+    },
+    {
+      "id": "appraisal-tue-lunch",
+      "emoji": "⚠️",
+      "text": "Submit your MLK appraisal: use your break",
+      "at": "2026-12-08 13:53",
+      "set": "2026-12-06 22:20",
+      "ended": "2026-12-07"
+    },
+    {
+      "id": "appraisal-tue-final",
+      "emoji": "🚨",
+      "text": "Final: submit your MLK appraisal tonight",
+      "at": "2026-12-08 21:53",
+      "set": "2026-12-06 22:20",
+      "ended": "2026-12-07"
     }
   ]
 }

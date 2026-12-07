@@ -252,39 +252,46 @@
       "set": "2026-12-05 15:10"
     },
     {
-      "id": "appraisal-mon-lunch",
-      "emoji": "📋",
-      "text": "Submit your MLK appraisal: use your break",
-      "at": "2026-12-07 13:53",
-      "set": "2026-12-06 22:15"
-    },
-    {
-      "id": "appraisal-mon-eve",
-      "emoji": "📋",
-      "text": "Submit your MLK appraisal tonight",
-      "at": "2026-12-07 19:53",
-      "set": "2026-12-06 22:15"
-    },
-    {
-      "id": "appraisal-mon-late",
-      "emoji": "⚠️",
-      "text": "Submit your MLK appraisal: before bed, latest tomorrow lunch",
-      "at": "2026-12-07 21:53",
-      "set": "2026-12-06 22:15"
-    },
-    {
-      "id": "appraisal-tue-lunch",
-      "emoji": "⚠️",
-      "text": "Submit your MLK appraisal: use your break",
+      "id": "lp-tue",
+      "emoji": "💡",
+      "text": "Think about LP for Tod and PG",
       "at": "2026-12-08 13:53",
-      "set": "2026-12-06 22:20"
+      "set": "2026-12-07 09:00"
     },
     {
-      "id": "appraisal-tue-final",
-      "emoji": "🚨",
-      "text": "Final: submit your MLK appraisal tonight",
-      "at": "2026-12-08 21:53",
-      "set": "2026-12-06 22:20"
+      "id": "lp-wed",
+      "emoji": "💡",
+      "text": "Think about LP for Tod and PG",
+      "at": "2026-12-09 13:53",
+      "set": "2026-12-07 09:00"
+    },
+    {
+      "id": "pg-mv-fri",
+      "emoji": "📚",
+      "text": "Start prepping the PG MV lesson",
+      "at": "2026-12-11 19:53",
+      "set": "2026-12-07 09:00"
+    },
+    {
+      "id": "pg-mv-sat",
+      "emoji": "📚",
+      "text": "Finish prepping the PG MV lesson tonight",
+      "at": "2026-12-12 17:53",
+      "set": "2026-12-07 09:00"
+    },
+    {
+      "id": "ask-joel-sat",
+      "emoji": "🏠",
+      "text": "Ask Joel about the HDB surrender appt",
+      "at": "2026-12-12 10:53",
+      "set": "2026-12-07 09:00"
+    },
+    {
+      "id": "ask-joel-sun",
+      "emoji": "🏠",
+      "text": "Ask Joel again: HDB surrender appt",
+      "at": "2026-12-13 10:53",
+      "set": "2026-12-07 09:00"
     }
   ]
 }
