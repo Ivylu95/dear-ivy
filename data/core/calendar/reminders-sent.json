@@ -2556,6 +2556,13 @@
       "at": "2026-12-08 23:54",
       "utc": "2026-12-08T15:54:51.035Z",
       "text": "Your week, Monday to Tuesday\nSalmon and eggs at lunch today 🍣\n\n🍽️ Mon: in ~2,710 · out 0 · ~1,510 over\n🍽️ Tue: in ~2,160 · out 0 · ~960 over\n⚖️ Week so far: in ~4,860 · out 0\n\nOut stays at 0 until a workout is logged for either day.\n~ some of this is estimated"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-09 07:54",
+      "utc": "2026-12-08T23:54:19.134Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-09 07:53"
     }
   ]
 }
