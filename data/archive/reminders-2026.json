@@ -905,6 +905,13 @@
         "url": "https://claude.ai/code/session_01LwMBzJowLSHhLcVvr1LV5m",
         "title": "Ivy introduction"
       }
+    },
+    {
+      "id": "appraisal-sun-pm",
+      "emoji": "📋",
+      "text": "Finish your MLK appraisal tonight",
+      "at": "2026-12-06 19:53",
+      "set": "2026-12-05 15:10"
     }
   ]
 }
