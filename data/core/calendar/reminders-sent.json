@@ -1631,13 +1631,6 @@
       "text": "IRAS tax: tomorrow is the last day\n\nYour lunch break is a good gap to pay it. A few minutes, then it's off your mind."
     },
     {
-      "id": "snack-before-home",
-      "at": "2026-12-01 16:54",
-      "utc": "2026-12-01T08:54:02.715Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-01 16:30"
-    },
-    {
       "id": "iras-tue-eve",
       "at": "2026-12-01 19:55",
       "utc": "2026-12-01T11:55:10.864Z",
@@ -2541,8 +2534,22 @@
     {
       "id": "snack-before-home",
       "at": "2026-12-08 16:54",
+      "utc": "2026-12-08T08:54:19.934Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 16:30"
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-08 16:54",
       "utc": "2026-12-08T08:54:36.594Z",
       "text": "Snack time before the ride home\nSalmon and eggs made a solid lunch 🐟\n\n🔥 ▓▓▓▓▓▓▓▓▓▓ 117%, about 210 kcal past today's 1,200\n~ some of today is estimated\n\n🍎 If you're peckish, an apple or a few strawberries keeps it light. Lunch already brought good protein."
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-01 16:54",
+      "utc": "2026-12-01T08:54:02.715Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-01 16:30"
     }
   ]
 }
