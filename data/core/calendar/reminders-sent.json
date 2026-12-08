@@ -510,6 +510,12 @@
       "first": "2026-12-07 19:55",
       "last": "2026-12-07 19:55",
       "lastUtc": "2026-12-07T11:55:03.885Z"
+    },
+    "food-breakfast-diet": {
+      "sent": 1,
+      "first": "2026-12-08 08:55",
+      "last": "2026-12-08 08:55",
+      "lastUtc": "2026-12-08T00:55:16.090Z"
     }
   },
   "sent": [
@@ -1639,13 +1645,6 @@
       "text": "Evening nudge for the IRAS tax\nLast day is Wed 2 Dec\n\n🧾 Paying tonight leaves tomorrow free\n✅ Done already? Then you're all clear"
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-12-02 08:55",
-      "utc": "2026-12-02T00:55:33.490Z",
-      "held": true,
-      "why": "yesterday's workout already logged"
-    },
-    {
       "id": "iras-wed-am",
       "at": "2026-12-02 08:55",
       "utc": "2026-12-02T00:55:33.696Z",
@@ -2453,6 +2452,19 @@
       "utc": "2026-12-07T23:54:25.484Z",
       "claimed": "cc-routine",
       "due": "2026-12-08 07:53"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-08 08:55",
+      "utc": "2026-12-08T00:55:16.090Z",
+      "text": "Breakfast time, a fresh day\nNothing logged yet today\n\n🔥 ░░░░░░░░░░ 0% of 1,200\n▫️ The whole 1,200 is still there\n\n🍳 Your HM matcha latte (150) with 2 eggs (~140) is a steady start, with protein to keep you full till lunch.\n\nEat slowly and stop when you feel satisfied, not stuffed."
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-08 08:55",
+      "utc": "2026-12-08T00:55:16.184Z",
+      "held": true,
+      "why": "on her calendar; logged"
     }
   ]
 }
