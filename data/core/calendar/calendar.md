@@ -46,6 +46,7 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-12-19 13:00–16:00 | MWM: ADHD intake assessment | Told 2026-12-04 (her Google Calendar shows 1–2 pm, titled 4 hrs) → data/therapy/adhd/assessment_options.md |
 | 2026-12-07 | Submit MLK appraisal: done (told 2026-12-07) | Told 2026-12-05 |
 | 2026-12-08 | Think of LP (lesson plan) for Tod and PG, also Wed 9 Dec | Told 2026-12-07 |
+| 2026-12-10 16:15 | Submit MLK claims, latest before 4:15 pm | Told 2026-12-09 |
 | 2026-12-12 | Prep PG MV lesson, by Sat night | Told 2026-12-07 |
 | 2026-12-12 | Ask Joel about the HDB surrender appointment, also Sun 13 Dec | Told 2026-12-07 |
 | 2026-12-06 13:00 | Pick Del up from the airport; no Pilates on Sunday anymore (told 2026-12-05) | Told 2026-12-05 |
