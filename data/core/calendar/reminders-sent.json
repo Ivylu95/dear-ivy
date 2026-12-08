@@ -506,10 +506,10 @@
       "lastUtc": "2026-12-07T00:55:15.619Z"
     },
     "food-dinner-diet": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-07 19:55",
-      "last": "2026-12-07 19:55",
-      "lastUtc": "2026-12-07T11:55:03.885Z"
+      "last": "2026-12-08 18:54",
+      "lastUtc": "2026-12-08T10:54:45.693Z"
     },
     "food-breakfast-diet": {
       "sent": 1,
@@ -2550,6 +2550,12 @@
       "utc": "2026-12-08T10:54:26.277Z",
       "claimed": "cc-routine",
       "due": "2026-12-08 18:53"
+    },
+    {
+      "id": "food-dinner-diet",
+      "at": "2026-12-08 18:54",
+      "utc": "2026-12-08T10:54:45.693Z",
+      "text": "Dinner time, here's where today stands\nBreakfast, lunch and a snack all logged 👏\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ ~180%\n🍽️ eaten ~2,158 of 1,200 · ~958 over\n🏋️ no workout logged yet today\n\nToday's room is used up, so there's no dinner to suggest. Whatever you do have, pop it in so the day is complete. ~ some of today is estimated\n\nBeing honest in the log is the work itself, and you're doing it 🌱"
     }
   ]
 }
