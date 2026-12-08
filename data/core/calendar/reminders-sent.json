@@ -2541,6 +2541,27 @@
     },
     {
       "id": "no-snacks-after-10",
+      "at": "2026-12-08 20:54",
+      "utc": "2026-12-08T12:54:31.425Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-08 20:54",
+      "utc": "2026-12-08T12:54:31.523Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-08 20:54",
+      "utc": "2026-12-08T12:54:31.603Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 20:53"
+    },
+    {
+      "id": "no-snacks-after-10",
       "at": "2026-12-08 20:55",
       "utc": "2026-12-08T12:55:01.623Z",
       "text": "Kitchen closes in two hours\n\n🍽️ Want dinner or anything else tonight? Have it soon.\n🌙 After 10, just water or tea till morning."
