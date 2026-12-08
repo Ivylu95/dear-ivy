@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 61,
+      "sent": 62,
       "first": "2026-11-07 20:56",
-      "last": "2026-12-08 20:55",
-      "lastUtc": "2026-12-08T12:55:01.623Z"
+      "last": "2026-12-08 22:54",
+      "lastUtc": "2026-12-08T14:54:35.117Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -1768,20 +1768,6 @@
       "text": "Dinner's in, all three meals logged\nBfk, lunch and dinner all down ✍️\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ 97% · ~1,160 of 1,200 kcal, ~40 room\n🏋️ Pump this morning and Dance tonight: send them if they happened\n💧 Water still at 0 today\n~ some of today is estimated\n\nNo need to eat more tonight. A big glass of water after Dance is the one thing left for today."
     },
     {
-      "id": "antidepressant-2053",
-      "at": "2026-12-03 20:55",
-      "utc": "2026-12-03T12:55:20.135Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-03 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-12-03 20:55",
-      "utc": "2026-12-03T12:55:20.233Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-03 20:53"
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-12-03 23:55",
       "utc": "2026-12-03T15:55:07.338Z",
@@ -2030,13 +2016,6 @@
       "text": "BFT strength and Pilates are in the log 💪\n\n🚶 Anything else today? A walk or the ankle routine counts.\n📝 Send sets and reps if you noted any."
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-05 22:54",
-      "utc": "2026-12-05T14:54:32.406Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-05 22:00"
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-12-05 23:54",
       "utc": "2026-12-05T15:54:15.752Z",
@@ -2193,12 +2172,6 @@
       "utc": "2026-12-06T12:54:55.581Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 20:53"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-06 20:55",
-      "utc": "2026-12-06T12:55:15.998Z",
-      "text": "Food window shuts at 10 tonight\n\n🍽️ Still hungry? Have something proper before then.\n🌙 From 10, the kitchen's shut until morning."
     },
     {
       "id": "antidepressant-2053",
@@ -2577,6 +2550,12 @@
       "at": "2026-12-08 20:55",
       "utc": "2026-12-08T12:55:08.191Z",
       "text": "Tuesday's workout check\n\n📅 Nothing on your calendar today.\n🏋️ Did you get a WO in? What was it?\n🚶 Even a walk or the ankle routine counts.\n📝 Sets and reps, if you kept them."
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-08 22:54",
+      "utc": "2026-12-08T14:54:35.117Z",
+      "text": "Kitchen's closed, it's 10 pm\n\n🌙 That's food done for today.\n🫖 A sip of water or tea is fine.\n🛏️ Bfk is the next stop."
     }
   ]
 }
