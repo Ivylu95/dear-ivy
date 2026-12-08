@@ -512,10 +512,10 @@
       "lastUtc": "2026-12-08T10:54:45.693Z"
     },
     "food-breakfast-diet": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-08 09:55",
-      "last": "2026-12-08 09:55",
-      "lastUtc": "2026-12-08T01:55:06.661Z"
+      "last": "2026-12-09 07:54",
+      "lastUtc": "2026-12-08T23:54:30.099Z"
     },
     "food-lunch-diet": {
       "sent": 1,
@@ -2563,6 +2563,12 @@
       "utc": "2026-12-08T23:54:19.134Z",
       "claimed": "cc-routine",
       "due": "2026-12-09 07:53"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-09 07:54",
+      "utc": "2026-12-08T23:54:30.099Z",
+      "text": "Bfk's already in\nA good early start 💪\n\n🔥 ▓▓▓▓░░░░░░ 38% · ~750 kcal of room left\n🏋️ BFT lower body later: ~150 burned, kept separate\n~ some of today is estimated\n\nFor lunch, eggs or airfried salmon with veg would carry you well to dinner.\n\nA plate with protein and veg keeps you full longer, so the afternoon sn feels easier 🥗"
     }
   ]
 }
