@@ -350,10 +350,10 @@
       "lastUtc": "2026-12-08T08:54:36.594Z"
     },
     "week-cal-in-out-3": {
-      "sent": 15,
+      "sent": 16,
       "first": "2026-11-23 23:55",
-      "last": "2026-12-07 23:55",
-      "lastUtc": "2026-12-07T15:55:16.156Z"
+      "last": "2026-12-08 23:54",
+      "lastUtc": "2026-12-08T15:54:51.035Z"
     },
     "irs-thu": {
       "sent": 1,
@@ -1768,12 +1768,6 @@
       "text": "Dinner's in, all three meals logged\nBfk, lunch and dinner all down ✍️\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ 97% · ~1,160 of 1,200 kcal, ~40 room\n🏋️ Pump this morning and Dance tonight: send them if they happened\n💧 Water still at 0 today\n~ some of today is estimated\n\nNo need to eat more tonight. A big glass of water after Dance is the one thing left for today."
     },
     {
-      "id": "week-cal-in-out-3",
-      "at": "2026-12-03 23:55",
-      "utc": "2026-12-03T15:55:27.758Z",
-      "text": "Your week, Monday to Thursday\nDance and BFT strength today 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under (supper and rice now in)\n🍽️ Thu: in ~1,660 · out 250 · ~210 over\n⚖️ Week so far: in ~7,570 · out 1,130\n\n~ some of this is estimated"
-    },
-    {
       "id": "food-breakfast-0753",
       "at": "2026-12-04 07:54",
       "utc": "2026-12-03T23:54:38.618Z",
@@ -2556,6 +2550,12 @@
       "utc": "2026-12-08T15:54:28.629Z",
       "claimed": "cc-routine",
       "due": "2026-12-08 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-08 23:54",
+      "utc": "2026-12-08T15:54:51.035Z",
+      "text": "Your week, Monday to Tuesday\nSalmon and eggs at lunch today 🍣\n\n🍽️ Mon: in ~2,710 · out 0 · ~1,510 over\n🍽️ Tue: in ~2,160 · out 0 · ~960 over\n⚖️ Week so far: in ~4,860 · out 0\n\nOut stays at 0 until a workout is logged for either day.\n~ some of this is estimated"
     }
   ]
 }
