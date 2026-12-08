@@ -464,16 +464,16 @@
       "lastUtc": "2026-12-02T11:55:34.234Z"
     },
     "news-of-the-day-3": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-07 13:55",
-      "lastUtc": "2026-12-07T05:55:18.018Z"
+      "last": "2026-12-08 13:55",
+      "lastUtc": "2026-12-08T05:55:25.647Z"
     },
     "words-of-the-day-2pm": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-04 13:55",
-      "last": "2026-12-07 13:55",
-      "lastUtc": "2026-12-07T05:55:23.441Z"
+      "last": "2026-12-08 13:55",
+      "lastUtc": "2026-12-08T05:55:32.103Z"
     },
     "appraisal-sat": {
       "sent": 1,
@@ -522,6 +522,12 @@
       "first": "2026-12-08 12:54",
       "last": "2026-12-08 12:54",
       "lastUtc": "2026-12-08T04:54:59.423Z"
+    },
+    "lp-tue": {
+      "sent": 1,
+      "first": "2026-12-08 13:55",
+      "last": "2026-12-08 13:55",
+      "lastUtc": "2026-12-08T05:55:33.310Z"
     }
   },
   "sent": [
@@ -2519,6 +2525,24 @@
       "utc": "2026-12-08T05:55:12.859Z",
       "claimed": "cc-routine",
       "due": "2026-12-08 13:53"
+    },
+    {
+      "id": "news-of-the-day-3",
+      "at": "2026-12-08 13:55",
+      "utc": "2026-12-08T05:55:25.647Z",
+      "text": "Your Tuesday news, three short ones\n\n👴 Working longer: since 1 Jul, the retirement age is 64, and firms must offer re-employment up to 69. A work group has also proposed a new grant from 2028 to help firms keep older staff on. Good to know for your own career later.\nSource: mom.gov.sg/-/media/mom/documents/press-releases/2026/annex---twg-se-report.pdf\n\n👶 Parents at work: in a survey of 1,000 workers here, about 1 in 3 parents felt treated unfairly at work for having a child. If it happens to you, TAFEP is the place to go for fair work advice.\nSource: humanresourcesonline.net/nearly-one-third-of-working-parents-surveyed-in-singapore-have-felt-discriminated-against-for-having-children\n\n⚛️ Singapore and Malaysia signed a pact on nuclear safety and radiation. It's about sharing safety know-how. Singapore has not decided to build any nuclear power plant.\nSource: malaymail.com/news/malaysia/2026/12/05/malaysia-singapore-exchange-nuclear-safety-pact-as-both-weigh-nuclear-power-options-say-anwar-and-wong/246077"
+    },
+    {
+      "id": "words-of-the-day-2pm",
+      "at": "2026-12-08 13:55",
+      "utc": "2026-12-08T05:55:32.103Z",
+      "text": "Tuesday's words and phrases\n\n🔎 Inquisitive: curious, always asking questions.\n\"The kids are so inquisitive, every answer gets another why.\"\n\n💗 Empathetic: you feel what others feel.\n\"She's very empathetic, she noticed he was sad straight away.\"\n\n🧘 Composed: calm and in control.\n\"Even with the room in chaos, she stayed composed.\"\n\n📞 Touch base: check in with someone briefly.\n\"Let's touch base on Friday about the party.\"\n\n🪢 Learn the ropes: learn how things are done.\n\"The new teacher is still learning the ropes.\""
+    },
+    {
+      "id": "lp-tue",
+      "at": "2026-12-08 13:55",
+      "utc": "2026-12-08T05:55:33.310Z",
+      "text": "LP time for Tod and PG\n\nGot 15 minutes this afternoon? Jot down one idea for each class. Rough is fine, you'll pick it up again tomorrow."
     }
   ]
 }
