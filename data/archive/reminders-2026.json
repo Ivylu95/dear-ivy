@@ -892,6 +892,19 @@
       "text": "Work on your MLK appraisal",
       "at": "2026-12-06 08:53",
       "set": "2026-12-05 15:10"
+    },
+    {
+      "id": "airport-pickup-dec6",
+      "emoji": "✈️",
+      "text": "Pickup at 1 pm today",
+      "at": "2026-12-06 11:00",
+      "set": "2026-11-29 12:58",
+      "inferred": true,
+      "bot": "main",
+      "chat": {
+        "url": "https://claude.ai/code/session_01LwMBzJowLSHhLcVvr1LV5m",
+        "title": "Ivy introduction"
+      }
     }
   ]
 }

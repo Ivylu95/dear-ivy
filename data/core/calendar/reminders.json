@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-08 09:53",
+  "sent_through": "2026-12-08 12:53",
   "send": "routine",
   "reminders": [
     {
@@ -117,19 +117,6 @@
       "text": "Snack time: protein and fruit before you head home",
       "cron": "30 16 * * 1-5",
       "set": "2026-11-21 12:40"
-    },
-    {
-      "id": "airport-pickup-dec6",
-      "emoji": "✈️",
-      "text": "Pickup at 1 pm today",
-      "at": "2026-12-06 11:00",
-      "set": "2026-11-29 12:58",
-      "inferred": true,
-      "bot": "main",
-      "chat": {
-        "url": "https://claude.ai/code/session_01LwMBzJowLSHhLcVvr1LV5m",
-        "title": "Ivy introduction"
-      }
     },
     {
       "id": "pause-starts-dec13",
