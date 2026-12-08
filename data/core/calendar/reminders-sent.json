@@ -1633,13 +1633,6 @@
     {
       "id": "snack-before-home",
       "at": "2026-12-01 16:54",
-      "utc": "2026-12-01T08:54:02.715Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-01 16:30"
-    },
-    {
-      "id": "snack-before-home",
-      "at": "2026-12-01 16:54",
       "utc": "2026-12-01T08:54:16.263Z",
       "text": "Snack time before you head home\nThe cheese slice is in, good start 🧀\n\n🥚 Protein is still low today, so an egg or some yogurt\n🍌 A piece of fruit with it\n💧 Water too, the day is still at zero\n\nA good top-up after this morning's HIIT."
     },
@@ -2543,6 +2536,13 @@
       "at": "2026-12-08 13:55",
       "utc": "2026-12-08T05:55:33.310Z",
       "text": "LP time for Tod and PG\n\nGot 15 minutes this afternoon? Jot down one idea for each class. Rough is fine, you'll pick it up again tomorrow."
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-08 16:54",
+      "utc": "2026-12-08T08:54:19.934Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 16:30"
     }
   ]
 }
