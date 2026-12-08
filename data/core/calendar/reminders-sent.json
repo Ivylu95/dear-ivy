@@ -510,6 +510,12 @@
       "first": "2026-12-07 19:55",
       "last": "2026-12-07 19:55",
       "lastUtc": "2026-12-07T11:55:03.885Z"
+    },
+    "food-breakfast-diet": {
+      "sent": 1,
+      "first": "2026-12-08 09:55",
+      "last": "2026-12-08 09:55",
+      "lastUtc": "2026-12-08T01:55:06.661Z"
     }
   },
   "sent": [
@@ -2467,6 +2473,12 @@
       "utc": "2026-12-08T01:54:42.447Z",
       "claimed": "cc-routine",
       "due": "2026-12-08 07:53"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-08 09:55",
+      "utc": "2026-12-08T01:55:06.661Z",
+      "text": "Breakfast time\n\n🍳 Nothing logged yet today\n🔥 1,200 kcal of room for the day\n\nHad bfk already? Send it over and I'll log it.\n\nEggs or yoghurt at bfk tend to keep you full till lunch 🥚"
     }
   ]
 }

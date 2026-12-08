@@ -885,6 +885,13 @@
       "text": "Start your MLK appraisal",
       "at": "2026-12-05 19:53",
       "set": "2026-12-05 15:10"
+    },
+    {
+      "id": "appraisal-sun-am",
+      "emoji": "📋",
+      "text": "Work on your MLK appraisal",
+      "at": "2026-12-06 08:53",
+      "set": "2026-12-05 15:10"
     }
   ]
 }
