@@ -1770,20 +1770,6 @@
     {
       "id": "antidepressant-2053",
       "at": "2026-12-03 20:55",
-      "utc": "2026-12-03T12:55:20.135Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-03 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-12-03 20:55",
-      "utc": "2026-12-03T12:55:20.233Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-03 20:53"
-    },
-    {
-      "id": "antidepressant-2053",
-      "at": "2026-12-03 20:55",
       "utc": "2026-12-03T12:55:40.873Z",
       "text": "Thursday night meds\n\n💊 Tonight's dose, when bedtime comes round."
     },
@@ -2040,13 +2026,6 @@
       "at": "2026-12-05 20:54",
       "utc": "2026-12-05T12:54:59.452Z",
       "text": "BFT strength and Pilates are in the log 💪\n\n🚶 Anything else today? A walk or the ankle routine counts.\n📝 Send sets and reps if you noted any."
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-05 22:54",
-      "utc": "2026-12-05T14:54:32.406Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-05 22:00"
     },
     {
       "id": "no-snacks-after-10",
@@ -2556,6 +2535,27 @@
       "at": "2026-12-08 18:54",
       "utc": "2026-12-08T10:54:45.693Z",
       "text": "Dinner time, here's where today stands\nBreakfast, lunch and a snack all logged 👏\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ ~180%\n🍽️ eaten ~2,158 of 1,200 · ~958 over\n🏋️ no workout logged yet today\n\nToday's room is used up, so there's no dinner to suggest. Whatever you do have, pop it in so the day is complete. ~ some of today is estimated\n\nBeing honest in the log is the work itself, and you're doing it 🌱"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-08 20:54",
+      "utc": "2026-12-08T12:54:31.425Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-08 20:54",
+      "utc": "2026-12-08T12:54:31.523Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-08 20:54",
+      "utc": "2026-12-08T12:54:31.603Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 20:53"
     }
   ]
 }
