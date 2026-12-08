@@ -1,14 +1,7 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-07T00:56:04.425Z",
+  "synced_at": "2026-12-08T01:55:46.398Z",
   "events": [
-    {
-      "start": "2026-12-07T06:00:00+08:00",
-      "end": "2026-12-07T06:55:00+08:00",
-      "all_day": false,
-      "title": "Power",
-      "calendar": "ivyyypotatopls@gmail.com"
-    },
     {
       "start": "2026-12-10T17:00:00+08:00",
       "end": "2026-12-10T18:00:00+08:00",
@@ -42,6 +35,13 @@
       "end": "2026-12-19T14:00:00+08:00",
       "all_day": false,
       "title": "MWM ADHD Assessment (4 hrs)",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "all_day": true,
+      "title": "MLK class promotion day",
       "calendar": "ivyyypotatopls@gmail.com"
     }
   ]

@@ -46,3 +46,4 @@ Check-in morning-update-3 (2026-12-03 09:57): Slept okay, and how did Pump feel?
 Check-in morning-update-3 (2026-12-04 08:56): Slept well, and legs ready for HIIT?
 Check-in morning-update-3 (2026-12-05 08:56): How did you sleep, and is your body up for 9:30?
 Check-in morning-update-3 (2026-12-06 09:58): Slept okay, and how far is the appraisal?
+Check-in morning-update-3 (2026-12-07 08:58): Sleep okay? And how's your body after Power?

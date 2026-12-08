@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-18T03:55:33.591Z"
     },
     "morning-update-3": {
-      "sent": 14,
+      "sent": 15,
       "first": "2026-11-24 09:56",
-      "last": "2026-12-07 08:56",
-      "lastUtc": "2026-12-07T00:56:27.941Z"
+      "last": "2026-12-08 09:56",
+      "lastUtc": "2026-12-08T01:56:11.457Z"
     }
   },
   "sent": [
@@ -170,12 +170,6 @@
     },
     {
       "id": "morning-update-3",
-      "at": "2026-12-03 09:55",
-      "utc": "2026-12-03T01:55:21.219Z",
-      "text": "Good morning, Thu 3 Dec 🌤️\nSpin, HIIT and a bit of bouldering 💪\n\n📅 Today\n🏋️ Pump, 8:20\n🎂 A friend's birthday\n💃 7pm: dance\n\n🗓️ Coming up\n📅 Fri: nothing on\n🧘 Sun: Pilates 9, pickup 1pm\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n🌙 Sn close 8, shut 10\n🏋️ 8:53pm: WO check\n📊 Week tally at 11\n\nDifferent times? Tap below.\n\nSlept okay, and how did Pump feel?"
-    },
-    {
-      "id": "morning-update-3",
       "at": "2026-12-04 08:55",
       "utc": "2026-12-04T00:55:03.691Z",
       "text": "Good morning, Fri 4 Dec 🌤️\nDance and BFT strength yesterday 💪\n\n📅 Today\n🏋️ HIIT 8:20 and 8:40pm\n🎄 Christmas market from 10\n\n🗓️ Coming up\n📍 Tomorrow 5pm: your appointment\n💆 Thu 10: facial at 5\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n📰 News and words 1:53\n🌙 Sn cut-off at 8 and 10\n📊 Week tally at 11\n\nChange any? Tap below.\n\nSlept well, and legs ready for HIIT?"
@@ -197,6 +191,12 @@
       "at": "2026-12-07 08:56",
       "utc": "2026-12-07T00:56:27.941Z",
       "text": "Good morning, Mon 7 Dec 🌤️\n\n📅 Today\n🏋️ Power, 6am\n📝 Appraisal: aim for tonight\n\n🗓️ Coming up\n📝 Tue by 10pm: appraisal final\n🧘 Sun 13: Pilates, 9am\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n📖 Words and news 1:53\n📝 Appraisal 1:53, 7:53, 9:53\n🌙 Sn cut-off at 8 and 10\n📊 Tally at 11\n\nWant any moved? Tap below.\n\nSleep okay? And how's your body after Power?"
+    },
+    {
+      "id": "morning-update-3",
+      "at": "2026-12-08 09:56",
+      "utc": "2026-12-08T01:56:11.457Z",
+      "text": "Good morning, Tue 8 Dec 🌤️\nPower done, appraisal in 💪\n\n📅 Today\n📝 Think of LP: Tod and PG\n\n🗓️ Coming up\n📝 Tomorrow: LP again\n⛺ Thu 17: K2 Camp\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n📖 Words, news and LP 1:53\n🌙 Sn cut-off at 8 and 10\n🏋️ 8:53pm: WO check\n📊 Tally at 11\n\nNeed a time changed? Tap below.\n\nHow did you sleep, and any LP ideas yet?"
     }
   ]
 }
