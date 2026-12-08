@@ -344,10 +344,10 @@
       "lastUtc": "2026-11-19T08:54:36.820Z"
     },
     "snack-before-home": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-11-23 16:54",
-      "last": "2026-12-07 17:55",
-      "lastUtc": "2026-12-07T09:55:00.151Z"
+      "last": "2026-12-08 16:54",
+      "lastUtc": "2026-12-08T08:54:36.594Z"
     },
     "week-cal-in-out-3": {
       "sent": 15,
@@ -1638,12 +1638,6 @@
       "due": "2026-12-01 16:30"
     },
     {
-      "id": "snack-before-home",
-      "at": "2026-12-01 16:54",
-      "utc": "2026-12-01T08:54:16.263Z",
-      "text": "Snack time before you head home\nThe cheese slice is in, good start 🧀\n\n🥚 Protein is still low today, so an egg or some yogurt\n🍌 A piece of fruit with it\n💧 Water too, the day is still at zero\n\nA good top-up after this morning's HIIT."
-    },
-    {
       "id": "iras-tue-eve",
       "at": "2026-12-01 19:55",
       "utc": "2026-12-01T11:55:10.864Z",
@@ -2543,6 +2537,12 @@
       "at": "2026-12-08 13:55",
       "utc": "2026-12-08T05:55:33.310Z",
       "text": "LP time for Tod and PG\n\nGot 15 minutes this afternoon? Jot down one idea for each class. Rough is fine, you'll pick it up again tomorrow."
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-08 16:54",
+      "utc": "2026-12-08T08:54:36.594Z",
+      "text": "Snack time before the ride home\nSalmon and eggs made a solid lunch 🐟\n\n🔥 ▓▓▓▓▓▓▓▓▓▓ 117%, about 210 kcal past today's 1,200\n~ some of today is estimated\n\n🍎 If you're peckish, an apple or a few strawberries keeps it light. Lunch already brought good protein."
     }
   ]
 }
