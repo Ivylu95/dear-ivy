@@ -57,6 +57,7 @@ her words, blank when not said._
 - 2026-11-12 (Thu, told 7:14 am) · Cardio and strength at BFT, 50 min. Her words: *"Log my workout for the day 50 minutes cardio strength training at bft"*
 - 2026-11-13 (Fri, told 9:06 am) · Light training at BFT, mostly stretching; length not given. Her words: *"light training at bft, probably burned only 80-100c bc it's more of stretching?"*
 - 2026-11-14 (Sat, told 2026-11-15) · HIIT strength workout, 1 hour; 200 kcal burned, her figure. Her words: *"worked out 200 calories out"*, then *"Did a hiit strength work out for an [hour] yesterday"* (voice-typed "out" for "hour")
+- 2026-12-07 (Mon) · Power, 6:00 to 6:55 am. From her Google Calendar, logged at her ask (2026-11-11) by the morning reminder, which then sent nothing. Whether it is strength or cardio: not yet known, so no calories burned counted yet; she has not said how it went
 - 2026-12-07 (told) · Correction for Sunday 6 Dec: a rest day, no Pilates. Her words: *"Yesterday was a rest day, no pilates"*. The calendar line below stays as the record of what was planned.
 - 2026-12-06 (Sun) · Pilates (Reformer) Fit & Tone 60, 9:00 am. From her Google Calendar, logged at her ask (2026-11-11); 100 kcal burned, her Pilates figure; she has not said how it went
 - 2026-12-05 (Sat, told 2026-12-05) · Strength at BFT, 1 hour; 150 kcal burned, her strength figure. Her words: *"Did strength bft and pilates today"*

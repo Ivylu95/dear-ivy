@@ -1639,13 +1639,6 @@
       "text": "Evening nudge for the IRAS tax\nLast day is Wed 2 Dec\n\n🧾 Paying tonight leaves tomorrow free\n✅ Done already? Then you're all clear"
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-12-02 08:55",
-      "utc": "2026-12-02T00:55:33.490Z",
-      "held": true,
-      "why": "yesterday's workout already logged"
-    },
-    {
       "id": "iras-wed-am",
       "at": "2026-12-02 08:55",
       "utc": "2026-12-02T00:55:33.696Z",
@@ -2458,6 +2451,20 @@
       "id": "food-breakfast-diet",
       "at": "2026-12-08 08:54",
       "utc": "2026-12-08T00:54:41.281Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-08 07:53"
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-08 09:54",
+      "utc": "2026-12-08T01:54:42.368Z",
+      "held": true,
+      "why": "on her calendar; logged"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-08 09:54",
+      "utc": "2026-12-08T01:54:42.447Z",
       "claimed": "cc-routine",
       "due": "2026-12-08 07:53"
     }
