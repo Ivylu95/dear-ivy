@@ -931,6 +931,13 @@
       ],
       "set": "2026-12-03 22:40",
       "ended": "2026-12-09"
+    },
+    {
+      "id": "appraisal-mon",
+      "emoji": "⚠️",
+      "text": "Submit your MLK appraisal today",
+      "at": "2026-12-07 08:53",
+      "set": "2026-12-05 15:10"
     }
   ]
 }

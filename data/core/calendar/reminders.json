@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-09 07:53",
+  "sent_through": "2026-12-09 08:54",
   "send": "routine",
   "reminders": [
     {
@@ -135,13 +135,6 @@
       "text": "IMH appointment today at 9:30 am",
       "at": "2027-02-19 07:30",
       "set": "2026-12-04 09:10"
-    },
-    {
-      "id": "appraisal-mon",
-      "emoji": "⚠️",
-      "text": "Submit your MLK appraisal today",
-      "at": "2026-12-07 08:53",
-      "set": "2026-12-05 15:10"
     },
     {
       "id": "lp-tue",
