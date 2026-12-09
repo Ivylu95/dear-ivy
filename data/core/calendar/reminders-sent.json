@@ -512,10 +512,10 @@
       "lastUtc": "2026-12-09T10:55:00.549Z"
     },
     "food-breakfast-diet": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-08 09:55",
-      "last": "2026-12-09 07:54",
-      "lastUtc": "2026-12-08T23:54:30.099Z"
+      "last": "2026-12-10 07:54",
+      "lastUtc": "2026-12-09T23:54:47.029Z"
     },
     "food-lunch-diet": {
       "sent": 2,
@@ -2697,6 +2697,12 @@
       "utc": "2026-12-09T23:54:25.333Z",
       "claimed": "cc-routine",
       "due": "2026-12-10 07:53"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-10 07:54",
+      "utc": "2026-12-09T23:54:47.029Z",
+      "text": "Morning, bfk time\n\n🍳 Nothing logged yet today\n🔥 1,200 kcal of room, none used yet\n\nSend bfk over once you've had it and I'll log it.\n\nEating slowly gives your tummy time to say it's full 🌿"
     }
   ]
 }
