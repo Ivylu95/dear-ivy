@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 62,
+      "sent": 63,
       "first": "2026-11-07 20:56",
-      "last": "2026-12-08 22:54",
-      "lastUtc": "2026-12-08T14:54:35.117Z"
+      "last": "2026-12-09 20:54",
+      "lastUtc": "2026-12-09T12:54:49.159Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -140,16 +140,16 @@
       "lastUtc": "2026-11-11T11:55:52.005Z"
     },
     "antidepressant-2053": {
-      "sent": 28,
-      "first": "2026-11-11 20:57",
-      "last": "2026-12-08 20:55",
-      "lastUtc": "2026-12-08T12:55:03.039Z"
-    },
-    "workout-ask-cal": {
       "sent": 29,
       "first": "2026-11-11 20:57",
-      "last": "2026-12-08 20:55",
-      "lastUtc": "2026-12-08T12:55:08.191Z"
+      "last": "2026-12-09 20:54",
+      "lastUtc": "2026-12-09T12:54:50.478Z"
+    },
+    "workout-ask-cal": {
+      "sent": 30,
+      "first": "2026-11-11 20:57",
+      "last": "2026-12-09 20:54",
+      "lastUtc": "2026-12-09T12:54:51.534Z"
     },
     "week-cal-now-nov11": {
       "sent": 1,
@@ -1877,18 +1877,6 @@
       "due": "2026-12-04 20:53"
     },
     {
-      "id": "antidepressant-2053",
-      "at": "2026-12-04 20:54",
-      "utc": "2026-12-04T12:54:53.562Z",
-      "text": "Friday night meds\n\n💊 Tonight's, once you're home and settling in."
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-12-04 20:54",
-      "utc": "2026-12-04T12:54:54.425Z",
-      "text": "Morning and evening HIIT, both logged 💪\n\n🦶 Any extra moving today? A walk or ankle routine counts.\n📝 Got sets and reps? Send them over."
-    },
-    {
       "id": "week-cal-in-out-3",
       "at": "2026-12-04 23:54",
       "utc": "2026-12-04T15:54:34.262Z",
@@ -2194,12 +2182,6 @@
       "utc": "2026-12-06T14:54:19.580Z",
       "claimed": "cc-routine",
       "due": "2026-12-06 22:00"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-06 22:54",
-      "utc": "2026-12-06T14:54:40.192Z",
-      "text": "10 pm, food's wrapped for today\n\n🌙 Nothing more till bfk tomorrow.\n💧 Thirsty? Water's always fine.\n😴 Wind down and sleep well."
     },
     {
       "id": "week-cal-in-out-3",
@@ -2690,6 +2672,24 @@
       "at": "2026-12-09 18:55",
       "utc": "2026-12-09T10:55:00.549Z",
       "text": "Dinner check, where today is at\nEvery meal so far is logged, nice work 👏\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ ~147%\n🍽️ eaten ~1,760 of 1,200 · ~560 over\n🏋️ BFT lower body ~150 burned, to be confirmed\n\nToday's budget has no room left, so there's no dinner that fits inside it. If you do eat, send it over so the day reads true. ~ some of today is estimated\n\nSmall, steady choices count across the whole week, not just one day 🌱"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-09 20:54",
+      "utc": "2026-12-09T12:54:49.159Z",
+      "text": "About an hour till 10 pm\n\n🍽️ Anything else you fancy tonight, eat it soon.\n🍵 Then just water or tea till bfk."
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-09 20:54",
+      "utc": "2026-12-09T12:54:50.478Z",
+      "text": "Wednesday night meds\n\n💊 Tonight's, before you head to bed."
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-09 20:54",
+      "utc": "2026-12-09T12:54:51.534Z",
+      "text": "Lower body at 6 am, logged 💪\n\n👟 Did you move any other way today? A walk or the ankle routine counts.\n📝 Got sets and reps? Send them my way."
     }
   ]
 }
