@@ -1865,13 +1865,6 @@
     {
       "id": "week-cal-in-out-3",
       "at": "2026-12-04 23:54",
-      "utc": "2026-12-04T15:54:34.262Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-04 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3",
-      "at": "2026-12-04 23:54",
       "utc": "2026-12-04T15:54:43.826Z",
       "text": "Your week, Monday to Friday\nTwo HIIT sessions today 💪\n\n🍽️ Mon: in ~2,120 · out 200 · ~720 over\n🍽️ Tue: in ~2,250 · out 200 · ~850 over\n🍽️ Wed: in ~1,540 · out 480 · ~140 under\n🍽️ Thu: in ~1,960 · out 250 · ~510 over (last night's snacks now in)\n🍽️ Fri: in ~1,980 · out 400 · ~380 over\n⚖️ Week so far: in ~9,850 · out 1,530\n\n~ some of this is estimated"
     },
@@ -2690,6 +2683,13 @@
       "at": "2026-12-09 22:54",
       "utc": "2026-12-09T14:54:29.623Z",
       "text": "10 pm, kitchen's closed\n\n🍜 Dinner's logged, so you're all done for today.\n💧 Water or plain tea if you're thirsty.\n☀️ Next food is bfk tomorrow."
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "at": "2026-12-09 23:54",
+      "utc": "2026-12-09T15:54:22.962Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-09 23:00"
     }
   ]
 }
