@@ -518,10 +518,10 @@
       "lastUtc": "2026-12-08T23:54:30.099Z"
     },
     "food-lunch-diet": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-08 12:54",
-      "last": "2026-12-08 12:54",
-      "lastUtc": "2026-12-08T04:54:59.423Z"
+      "last": "2026-12-09 12:54",
+      "lastUtc": "2026-12-09T04:54:41.565Z"
     },
     "lp-tue": {
       "sent": 1,
@@ -2569,6 +2569,12 @@
       "utc": "2026-12-09T00:54:11.537Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-diet",
+      "at": "2026-12-09 12:54",
+      "utc": "2026-12-09T04:54:41.565Z",
+      "text": "Lunch time, over halfway there\nBreakfast and a banana in, plus leg day 💪\n\n🔥 Calories ▰▰▰▰▰▱▱▱▱▱ 54% · ~550 room\n~ some of today is estimated\n\nA sliced fish soup with a small bowl of rice, about 400, fits nicely and adds the protein the morning was light on.\n\n🌱 Small swaps add up, and lunch is a fresh choice."
     }
   ]
 }
