@@ -1715,13 +1715,6 @@
       "text": "Thursday bfk, dance tonight\nFresh start, nothing logged yet\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nTwo eggs on a slice of bread is about 215, a good bit of protein to start, and it keeps lots of room for lunch and dinner before dance."
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-12-03 08:54",
-      "utc": "2026-12-03T00:54:18.727Z",
-      "held": true,
-      "why": "yesterday's workout already logged"
-    },
-    {
       "id": "food-lunch-1253",
       "at": "2026-12-03 12:54",
       "utc": "2026-12-03T04:54:48.738Z",
@@ -2569,6 +2562,13 @@
       "at": "2026-12-09 07:54",
       "utc": "2026-12-08T23:54:30.099Z",
       "text": "Bfk's already in\nA good early start 💪\n\n🔥 ▓▓▓▓░░░░░░ 38% · ~750 kcal of room left\n🏋️ BFT lower body later: ~150 burned, kept separate\n~ some of today is estimated\n\nFor lunch, eggs or airfried salmon with veg would carry you well to dinner.\n\nA plate with protein and veg keeps you full longer, so the afternoon sn feels easier 🥗"
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-09 08:54",
+      "utc": "2026-12-09T00:54:11.537Z",
+      "held": true,
+      "why": "yesterday's workout already logged"
     }
   ]
 }
