@@ -506,10 +506,10 @@
       "lastUtc": "2026-12-07T00:55:15.619Z"
     },
     "food-dinner-diet": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-07 19:55",
-      "last": "2026-12-08 18:54",
-      "lastUtc": "2026-12-08T10:54:45.693Z"
+      "last": "2026-12-09 18:55",
+      "lastUtc": "2026-12-09T10:55:00.549Z"
     },
     "food-breakfast-diet": {
       "sent": 2,
@@ -2677,6 +2677,12 @@
       "at": "2026-12-09 16:54",
       "utc": "2026-12-09T08:54:52.299Z",
       "text": "Your MLK claims go in by 5:30 pm today\n\nAbout half an hour left to send them in. You've got this."
+    },
+    {
+      "id": "food-dinner-diet",
+      "at": "2026-12-09 18:55",
+      "utc": "2026-12-09T10:55:00.549Z",
+      "text": "Dinner check, where today is at\nEvery meal so far is logged, nice work 👏\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ ~147%\n🍽️ eaten ~1,760 of 1,200 · ~560 over\n🏋️ BFT lower body ~150 burned, to be confirmed\n\nToday's budget has no room left, so there's no dinner that fits inside it. If you do eat, send it over so the day reads true. ~ some of today is estimated\n\nSmall, steady choices count across the whole week, not just one day 🌱"
     }
   ]
 }
