@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-10T12:56:41.247Z"
     },
     "no-snacks-after-10": {
-      "sent": 63,
+      "sent": 64,
       "first": "2026-11-07 20:56",
-      "last": "2026-12-09 20:54",
-      "lastUtc": "2026-12-09T12:54:49.159Z"
+      "last": "2026-12-09 22:54",
+      "lastUtc": "2026-12-09T14:54:29.623Z"
     },
     "nutrition-updates-2": {
       "sent": 1,
@@ -2301,12 +2301,6 @@
       "due": "2026-12-07 20:53"
     },
     {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-07 20:55",
-      "utc": "2026-12-07T12:55:09.346Z",
-      "text": "Kitchen closes at 10 tonight\n\n🍽️ Dinner's in, so you're set for the night.\n💧 Thirsty later? Water or tea is easy.\n🌙 After 10, nothing more till bfk."
-    },
-    {
       "id": "antidepressant-2053",
       "at": "2026-12-07 20:55",
       "utc": "2026-12-07T12:55:10.633Z",
@@ -2690,6 +2684,12 @@
       "utc": "2026-12-09T14:54:14.041Z",
       "claimed": "cc-routine",
       "due": "2026-12-09 22:00"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-09 22:54",
+      "utc": "2026-12-09T14:54:29.623Z",
+      "text": "10 pm, kitchen's closed\n\n🍜 Dinner's logged, so you're all done for today.\n💧 Water or plain tea if you're thirsty.\n☀️ Next food is bfk tomorrow."
     }
   ]
 }
