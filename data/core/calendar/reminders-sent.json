@@ -1865,20 +1865,6 @@
     {
       "id": "antidepressant-2053",
       "at": "2026-12-04 20:54",
-      "utc": "2026-12-04T12:54:35.146Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-04 20:53"
-    },
-    {
-      "id": "workout-ask-cal",
-      "at": "2026-12-04 20:54",
-      "utc": "2026-12-04T12:54:35.206Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-04 20:53"
-    },
-    {
-      "id": "antidepressant-2053",
-      "at": "2026-12-04 20:54",
       "utc": "2026-12-04T12:54:53.562Z",
       "text": "Friday night meds\n\n💊 Tonight's, once you're home and settling in."
     },
@@ -2187,13 +2173,6 @@
       "at": "2026-12-06 21:55",
       "utc": "2026-12-06T13:55:09.175Z",
       "text": "Your workouts, 30 Nov to 6 Dec\nSix days on the move, what a full week 🙌\n\n🔥 Mon: HIIT, 1 hour\n🏃 Tue: HIIT at BFT, 1 hour\n🚴 Wed: spin, BFT HIIT and a little bouldering\n🏋️ Thu: BFT strength and an hour of dance\n🔥 Fri: HIIT twice, 8:20 am and 8:40 pm\n🧘 Sat: BFT strength, then Pilates\n📅 Sun: nothing logged"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "at": "2026-12-06 22:54",
-      "utc": "2026-12-06T14:54:19.580Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-06 22:00"
     },
     {
       "id": "no-snacks-after-10",
@@ -2690,6 +2669,27 @@
       "at": "2026-12-09 18:55",
       "utc": "2026-12-09T10:55:00.549Z",
       "text": "Dinner check, where today is at\nEvery meal so far is logged, nice work 👏\n\n🔥 ▰▰▰▰▰▰▰▰▰▰ ~147%\n🍽️ eaten ~1,760 of 1,200 · ~560 over\n🏋️ BFT lower body ~150 burned, to be confirmed\n\nToday's budget has no room left, so there's no dinner that fits inside it. If you do eat, send it over so the day reads true. ~ some of today is estimated\n\nSmall, steady choices count across the whole week, not just one day 🌱"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "at": "2026-12-09 20:54",
+      "utc": "2026-12-09T12:54:33.131Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-09 20:00"
+    },
+    {
+      "id": "antidepressant-2053",
+      "at": "2026-12-09 20:54",
+      "utc": "2026-12-09T12:54:33.195Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-09 20:53"
+    },
+    {
+      "id": "workout-ask-cal",
+      "at": "2026-12-09 20:54",
+      "utc": "2026-12-09T12:54:33.259Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-09 20:53"
     }
   ]
 }
