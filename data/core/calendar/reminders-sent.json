@@ -1696,13 +1696,6 @@
     {
       "id": "snack-before-home",
       "at": "2026-12-02 16:54",
-      "utc": "2026-12-02T08:54:34.273Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-02 16:30"
-    },
-    {
-      "id": "snack-before-home",
-      "at": "2026-12-02 16:54",
       "utc": "2026-12-02T08:54:59.635Z",
       "text": "A bite before the ride home\nLunch was a proper plate 🍳\n\n🔥 ▓▓▓▓░░░░░░ 41%, about 710 kcal of room left\n~ some of today is estimated\n\n🍓 Berries with a small pot of Greek yogurt would do nicely, light and steadying till dinner."
     },
@@ -2658,6 +2651,20 @@
       "at": "2026-12-09 13:55",
       "utc": "2026-12-09T05:55:04.955Z",
       "text": "Your Wednesday news, three short ones\n\n🏫 Cheaper private preschools: a new ECDA grant lets private centres join the fee cap. From mid-2027, full-day childcare there is capped at $1,200 a month, going down to $600 by 2030. Centres must stay accredited to qualify, so this may touch private centres like yours.\nSource: thestar.com.my/aseanplus/aseanplus-news/2026/12/04/singapore-private-pre-schools-to-cut-fees-from-mid-2027-under-new-government-grant\n\n🛍️ Shopping overseas: 35,000 travellers were fined over $8.3 million this year for not declaring purchases at the checkpoints. If you bring back more than your GST allowance, declare it on the ICA app before you cross.\nSource: mothership.sg\n\n🛵 Gig workers get a voice: Zig (ComfortDelGro) signed Singapore's first collective agreements for platform workers. foodpanda also now recognises a delivery riders' association. It means these workers can now bargain on pay and welfare, like unions do.\nSource: ntuc.org.sg/uportal/news"
+    },
+    {
+      "id": "snack-before-home",
+      "at": "2026-12-09 16:54",
+      "utc": "2026-12-09T08:54:28.749Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-09 16:30"
+    },
+    {
+      "id": "claims-wed-late",
+      "at": "2026-12-09 16:54",
+      "utc": "2026-12-09T08:54:28.839Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-09 16:53"
     }
   ]
 }
