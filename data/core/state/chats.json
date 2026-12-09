@@ -8,7 +8,8 @@
       "for": "telling the developer what works, what doesn't, and what she'd like changed in how this works",
       "kind": "everyday",
       "state": "open",
-      "modules": []
+      "modules": [],
+      "title_from": "app"
     },
     {
       "url": "https://claude.ai/code/session_01RkebH4gsGcHpitnhd8CADi",

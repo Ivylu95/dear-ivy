@@ -147,3 +147,4 @@ The full version, for the developer:
     - never write a closed chat's name into a message.
 
     Her short version: 🔗 Don't link chats I've archived.
+27. **"This week" means just this week's special reminders** (from her, 2026-12-09). When she asks to see her reminders for this week, a day or a range, show only the one-off and special ones for those days, grouped by day. Leave out the daily repeating ones (food, medicine, workout checks, the morning update) unless she asks for them. The reminders skill's `seeing.md` and the morning update list everything today. This goes with items 11 and 12. Her short version: 📅 "This week" = just this week's special ones.

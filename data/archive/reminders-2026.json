@@ -912,6 +912,25 @@
       "text": "Finish your MLK appraisal tonight",
       "at": "2026-12-06 19:53",
       "set": "2026-12-05 15:10"
+    },
+    {
+      "id": "news-of-the-day-3",
+      "emoji": "📰",
+      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. A little background in simple words, from a fresh web search, with sources. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
+      "cron": "53 13 * * *",
+      "set": "2026-12-03 23:00",
+      "ended": "2026-12-09"
+    },
+    {
+      "id": "words-of-the-day-2pm",
+      "emoji": "📖",
+      "text": "Words and phrases of the day: 3 new big words and 2 new phrases that sound impressive but natural in everyday talk, each with a meaning and an example, none already on her list",
+      "cron": "53 13 * * *",
+      "reads": [
+        "data/core/me/words_and_phrases.md"
+      ],
+      "set": "2026-12-03 22:40",
+      "ended": "2026-12-09"
     }
   ]
 }
