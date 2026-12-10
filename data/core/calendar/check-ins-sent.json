@@ -26,10 +26,10 @@
       "lastUtc": "2026-11-18T03:55:33.591Z"
     },
     "morning-update-3": {
-      "sent": 16,
+      "sent": 17,
       "first": "2026-11-24 09:56",
-      "last": "2026-12-09 08:55",
-      "lastUtc": "2026-12-09T00:55:07.745Z"
+      "last": "2026-12-10 08:54",
+      "lastUtc": "2026-12-10T00:54:57.805Z"
     }
   },
   "sent": [
@@ -170,12 +170,6 @@
     },
     {
       "id": "morning-update-3",
-      "at": "2026-12-05 08:55",
-      "utc": "2026-12-05T00:55:37.959Z",
-      "text": "Good morning, Sat 5 Dec 🌤️\nTwo HIITs yesterday 💪\n\n📅 Today\n🏋️ H.I.R.T, 9:30\n\n🗓️ Coming up\n🧘 Tomorrow 9am: Pilates\n✈️ Tomorrow 1pm: airport pickup\n\n⏰ Reminders today\n🍱 Lunch 12:53, dinner 6:53\n📖 Words and news 1:53\n🌙 Sn cut-off at 8 and 10\n🏋️ 8:53pm: WO check\n📊 Week tally at 11\n\nTweak any? Tap the link.\n\nHow did you sleep, and is your body up for 9:30?"
-    },
-    {
-      "id": "morning-update-3",
       "at": "2026-12-06 09:54",
       "utc": "2026-12-06T01:54:51.308Z",
       "text": "Good morning, Sun 6 Dec 🌤️\n\n📅 Today\n✈️ Airport pickup, 1pm\n🧘 No Pilates today\n📝 Appraisal: finish tonight\n\n🗓️ Coming up\n📝 Mon: appraisal due\n🌴 Mon 14–15 Dec: leave\n\n⏰ Reminders today\n🍱 Lunch 12:53, dinner 6:53\n📖 Words and news 1:53\n💬 Feedback at 5\n📝 Appraisal 7:53pm\n🌙 Sn cut-off at 8 and 10\n📊 Week WO 9:53, tally 11\n\nEdits? The link's below.\n\nSlept okay, and how far is the appraisal?"
@@ -197,6 +191,12 @@
       "at": "2026-12-09 08:55",
       "utc": "2026-12-09T00:55:07.745Z",
       "text": "Good morning, Wed 9 Dec 🌤️\nHIIT yesterday 💪\n\n📅 Today\n🏋️ Lower body, 6am\n💡 LP: Tod and PG\n🧾 Claims: before 5:30pm\n\n🗓️ Coming up\n🧾 Tomorrow: claims by 4:15pm\n💆 Tomorrow 5pm: facial\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n📖 Words, news and LP 1:53\n🧾 Claims 1:53 and 4:53\n🏋️ 8:53pm: WO check\n🌙 Sn cut-off at 8 and 10\n📊 Tally at 11\n\nMove any? Tap below.\n\nHow did you sleep, and how do your legs feel?"
+    },
+    {
+      "id": "morning-update-3",
+      "at": "2026-12-10 08:54",
+      "utc": "2026-12-10T00:54:57.805Z",
+      "text": "Good morning, Thu 10 Dec 🌤️\nLower body done 💪\n\n📅 Today\n🧾 Claims: by 4:15pm\n💆 Facial, 5pm\n\n🗓️ Coming up\n📝 Fri 7:53pm: start PG MV prep\n🏋️ Sat 8:15am: Strength Endurance\n\n⏰ Reminders today\n🍱 Lunch 12:53, sn 4:30, dinner 6:53\n🧾 Claims 1:53 and 3:53\n🏋️ 8:53pm: WO check\n🌙 Sn cut-off at 8 and 10\n📊 Tally at 11\n\nChange any? Tap below.\n\nSlept okay, and are claims on track for 4:15?"
     }
   ]
 }
