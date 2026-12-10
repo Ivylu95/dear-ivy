@@ -1791,13 +1791,6 @@
       "text": "Friday bfk, the last stretch of the week\nNothing logged yet today\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour HM matcha latte with a boiled egg is about 230, a bit of protein to start, and it leaves plenty of room for lunch and dinner."
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-12-04 08:54",
-      "utc": "2026-12-04T00:54:03.324Z",
-      "held": true,
-      "why": "yesterday already logged"
-    },
-    {
       "id": "food-lunch-1253",
       "at": "2026-12-04 12:54",
       "utc": "2026-12-04T04:54:26.929Z",
@@ -2703,6 +2696,13 @@
       "at": "2026-12-10 07:54",
       "utc": "2026-12-09T23:54:47.029Z",
       "text": "Morning, bfk time\n\n🍳 Nothing logged yet today\n🔥 1,200 kcal of room, none used yet\n\nSend bfk over once you've had it and I'll log it.\n\nEating slowly gives your tummy time to say it's full 🌿"
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-10 08:54",
+      "utc": "2026-12-10T00:54:08.432Z",
+      "held": true,
+      "why": "yesterday's workout already in record and calendar"
     }
   ]
 }
