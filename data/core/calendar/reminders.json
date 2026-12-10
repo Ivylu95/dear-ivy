@@ -255,6 +255,24 @@
         "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
         "title": "🍽️ Calories and Fitness"
       }
+    },
+    {
+      "id": "calories-check-1453",
+      "emoji": "🍽️",
+      "text": "Calories check for today: calories eaten so far, calories left against her 1,200 limit, and calories already planned or pre-logged for the rest of today. FORMAT: very short, 4 short lines, 5 words or fewer each, one emoji per line, no comments on her body, no scolding.",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/usual_meals.md"
+      ],
+      "cron": "53 14 * * *",
+      "set": "2026-12-10 16:15",
+      "bot": "main",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
     }
   ]
 }
