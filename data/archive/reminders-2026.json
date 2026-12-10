@@ -959,6 +959,26 @@
       "every": "2 days",
       "start": "2026-12-09 13:53",
       "ended": "2026-12-10"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "emoji": "🍳",
+      "text": "Breakfast nudge: time to eat and log breakfast; where today stands against my goals. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding.",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/usual_meals.md",
+        "data/fitness/supplements.md"
+      ],
+      "cron": "53 7 * * *",
+      "set": "2026-12-07 18:08",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "bot": "main",
+      "ended": "2026-12-10"
     }
   ]
 }
