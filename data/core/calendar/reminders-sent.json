@@ -606,6 +606,12 @@
       "first": "2026-12-10 22:54",
       "last": "2026-12-10 22:54",
       "lastUtc": "2026-12-10T14:54:36.142Z"
+    },
+    "week-cal-in-out-3-s": {
+      "sent": 1,
+      "first": "2026-12-10 23:54",
+      "last": "2026-12-10 23:54",
+      "lastUtc": "2026-12-10T15:54:50.430Z"
     }
   },
   "sent": [
@@ -2862,6 +2868,12 @@
       "utc": "2026-12-10T15:54:34.219Z",
       "claimed": "cc-routine",
       "due": "2026-12-10 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-10 23:54",
+      "utc": "2026-12-10T15:54:50.430Z",
+      "text": "Your week, Mon to Thu\nFour BFT sessions in four days 💪\n\n🔥 Mon: 2,710 in · 150 out · 1,360 over\n🏃 Tue: 2,160 in · 200 out · 760 over\n🍜 Wed: 3,080 in · 150 out · 1,730 over\n🍝 Thu: 2,180 in · 200 out · 780 over\n\n~ some of this is estimated"
     }
   ]
 }
