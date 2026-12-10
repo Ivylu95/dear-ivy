@@ -600,6 +600,12 @@
       "first": "2026-12-10 20:55",
       "last": "2026-12-10 20:55",
       "lastUtc": "2026-12-10T12:55:00.135Z"
+    },
+    "kitchen-shut-10-s": {
+      "sent": 1,
+      "first": "2026-12-10 22:54",
+      "last": "2026-12-10 22:54",
+      "lastUtc": "2026-12-10T14:54:36.142Z"
     }
   },
   "sent": [
@@ -2836,6 +2842,12 @@
       "at": "2026-12-10 20:55",
       "utc": "2026-12-10T12:55:00.135Z",
       "text": "Bedtime meds\n\n🌙 Take before sleep"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-10 22:54",
+      "utc": "2026-12-10T14:54:36.142Z",
+      "text": "Kitchen's closed now\n💧 Water only from here\n🦷 Brush, then done\n😴 Rest up well"
     }
   ]
 }
