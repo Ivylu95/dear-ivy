@@ -588,6 +588,18 @@
       "first": "2026-12-10 18:54",
       "last": "2026-12-10 18:54",
       "lastUtc": "2026-12-10T10:54:57.822Z"
+    },
+    "workout-ask-cal-s": {
+      "sent": 1,
+      "first": "2026-12-10 20:54",
+      "last": "2026-12-10 20:54",
+      "lastUtc": "2026-12-10T12:54:58.726Z"
+    },
+    "antidepressant-2053-s": {
+      "sent": 1,
+      "first": "2026-12-10 20:55",
+      "last": "2026-12-10 20:55",
+      "lastUtc": "2026-12-10T12:55:00.135Z"
     }
   },
   "sent": [
@@ -2798,6 +2810,18 @@
       "at": "2026-12-10 18:54",
       "utc": "2026-12-10T10:54:57.822Z",
       "text": "Dinner time, log it\n🔥 1,290 of 1,200 so far\n🥗 Veggie soup, light tofu\n🌱 Small swaps add up"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-10 20:54",
+      "utc": "2026-12-10T12:54:58.726Z",
+      "text": "Workout check\n\n✅ BFT HIIT logged\n➕ Anything else today?\n🦶 Walk or ankle routine?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-10 20:55",
+      "utc": "2026-12-10T12:55:00.135Z",
+      "text": "Bedtime meds\n\n🌙 Take before sleep"
     }
   ]
 }
