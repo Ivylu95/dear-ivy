@@ -2741,6 +2741,13 @@
       "at": "2026-12-10 13:54",
       "utc": "2026-12-10T05:54:34.407Z",
       "text": "Your MLK claims close at 4:15 today\nLunch break is the perfect window\n\nA few quiet minutes now and they're off your plate ✅"
+    },
+    {
+      "id": "claims-thu-last",
+      "at": "2026-12-10 15:54",
+      "utc": "2026-12-10T07:54:18.411Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 15:53"
     }
   ]
 }
