@@ -564,6 +564,12 @@
       "first": "2026-12-10 12:54",
       "last": "2026-12-10 12:54",
       "lastUtc": "2026-12-10T04:54:55.415Z"
+    },
+    "claims-thu-lunch": {
+      "sent": 1,
+      "first": "2026-12-10 13:54",
+      "last": "2026-12-10 13:54",
+      "lastUtc": "2026-12-10T05:54:34.407Z"
     }
   },
   "sent": [
@@ -2722,6 +2728,12 @@
       "at": "2026-12-10 12:54",
       "utc": "2026-12-10T04:54:55.415Z",
       "text": "Lunch time, log it\n🔥 850 kcal room left\n🍗 Chicken and veg bowl\n🌱 Gentle choices add up"
+    },
+    {
+      "id": "claims-thu-lunch",
+      "at": "2026-12-10 13:54",
+      "utc": "2026-12-10T05:54:34.407Z",
+      "text": "Your MLK claims close at 4:15 today\nLunch break is the perfect window\n\nA few quiet minutes now and they're off your plate ✅"
     }
   ]
 }
