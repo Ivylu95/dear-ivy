@@ -2798,6 +2798,20 @@
       "at": "2026-12-10 18:54",
       "utc": "2026-12-10T10:54:57.822Z",
       "text": "Dinner time, log it\n🔥 1,290 of 1,200 so far\n🥗 Veggie soup, light tofu\n🌱 Small swaps add up"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-10 20:54",
+      "utc": "2026-12-10T12:54:38.693Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-10 20:54",
+      "utc": "2026-12-10T12:54:38.824Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 20:53"
     }
   ]
 }
