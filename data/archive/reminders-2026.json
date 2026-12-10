@@ -1008,6 +1008,141 @@
       "every": "3 days",
       "start": "2026-12-12 13:53",
       "ended": "2026-12-10"
+    },
+    {
+      "id": "antidepressant-2053",
+      "emoji": "💊",
+      "text": "Take your antidepressant before bed",
+      "cron": "53 20 * * *",
+      "set": "2026-11-11 08:57",
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "workout-ask-cal",
+      "emoji": "🏋️",
+      "text": "Check her calendar copy for today's workouts first: any workout there counts as done and is logged, said back in one line. Then ask only whether she did anything else today (sets and reps if she has them; a walk or the ankle routine counts). Nothing on the calendar: ask what workout or exercises she did today",
+      "cron": "53 20 * * *",
+      "reads": [
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md",
+        "data/core/calendar/google.json"
+      ],
+      "set": "2026-11-11 12:00",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "workout-catchup-cal",
+      "emoji": "⏰",
+      "text": "Only if yesterday has no workout in her record and none on her calendar copy: ask what workout she did yesterday. If yesterday's workout is on her calendar, it counts as done: log it and send nothing",
+      "cron": "53 8 * * *",
+      "reads": [
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md",
+        "data/core/calendar/google.json"
+      ],
+      "set": "2026-11-11 12:00",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "workout-week-cal",
+      "emoji": "📊",
+      "text": "Her week of workouts as a phone-friendly list, Mon to Sun: each day and what she did, as logged, with workouts on her calendar copy counted as done. Weeks from Mon 9 Nov 2026 only",
+      "cron": "53 21 * * sun",
+      "reads": [
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md",
+        "data/core/calendar/google.json"
+      ],
+      "set": "2026-11-11 12:00",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "week-cal-in-out-3",
+      "emoji": "⚖️",
+      "text": "My week so far, Monday to today, one line a day: calories in, calories out (lower end, kept apart) and the balance against my 1,200; restarts each Monday. On Sundays also: this week's total in and total out; this month's weeks so far, each with total in and out (restarts each month; a week counts in the month its Sunday falls in). No list of months for the year",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md"
+      ],
+      "cron": "0 23 * * *",
+      "set": "2026-11-23 18:30",
+      "bot": "main",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "snack-before-home",
+      "emoji": "🍎",
+      "text": "Snack time: protein and fruit before you head home",
+      "cron": "30 16 * * 1-5",
+      "set": "2026-11-21 12:40",
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "food-lunch-diet",
+      "emoji": "🍱",
+      "text": "Lunch nudge: time to eat and log lunch; where today stands, what's left, and what I could eat. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding.",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/usual_meals.md",
+        "data/fitness/supplements.md"
+      ],
+      "cron": "53 12 * * *",
+      "set": "2026-12-07 18:08",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "bot": "main",
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "food-dinner-diet",
+      "emoji": "🍲",
+      "text": "Dinner nudge: time to eat and log dinner; where today stands, what's left, and what I could eat. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding.",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/usual_meals.md",
+        "data/fitness/supplements.md"
+      ],
+      "cron": "53 18 * * *",
+      "set": "2026-12-07 18:08",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "bot": "main",
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "kitchen-shut-10",
+      "emoji": "🌙",
+      "text": "Kitchen's closed for tonight (10 pm)",
+      "cron": "0 22 * * *",
+      "set": "2026-12-10 10:20",
+      "ended": "2026-12-10"
     }
   ]
 }
