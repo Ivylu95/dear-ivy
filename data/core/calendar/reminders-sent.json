@@ -2770,6 +2770,13 @@
     {
       "id": "snack-before-home-s",
       "at": "2026-12-10 16:54",
+      "utc": "2026-12-10T08:54:26.048Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 16:30"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-10 16:54",
       "utc": "2026-12-10T08:54:56.250Z",
       "text": "Snack before your facial\n🥚 Protein first\n🍓 Add a fruit\n✨ Fuel up, then glow"
     }
