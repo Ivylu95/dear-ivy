@@ -979,6 +979,35 @@
       },
       "bot": "main",
       "ended": "2026-12-10"
+    },
+    {
+      "id": "no-snacks-after-10",
+      "emoji": "🌙",
+      "text": "Stop snacking after 10 pm (at 8 pm: anything still wanted tonight, have it soon; at 10 pm: kitchen's closed for tonight)",
+      "cron": "0 20,22 * * *",
+      "set": "2026-11-07 11:03",
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "news-every-3-days",
+      "emoji": "📰",
+      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. A little background in simple words, from a fresh web search, with sources. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
+      "set": "2026-12-10 08:00",
+      "every": "3 days",
+      "start": "2026-12-12 13:53",
+      "ended": "2026-12-10"
+    },
+    {
+      "id": "words-every-3-days",
+      "emoji": "📖",
+      "text": "Words and phrases of the day: 3 new big words and 2 new phrases that sound impressive but natural in everyday talk, each with a meaning and an example, none already on her list",
+      "reads": [
+        "data/core/me/words_and_phrases.md"
+      ],
+      "set": "2026-12-10 08:00",
+      "every": "3 days",
+      "start": "2026-12-12 13:53",
+      "ended": "2026-12-10"
     }
   ]
 }
