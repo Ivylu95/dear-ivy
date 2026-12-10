@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-10 12:53",
+  "sent_through": "2026-12-10 13:53",
   "send": "routine",
   "reminders": [
     {
@@ -47,13 +47,6 @@
       "text": "IMH appointment today at 9:30 am",
       "at": "2027-02-19 07:30",
       "set": "2026-12-04 09:10"
-    },
-    {
-      "id": "lp-tue",
-      "emoji": "💡",
-      "text": "Think about LP for Tod and PG",
-      "at": "2026-12-08 13:53",
-      "set": "2026-12-07 09:00"
     },
     {
       "id": "lp-wed",
