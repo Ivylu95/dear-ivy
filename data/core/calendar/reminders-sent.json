@@ -570,6 +570,12 @@
       "first": "2026-12-10 13:54",
       "last": "2026-12-10 13:54",
       "lastUtc": "2026-12-10T05:54:34.407Z"
+    },
+    "claims-thu-last": {
+      "sent": 1,
+      "first": "2026-12-10 15:54",
+      "last": "2026-12-10 15:54",
+      "lastUtc": "2026-12-10T07:54:37.047Z"
     }
   },
   "sent": [
@@ -2741,6 +2747,12 @@
       "at": "2026-12-10 13:54",
       "utc": "2026-12-10T05:54:34.407Z",
       "text": "Your MLK claims close at 4:15 today\nLunch break is the perfect window\n\nA few quiet minutes now and they're off your plate ✅"
+    },
+    {
+      "id": "claims-thu-last",
+      "at": "2026-12-10 15:54",
+      "utc": "2026-12-10T07:54:37.047Z",
+      "text": "MLK claims close at 4:15 pm\n\n🧾 About 20 minutes left to submit\n✅ Send them in now and it's done"
     }
   ]
 }
