@@ -558,6 +558,12 @@
       "first": "2026-12-09 16:54",
       "last": "2026-12-09 16:54",
       "lastUtc": "2026-12-09T08:54:52.299Z"
+    },
+    "food-lunch-diet-s": {
+      "sent": 1,
+      "first": "2026-12-10 12:54",
+      "last": "2026-12-10 12:54",
+      "lastUtc": "2026-12-10T04:54:55.415Z"
     }
   },
   "sent": [
@@ -2710,6 +2716,12 @@
       "utc": "2026-12-10T04:54:26.984Z",
       "claimed": "cc-routine",
       "due": "2026-12-10 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-10 12:54",
+      "utc": "2026-12-10T04:54:55.415Z",
+      "text": "Lunch time, log it\n🔥 850 kcal room left\n🍗 Chicken and veg bowl\n🌱 Gentle choices add up"
     }
   ]
 }
