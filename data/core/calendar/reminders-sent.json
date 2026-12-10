@@ -2722,6 +2722,13 @@
       "at": "2026-12-10 12:54",
       "utc": "2026-12-10T04:54:55.415Z",
       "text": "Lunch time, log it\n🔥 850 kcal room left\n🍗 Chicken and veg bowl\n🌱 Gentle choices add up"
+    },
+    {
+      "id": "claims-thu-lunch",
+      "at": "2026-12-10 13:54",
+      "utc": "2026-12-10T05:54:20.501Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 13:53"
     }
   ]
 }
