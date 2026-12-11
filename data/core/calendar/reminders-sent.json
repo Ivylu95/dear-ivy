@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-10 12:54",
-      "lastUtc": "2026-12-10T04:54:55.415Z"
+      "last": "2026-12-11 12:55",
+      "lastUtc": "2026-12-11T04:55:10.648Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -2881,6 +2881,12 @@
       "utc": "2026-12-11T00:54:11.007Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-11 12:55",
+      "utc": "2026-12-11T04:55:10.648Z",
+      "text": "Lunch break, log it\n🍽️ Nothing logged yet, 1,200 room\n🥗 Lean protein, lots veg\n🌿 Small swaps, steady wins"
     }
   ]
 }
