@@ -612,6 +612,12 @@
       "first": "2026-12-10 23:54",
       "last": "2026-12-10 23:54",
       "lastUtc": "2026-12-10T15:54:50.430Z"
+    },
+    "calories-check-1453": {
+      "sent": 1,
+      "first": "2026-12-11 14:55",
+      "last": "2026-12-11 14:55",
+      "lastUtc": "2026-12-11T06:55:38.135Z"
     }
   },
   "sent": [
@@ -2894,6 +2900,12 @@
       "at": "2026-12-11 12:55",
       "utc": "2026-12-11T04:55:10.648Z",
       "text": "Lunch break, log it\n🍽️ Nothing logged yet, 1,200 room\n🥗 Lean protein, lots veg\n🌿 Small swaps, steady wins"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-11 14:55",
+      "utc": "2026-12-11T06:55:38.135Z",
+      "text": "Nothing logged yet today\n🍽️ Eaten: 0 logged\n🔥 Room left: 1,200\n📋 Planned: none yet"
     }
   ]
 }
