@@ -578,10 +578,10 @@
       "lastUtc": "2026-12-10T07:54:37.047Z"
     },
     "snack-before-home-s": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-10 16:54",
-      "last": "2026-12-10 16:54",
-      "lastUtc": "2026-12-10T08:54:56.250Z"
+      "last": "2026-12-11 16:54",
+      "lastUtc": "2026-12-11T08:54:47.794Z"
     },
     "food-dinner-diet-s": {
       "sent": 1,
@@ -2913,6 +2913,12 @@
       "at": "2026-12-11 14:55",
       "utc": "2026-12-11T06:55:38.135Z",
       "text": "Nothing logged yet today\n🍽️ Eaten: 0 logged\n🔥 Room left: 1,200\n📋 Planned: none yet"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-11 16:54",
+      "utc": "2026-12-11T08:54:47.794Z",
+      "text": "Protein snack before home\n🥛 Yogurt or a milk\n🍌 Plus one fruit\n💪 Protein's light today"
     }
   ]
 }
