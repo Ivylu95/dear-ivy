@@ -259,6 +259,27 @@
         "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
         "title": "🍽️ Calories and Fitness"
       }
+    },
+    {
+      "id": "shopee-sat",
+      "emoji": "🛒",
+      "text": "Shopee: look at iPhone camera protector",
+      "at": "2026-12-12 14:53",
+      "set": "2026-12-11 09:00"
+    },
+    {
+      "id": "shopee-sun",
+      "emoji": "🛒",
+      "text": "Shopee: look at kids' story books",
+      "at": "2026-12-13 15:53",
+      "set": "2026-12-11 09:00"
+    },
+    {
+      "id": "shopee-mon",
+      "emoji": "🛒",
+      "text": "Shopee: camera protector + kids' story books, use your break",
+      "at": "2026-12-14 13:53",
+      "set": "2026-12-11 09:00"
     }
   ]
 }
