@@ -2881,6 +2881,13 @@
       "utc": "2026-12-11T00:54:11.007Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-11 12:54",
+      "utc": "2026-12-11T04:54:41.844Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 12:53"
     }
   ]
 }
