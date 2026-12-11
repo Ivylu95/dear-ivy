@@ -1164,6 +1164,13 @@
       "text": "Submit your MLK claims: use your break",
       "at": "2026-12-09 13:53",
       "set": "2026-12-09 06:02"
+    },
+    {
+      "id": "claims-wed-late",
+      "emoji": "🧾",
+      "text": "Submit your MLK claims: before 5:30 pm",
+      "at": "2026-12-09 16:53",
+      "set": "2026-12-09 06:02"
     }
   ]
 }
