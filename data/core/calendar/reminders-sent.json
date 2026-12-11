@@ -618,6 +618,12 @@
       "first": "2026-12-11 14:55",
       "last": "2026-12-11 14:55",
       "lastUtc": "2026-12-11T06:55:38.135Z"
+    },
+    "pg-mv-fri": {
+      "sent": 1,
+      "first": "2026-12-11 19:54",
+      "last": "2026-12-11 19:54",
+      "lastUtc": "2026-12-11T11:54:44.115Z"
     }
   },
   "sent": [
@@ -2939,6 +2945,12 @@
       "at": "2026-12-11 18:54",
       "utc": "2026-12-11T10:54:53.917Z",
       "text": "BFT done, dinner next\n🔥 ~1,880 eaten today\n🥬 Clear soup, steamed fish\n🌿 Gentle choices still count"
+    },
+    {
+      "id": "pg-mv-fri",
+      "at": "2026-12-11 19:54",
+      "utc": "2026-12-11T11:54:44.115Z",
+      "text": "Time to start PG MV prep\n\n📚 First go at the lesson tonight\n⏰ Done by Sat night\n\nA small start now makes tomorrow lighter."
     }
   ]
 }
