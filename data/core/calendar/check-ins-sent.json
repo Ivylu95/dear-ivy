@@ -36,6 +36,12 @@
       "first": "2026-12-10 10:20",
       "last": "2026-12-10 10:20",
       "lastUtc": "2026-12-10T02:20:27.806Z"
+    },
+    "morning-update-5": {
+      "sent": 1,
+      "first": "2026-12-11 08:55",
+      "last": "2026-12-11 08:55",
+      "lastUtc": "2026-12-11T00:55:10.976Z"
     }
   },
   "sent": [
@@ -209,6 +215,12 @@
       "at": "2026-12-10 10:20",
       "utc": "2026-12-10T02:20:27.806Z",
       "text": "Morning, Thu 10 Dec 🌅\n\n📅 Today\n• 🧾 MLK claims, by 4:15 pm\n• 💆 Facial at 5 pm\n\n🗓️ Coming up\n• 📚 Fri: PG MV lesson prep\n• 🏠 Sat: Joel, HDB appt\n\n⏰ Special reminders\n• 🧾 1:53 pm: claims\n• ⚠️ 3:53 pm: claims, last call\n\n✏️ Want to move one? Use the link below 👇\n\n💤 How's your energy this morning?"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-11 08:55",
+      "utc": "2026-12-11T00:55:10.976Z",
+      "text": "Fri 11 Dec\n\n📅 Free day today\n📚 Tonight: PG MV lesson prep\n🏋️ Tomorrow 8:15am: Strength\n\n✏️ To adjust, tap below\n\nDid the claims go in?"
     }
   ]
 }

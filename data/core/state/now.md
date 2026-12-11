@@ -32,6 +32,7 @@ _What lands badly, what she's asked you not to push on, what's raw at the moment
 
 ## Next session opens with
 
+Check-in morning-update-5 (2026-12-11 08:55): Did the claims go in?
 Check-in morning-update-3 (2026-12-10 08:58): Slept okay, and are claims on track for 4:15?
 Check-in afternoon (2026-11-18 16:56): How about two glasses before 6, then tell me?
 Check-in morning-update-2 (2026-11-23 08:58): How did you sleep, and how does your body feel after Pilates?
