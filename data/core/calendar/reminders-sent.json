@@ -2894,6 +2894,13 @@
       "at": "2026-12-11 12:55",
       "utc": "2026-12-11T04:55:10.648Z",
       "text": "Lunch break, log it\n🍽️ Nothing logged yet, 1,200 room\n🥗 Lean protein, lots veg\n🌿 Small swaps, steady wins"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-11 14:54",
+      "utc": "2026-12-11T06:54:40.389Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 14:53"
     }
   ]
 }
