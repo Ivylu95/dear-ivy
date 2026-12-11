@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-11 12:54",
+  "sent_through": "2026-12-11 14:54",
   "send": "routine",
   "reminders": [
     {
@@ -49,13 +49,6 @@
       "set": "2026-12-04 09:10"
     },
     {
-      "id": "lp-wed",
-      "emoji": "💡",
-      "text": "Think about LP for Tod and PG",
-      "at": "2026-12-09 13:53",
-      "set": "2026-12-07 09:00"
-    },
-    {
       "id": "pg-mv-fri",
       "emoji": "📚",
       "text": "Start prepping the PG MV lesson",
@@ -82,13 +75,6 @@
       "text": "Ask Joel again: HDB surrender appt",
       "at": "2026-12-13 10:53",
       "set": "2026-12-07 09:00"
-    },
-    {
-      "id": "claims-wed-lunch",
-      "emoji": "🧾",
-      "text": "Submit your MLK claims: use your break",
-      "at": "2026-12-09 13:53",
-      "set": "2026-12-09 06:02"
     },
     {
       "id": "claims-wed-late",
