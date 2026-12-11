@@ -2984,6 +2984,13 @@
       "at": "2026-12-11 20:54",
       "utc": "2026-12-11T12:54:58.766Z",
       "text": "Meds before bed\n\n🌙 Take it tonight"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-11 22:54",
+      "utc": "2026-12-11T14:54:36.888Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 22:00"
     }
   ]
 }
