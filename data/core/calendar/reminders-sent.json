@@ -2939,6 +2939,13 @@
       "at": "2026-12-11 18:54",
       "utc": "2026-12-11T10:54:53.917Z",
       "text": "BFT done, dinner next\n🔥 ~1,880 eaten today\n🥬 Clear soup, steamed fish\n🌿 Gentle choices still count"
+    },
+    {
+      "id": "pg-mv-fri",
+      "at": "2026-12-11 19:54",
+      "utc": "2026-12-11T11:54:25.841Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 19:53"
     }
   ]
 }
