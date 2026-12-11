@@ -590,16 +590,16 @@
       "lastUtc": "2026-12-11T10:54:53.917Z"
     },
     "workout-ask-cal-s": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-10 20:54",
-      "last": "2026-12-10 20:54",
-      "lastUtc": "2026-12-10T12:54:58.726Z"
+      "last": "2026-12-11 20:54",
+      "lastUtc": "2026-12-11T12:54:57.206Z"
     },
     "antidepressant-2053-s": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-10 20:55",
-      "lastUtc": "2026-12-10T12:55:00.135Z"
+      "last": "2026-12-11 20:54",
+      "lastUtc": "2026-12-11T12:54:58.766Z"
     },
     "kitchen-shut-10-s": {
       "sent": 1,
@@ -2958,6 +2958,18 @@
       "at": "2026-12-11 19:54",
       "utc": "2026-12-11T11:54:44.115Z",
       "text": "Time to start PG MV prep\n\n📚 First go at the lesson tonight\n⏰ Done by Sat night\n\nA small start now makes tomorrow lighter."
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-11 20:54",
+      "utc": "2026-12-11T12:54:57.206Z",
+      "text": "Workout check\n\n✅ BFT strength logged\n➕ Anything else today?\n🚶 Walk or ankle stretches?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-11 20:54",
+      "utc": "2026-12-11T12:54:58.766Z",
+      "text": "Meds before bed\n\n🌙 Take it tonight"
     }
   ]
 }
