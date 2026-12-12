@@ -3119,6 +3119,20 @@
       "at": "2026-12-12 18:55",
       "utc": "2026-12-12T10:55:23.647Z",
       "text": "Dinner time, log it\n🔥 ~350 eaten, ~850 room\n🍗 Chicken, greens, some rice\n💚 Every mindful bite counts"
+    },
+    {
+      "id": "news-3-days-1953",
+      "at": "2026-12-12 19:54",
+      "utc": "2026-12-12T11:54:35.259Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 19:53"
+    },
+    {
+      "id": "words-3-days-1953",
+      "at": "2026-12-12 19:54",
+      "utc": "2026-12-12T11:54:35.320Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 19:53"
     }
   ]
 }
