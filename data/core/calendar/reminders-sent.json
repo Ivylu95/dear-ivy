@@ -3042,6 +3042,13 @@
       "at": "2026-12-12 10:54",
       "utc": "2026-12-12T02:54:45.270Z",
       "text": "HDB surrender appointment\nWorth asking about it today, while it's on your mind."
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-12 12:54",
+      "utc": "2026-12-12T04:54:11.130Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 12:53"
     }
   ]
 }
