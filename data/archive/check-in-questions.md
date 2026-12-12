@@ -49,3 +49,4 @@ Check-in morning-update-3 (2026-12-06 09:58): Slept okay, and how far is the app
 Check-in morning-update-3 (2026-12-07 08:58): Sleep okay? And how's your body after Power?
 Check-in morning-update-3 (2026-12-08 09:57): How did you sleep, and any LP ideas yet?
 Check-in morning-update-3 (2026-12-09 08:57): How did you sleep, and how do your legs feel?
+Check-in morning-update-5 (2026-12-11 08:55): Did the claims go in?
