@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-11 08:55",
-      "lastUtc": "2026-12-11T00:55:10.976Z"
+      "last": "2026-12-12 08:55",
+      "lastUtc": "2026-12-12T00:55:17.163Z"
     }
   },
   "sent": [
@@ -221,6 +221,12 @@
       "at": "2026-12-11 08:55",
       "utc": "2026-12-11T00:55:10.976Z",
       "text": "Fri 11 Dec\n\n📅 Free day today\n📚 Tonight: PG MV lesson prep\n🏋️ Tomorrow 8:15am: Strength\n\n✏️ To adjust, tap below\n\nDid the claims go in?"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-12 08:55",
+      "utc": "2026-12-12T00:55:17.163Z",
+      "text": "Sat 12 Dec\n\n🏋️ 8:15am: Strength\n⏰ 10:53 HDB · 2:53 Shopee\n📚 5:53pm: PG MV prep\n🧘 Tomorrow 9am: Pilates\n\n🔗 Tweak any? Tap through"
     }
   ]
 }
