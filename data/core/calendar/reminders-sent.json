@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-11 12:55",
-      "lastUtc": "2026-12-11T04:55:10.648Z"
+      "last": "2026-12-12 12:55",
+      "lastUtc": "2026-12-12T04:55:09.632Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3049,6 +3049,12 @@
       "utc": "2026-12-12T04:54:11.130Z",
       "claimed": "cc-routine",
       "due": "2026-12-12 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-12 12:55",
+      "utc": "2026-12-12T04:55:09.632Z",
+      "text": "Lunch hour, log it\n🔥 850 kcal room\n🍳 Eggs, tofu, greens\n💚 Eat slow, enjoy it"
     }
   ]
 }
