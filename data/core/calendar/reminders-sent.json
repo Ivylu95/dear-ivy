@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-11T08:54:47.794Z"
     },
     "food-dinner-diet-s": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-11 18:54",
-      "lastUtc": "2026-12-11T10:54:53.917Z"
+      "last": "2026-12-12 18:55",
+      "lastUtc": "2026-12-12T10:55:23.647Z"
     },
     "workout-ask-cal-s": {
       "sent": 2,
@@ -3106,6 +3106,12 @@
       "at": "2026-12-12 17:54",
       "utc": "2026-12-12T09:54:53.483Z",
       "text": "PG MV lesson prep, tonight\nAfter Strength this morning, one last push.\n\nGet the PG MV lesson ready tonight, so it's off your mind before Pilates tomorrow 🌙"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-12 18:55",
+      "utc": "2026-12-12T10:55:23.647Z",
+      "text": "Dinner time, log it\n🔥 ~350 eaten, ~850 room\n🍗 Chicken, greens, some rice\n💚 Every mindful bite counts"
     }
   ]
 }
