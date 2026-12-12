@@ -642,6 +642,18 @@
       "first": "2026-12-12 17:54",
       "last": "2026-12-12 17:54",
       "lastUtc": "2026-12-12T09:54:53.483Z"
+    },
+    "news-3-days-1953": {
+      "sent": 1,
+      "first": "2026-12-12 19:55",
+      "last": "2026-12-12 19:55",
+      "lastUtc": "2026-12-12T11:55:10.510Z"
+    },
+    "words-3-days-1953": {
+      "sent": 1,
+      "first": "2026-12-12 19:55",
+      "last": "2026-12-12 19:55",
+      "lastUtc": "2026-12-12T11:55:11.690Z"
     }
   },
   "sent": [
@@ -3133,6 +3145,18 @@
       "utc": "2026-12-12T11:54:35.320Z",
       "claimed": "cc-routine",
       "due": "2026-12-12 19:53"
+    },
+    {
+      "id": "news-3-days-1953",
+      "at": "2026-12-12 19:55",
+      "utc": "2026-12-12T11:55:10.510Z",
+      "text": "Your news for today\n3 quick ones 🗞️\n\n💰 New pay guidelines started 1 Dec\nWage council's yearly advice to bosses (MOM)\n\n🧑‍💼 More help for mid-career workers\nMOM reviewing worker protections too (Straits Times)\n\n🤝 PM Wong met Malaysia's PM\nYearly talks, 4 to 5 Dec (PMO)"
+    },
+    {
+      "id": "words-3-days-1953",
+      "at": "2026-12-12 19:55",
+      "utc": "2026-12-12T11:55:11.690Z",
+      "text": "Your words for today\n\n✨ Steadfast: firm, loyal\n\"She stayed steadfast all term.\"\n\n✨ Perceptive: notices small things\n\"Kids are so perceptive.\"\n\n✨ Gracious: kind and polite\n\"She was gracious about it.\"\n\n💬 Cross that bridge when you come to it\nDeal with it later, not now\n\n💬 Call it a day\nStop work for now"
     }
   ]
 }
