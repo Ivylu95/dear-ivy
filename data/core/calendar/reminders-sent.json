@@ -636,6 +636,12 @@
       "first": "2026-12-12 14:55",
       "last": "2026-12-12 14:55",
       "lastUtc": "2026-12-12T06:55:04.758Z"
+    },
+    "pg-mv-sat": {
+      "sent": 1,
+      "first": "2026-12-12 17:54",
+      "last": "2026-12-12 17:54",
+      "lastUtc": "2026-12-12T09:54:53.483Z"
     }
   },
   "sent": [
@@ -3094,6 +3100,12 @@
       "utc": "2026-12-12T09:54:26.969Z",
       "claimed": "cc-routine",
       "due": "2026-12-12 17:53"
+    },
+    {
+      "id": "pg-mv-sat",
+      "at": "2026-12-12 17:54",
+      "utc": "2026-12-12T09:54:53.483Z",
+      "text": "PG MV lesson prep, tonight\nAfter Strength this morning, one last push.\n\nGet the PG MV lesson ready tonight, so it's off your mind before Pilates tomorrow 🌙"
     }
   ]
 }

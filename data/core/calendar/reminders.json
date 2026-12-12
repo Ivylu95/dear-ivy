@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-12 14:54",
+  "sent_through": "2026-12-12 17:53",
   "send": "routine",
   "reminders": [
     {
@@ -75,13 +75,6 @@
       "text": "Ask Joel again: HDB surrender appt",
       "at": "2026-12-13 10:53",
       "set": "2026-12-07 09:00"
-    },
-    {
-      "id": "claims-thu-last",
-      "emoji": "⚠️",
-      "text": "Last call: submit your MLK claims before 4:15 pm",
-      "at": "2026-12-10 15:53",
-      "set": "2026-12-09 06:02"
     },
     {
       "id": "news-3-days-1953",
