@@ -590,16 +590,16 @@
       "lastUtc": "2026-12-12T10:55:23.647Z"
     },
     "workout-ask-cal-s": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-10 20:54",
-      "last": "2026-12-11 20:54",
-      "lastUtc": "2026-12-11T12:54:57.206Z"
+      "last": "2026-12-12 20:55",
+      "lastUtc": "2026-12-12T12:55:20.882Z"
     },
     "antidepressant-2053-s": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-11 20:54",
-      "lastUtc": "2026-12-11T12:54:58.766Z"
+      "last": "2026-12-12 20:55",
+      "lastUtc": "2026-12-12T12:55:27.513Z"
     },
     "kitchen-shut-10-s": {
       "sent": 2,
@@ -3171,6 +3171,18 @@
       "utc": "2026-12-12T12:54:48.770Z",
       "claimed": "cc-routine",
       "due": "2026-12-12 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-12 20:55",
+      "utc": "2026-12-12T12:55:20.882Z",
+      "text": "Saturday workout\n\n💪 Strength done, logged\n➕ Any extra moves?\n🦶 Ankle routine today?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-12 20:55",
+      "utc": "2026-12-12T12:55:27.513Z",
+      "text": "Night meds\n\n😴 Pill, then sleep"
     }
   ]
 }
