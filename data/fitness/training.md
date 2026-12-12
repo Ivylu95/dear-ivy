@@ -57,6 +57,8 @@ her words, blank when not said._
 - 2026-11-12 (Thu, told 7:14 am) · Cardio and strength at BFT, 50 min. Her words: *"Log my workout for the day 50 minutes cardio strength training at bft"*
 - 2026-11-13 (Fri, told 9:06 am) · Light training at BFT, mostly stretching; length not given. Her words: *"light training at bft, probably burned only 80-100c bc it's more of stretching?"*
 - 2026-11-14 (Sat, told 2026-11-15) · HIIT strength workout, 1 hour; 200 kcal burned, her figure. Her words: *"worked out 200 calories out"*, then *"Did a hiit strength work out for an [hour] yesterday"* (voice-typed "out" for "hour")
+- 2026-12-12 (Sat, told 2026-12-12) · Strength at BFT, 1 hour; 150 kcal burned, her strength figure. Her words: *"Wo bft strength today"*. Her calendar has Strength Endurance at 8:15 am; same session: not yet known
+- 2026-12-12 (told) · Correction for Friday 11 Dec: no workout. Her words: *"No wo yesterday"*. The Friday line below stays as what I first logged and is superseded.
 - 2026-12-11 (Fri, told 2026-12-11) · Strength at BFT, 1 hour; 150 kcal burned, her strength figure. Her words: *"Today wo strength at bft"*
 - 2026-12-10 (Thu, told 2026-12-10) · HIIT at BFT, 1 hour; 200 kcal burned, her cardio figure. Her words: *"Wo bft hiit"*
 - 2026-12-09 (Wed, doing it when told) · Lower body strength at BFT; 150 kcal, her strength figure; length not given, taken as 1 hour. Her words: *"Today doing lower body stength bft"*. To be confirmed once it has happened
