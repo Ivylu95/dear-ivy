@@ -624,6 +624,12 @@
       "first": "2026-12-11 19:54",
       "last": "2026-12-11 19:54",
       "lastUtc": "2026-12-11T11:54:44.115Z"
+    },
+    "ask-joel-sat": {
+      "sent": 1,
+      "first": "2026-12-12 10:54",
+      "last": "2026-12-12 10:54",
+      "lastUtc": "2026-12-12T02:54:45.270Z"
     }
   },
   "sent": [
@@ -3030,6 +3036,12 @@
       "utc": "2026-12-12T02:54:26.208Z",
       "claimed": "cc-routine",
       "due": "2026-12-12 10:53"
+    },
+    {
+      "id": "ask-joel-sat",
+      "at": "2026-12-12 10:54",
+      "utc": "2026-12-12T02:54:45.270Z",
+      "text": "HDB surrender appointment\nWorth asking about it today, while it's on your mind."
     }
   ]
 }
