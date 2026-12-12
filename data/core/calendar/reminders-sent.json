@@ -624,6 +624,12 @@
       "first": "2026-12-11 19:54",
       "last": "2026-12-11 19:54",
       "lastUtc": "2026-12-11T11:54:44.115Z"
+    },
+    "ask-joel-sat": {
+      "sent": 1,
+      "first": "2026-12-12 10:54",
+      "last": "2026-12-12 10:54",
+      "lastUtc": "2026-12-12T02:54:45.270Z"
     }
   },
   "sent": [
@@ -3023,6 +3029,12 @@
       "at": "2026-12-12 09:50",
       "utc": "2026-12-12T01:50:42.185Z",
       "text": "⚖️ My week so far (Mon–Sat)\n\n🗓️ Mon · in 2,706 · out 150 · +1,506\n🗓️ Tue · in 2,158 · out 200 · +958\n🗓️ Wed · in 3,080 · out 150 · +1,880\n🗓️ Thu · in 2,180 · out 200 · +980\n🗓️ Fri · in 2,910 · out 0 · +1,710\n🗓️ Sat · in ~350 so far · out 150 · 850 left\n\n📊 Week so far: in 13,384 · out 850\n\n(+ = over your 1,200)"
+    },
+    {
+      "id": "ask-joel-sat",
+      "at": "2026-12-12 10:54",
+      "utc": "2026-12-12T02:54:45.270Z",
+      "text": "HDB surrender appointment\nWorth asking about it today, while it's on your mind."
     }
   ]
 }
