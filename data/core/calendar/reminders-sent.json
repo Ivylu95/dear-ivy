@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-12T01:50:42.185Z"
     },
     "calories-check-1453": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-11 14:55",
-      "lastUtc": "2026-12-11T06:55:38.135Z"
+      "last": "2026-12-12 14:55",
+      "lastUtc": "2026-12-12T06:55:03.714Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -630,6 +630,12 @@
       "first": "2026-12-12 10:54",
       "last": "2026-12-12 10:54",
       "lastUtc": "2026-12-12T02:54:45.270Z"
+    },
+    "shopee-sat": {
+      "sent": 1,
+      "first": "2026-12-12 14:55",
+      "last": "2026-12-12 14:55",
+      "lastUtc": "2026-12-12T06:55:04.758Z"
     }
   },
   "sent": [
@@ -3069,6 +3075,18 @@
       "utc": "2026-12-12T06:54:32.453Z",
       "claimed": "cc-routine",
       "due": "2026-12-12 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-12 14:55",
+      "utc": "2026-12-12T06:55:03.714Z",
+      "text": "Calories check, mid-afternoon\n\n🥐 Eaten: ~350 so far\n🔥 Room left: ~850\n📋 Planned: nothing pre-logged"
+    },
+    {
+      "id": "shopee-sat",
+      "at": "2026-12-12 14:55",
+      "utc": "2026-12-12T06:55:04.758Z",
+      "text": "Shopee: have a look at iPhone camera protectors today"
     }
   ]
 }
