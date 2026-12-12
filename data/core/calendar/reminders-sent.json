@@ -602,10 +602,10 @@
       "lastUtc": "2026-12-12T12:55:27.513Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-11 22:54",
-      "lastUtc": "2026-12-11T14:54:57.275Z"
+      "last": "2026-12-12 22:55",
+      "lastUtc": "2026-12-12T14:55:01.535Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 3,
@@ -3183,6 +3183,12 @@
       "at": "2026-12-12 20:55",
       "utc": "2026-12-12T12:55:27.513Z",
       "text": "Night meds\n\n😴 Pill, then sleep"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-12 22:55",
+      "utc": "2026-12-12T14:55:01.535Z",
+      "text": "Kitchen's shut for tonight\n🫖 Plain water from now\n🪥 Teeth done, all set\n🛌 Wind down slowly"
     }
   ]
 }
