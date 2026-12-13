@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-12 12:55",
-      "lastUtc": "2026-12-12T04:55:09.632Z"
+      "last": "2026-12-13 12:54",
+      "lastUtc": "2026-12-13T04:54:47.368Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3254,6 +3254,12 @@
       "at": "2026-12-13 10:54",
       "utc": "2026-12-13T02:54:51.351Z",
       "text": "Follow-up: HDB surrender appointment\n\n💬 One quick message today to check where it stands."
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-13 12:54",
+      "utc": "2026-12-13T04:54:47.368Z",
+      "text": "Soup lunch, log it\n☕ 150 in, 1,050 room\n🥣 Salmon soup, two eggs\n🌸 Mindful bites, good day"
     }
   ]
 }
