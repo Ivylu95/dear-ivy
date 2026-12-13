@@ -3312,6 +3312,20 @@
       "at": "2026-12-13 18:55",
       "utc": "2026-12-13T10:55:07.712Z",
       "text": "Bagel night, log dinner\n🍵 Only matcha logged so far\n🥯 Bagel, eggs, one cheese?\n🌿 Eat slow, enjoy it"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:37.693Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:37.776Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 20:53"
     }
   ]
 }
