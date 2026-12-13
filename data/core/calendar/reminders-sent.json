@@ -590,16 +590,16 @@
       "lastUtc": "2026-12-13T10:55:07.712Z"
     },
     "workout-ask-cal-s": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-10 20:54",
-      "last": "2026-12-12 20:55",
-      "lastUtc": "2026-12-12T12:55:20.882Z"
+      "last": "2026-12-13 20:54",
+      "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-12 20:55",
-      "lastUtc": "2026-12-12T12:55:27.513Z"
+      "last": "2026-12-13 20:54",
+      "lastUtc": "2026-12-13T12:54:53.370Z"
     },
     "kitchen-shut-10-s": {
       "sent": 3,
@@ -3312,6 +3312,18 @@
       "at": "2026-12-13 18:55",
       "utc": "2026-12-13T10:55:07.712Z",
       "text": "Bagel night, log dinner\n🍵 Only matcha logged so far\n🥯 Bagel, eggs, one cheese?\n🌿 Eat slow, enjoy it"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:52.075Z",
+      "text": "Sunday moves\n\n🧘 Pilates in, logged\n➕ Anything extra today?\n🚶 Walk or ankle work?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:53.370Z",
+      "text": "Meds time\n\n🌙 Take it before bed"
     }
   ]
 }
