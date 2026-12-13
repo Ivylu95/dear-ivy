@@ -3216,6 +3216,13 @@
       "utc": "2026-12-13T00:55:24.475Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "pause-starts-dec13",
+      "at": "2026-12-13 09:54",
+      "utc": "2026-12-13T01:54:35.707Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 09:00"
     }
   ]
 }
