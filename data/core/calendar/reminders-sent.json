@@ -3254,6 +3254,13 @@
       "at": "2026-12-13 10:54",
       "utc": "2026-12-13T02:54:51.351Z",
       "text": "Follow-up: HDB surrender appointment\n\n💬 One quick message today to check where it stands."
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-13 12:54",
+      "utc": "2026-12-13T04:54:23.548Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 12:53"
     }
   ]
 }
