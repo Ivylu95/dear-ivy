@@ -660,6 +660,12 @@
       "first": "2026-12-13 09:55",
       "last": "2026-12-13 09:55",
       "lastUtc": "2026-12-13T01:55:04.986Z"
+    },
+    "ask-joel-sun": {
+      "sent": 1,
+      "first": "2026-12-13 10:54",
+      "last": "2026-12-13 10:54",
+      "lastUtc": "2026-12-13T02:54:51.351Z"
     }
   },
   "sent": [
@@ -3242,6 +3248,12 @@
       "utc": "2026-12-13T02:54:22.199Z",
       "claimed": "cc-routine",
       "due": "2026-12-13 10:53"
+    },
+    {
+      "id": "ask-joel-sun",
+      "at": "2026-12-13 10:54",
+      "utc": "2026-12-13T02:54:51.351Z",
+      "text": "Follow-up: HDB surrender appointment\n\n💬 One quick message today to check where it stands."
     }
   ]
 }
