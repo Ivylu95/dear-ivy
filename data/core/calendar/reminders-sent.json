@@ -3280,6 +3280,13 @@
       "at": "2026-12-13 14:54",
       "utc": "2026-12-13T06:54:34.100Z",
       "text": "Sunday afternoon calories\n🍵 Eaten: 150 so far\n🔥 Room left: 1,050\n📋 Planned: ~1,246 more"
+    },
+    {
+      "id": "shopee-sun",
+      "at": "2026-12-13 15:54",
+      "utc": "2026-12-13T07:54:55.459Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 15:53"
     }
   ]
 }
