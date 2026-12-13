@@ -3267,6 +3267,13 @@
       "at": "2026-12-13 12:54",
       "utc": "2026-12-13T04:54:47.368Z",
       "text": "Soup lunch, log it\n☕ 150 in, 1,050 room\n🥣 Salmon soup, two eggs\n🌸 Mindful bites, good day"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-13 14:54",
+      "utc": "2026-12-13T06:54:21.613Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 14:53"
     }
   ]
 }
