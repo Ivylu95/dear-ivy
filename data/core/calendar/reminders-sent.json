@@ -666,6 +666,12 @@
       "first": "2026-12-13 10:54",
       "last": "2026-12-13 10:54",
       "lastUtc": "2026-12-13T02:54:51.351Z"
+    },
+    "shopee-sun": {
+      "sent": 1,
+      "first": "2026-12-13 15:55",
+      "last": "2026-12-13 15:55",
+      "lastUtc": "2026-12-13T07:55:25.253Z"
     }
   },
   "sent": [
@@ -3287,6 +3293,12 @@
       "utc": "2026-12-13T07:54:55.459Z",
       "claimed": "cc-routine",
       "due": "2026-12-13 15:53"
+    },
+    {
+      "id": "shopee-sun",
+      "at": "2026-12-13 15:55",
+      "utc": "2026-12-13T07:55:25.253Z",
+      "text": "Quick Shopee browse for the kids' story books 📚\n\nA calm Sunday afternoon is a nice time to pick a few."
     }
   ]
 }
