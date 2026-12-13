@@ -602,10 +602,10 @@
       "lastUtc": "2026-12-13T12:54:53.370Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-12 22:55",
-      "lastUtc": "2026-12-12T14:55:01.535Z"
+      "last": "2026-12-13 22:54",
+      "lastUtc": "2026-12-13T14:54:34.376Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 4,
@@ -3357,6 +3357,12 @@
       "at": "2026-12-13 21:54",
       "utc": "2026-12-13T13:54:41.931Z",
       "text": "Your week, Mon 7 to Sun 13 Dec\nA strong week 💪\n\n🏋️ Mon: BFT strength\n🔥 Tue: BFT HIIT\n🦵 Wed: lower body, unconfirmed\n🔥 Thu: BFT HIIT\n😴 Fri: rest\n\n🏋️ Sat: BFT strength\n🧘 Sun: Pilates"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-13 22:54",
+      "utc": "2026-12-13T14:54:34.376Z",
+      "text": "Kitchen's done for today\n💧 Just water now\n🪥 Brush and rest\n🌙 Good night, sleep well"
     }
   ]
 }
