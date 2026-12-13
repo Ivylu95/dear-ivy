@@ -3338,6 +3338,13 @@
       "at": "2026-12-13 20:54",
       "utc": "2026-12-13T12:54:53.370Z",
       "text": "Meds time\n\n🌙 Take it before bed"
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-13 21:54",
+      "utc": "2026-12-13T13:54:17.114Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 21:53"
     }
   ]
 }
