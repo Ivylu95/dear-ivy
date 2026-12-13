@@ -3316,6 +3316,20 @@
     {
       "id": "workout-ask-cal-s",
       "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:37.693Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:37.776Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-13 20:54",
       "utc": "2026-12-13T12:54:52.075Z",
       "text": "Sunday moves\n\n🧘 Pilates in, logged\n➕ Anything extra today?\n🚶 Walk or ankle work?"
     },
