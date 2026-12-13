@@ -3348,6 +3348,13 @@
     {
       "id": "workout-week-cal-s",
       "at": "2026-12-13 21:54",
+      "utc": "2026-12-13T13:54:17.114Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 21:53"
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-13 21:54",
       "utc": "2026-12-13T13:54:41.931Z",
       "text": "Your week, Mon 7 to Sun 13 Dec\nA strong week 💪\n\n🏋️ Mon: BFT strength\n🔥 Tue: BFT HIIT\n🦵 Wed: lower body, unconfirmed\n🔥 Thu: BFT HIIT\n😴 Fri: rest\n\n🏋️ Sat: BFT strength\n🧘 Sun: Pilates"
     }
