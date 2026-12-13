@@ -3209,6 +3209,13 @@
       "at": "2026-12-12 23:55",
       "utc": "2026-12-12T15:55:14.726Z",
       "text": "Mon to Sat so far\nFive sessions this week 💪\n\n🏋️ Mon: 2,706 in · 150 out · +1,356\n🔥 Tue: 2,158 in · 200 out · +758\n🍜 Wed: 3,080 in · 150 out · +1,730\n🏃 Thu: 2,180 in · 200 out · +780\n🍛 Fri: 2,910 in · 0 out · +1,710\n🌙 Sat: ~350 in · 150 out · 1,000 under\n\n+ = over 1,200 · ~ some estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-13 08:55",
+      "utc": "2026-12-13T00:55:24.475Z",
+      "held": true,
+      "why": "yesterday's workout already logged"
     }
   ]
 }
