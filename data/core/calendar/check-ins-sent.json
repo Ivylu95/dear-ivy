@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-12 08:55",
-      "lastUtc": "2026-12-12T00:55:17.163Z"
+      "last": "2026-12-13 08:55",
+      "lastUtc": "2026-12-13T00:55:22.063Z"
     }
   },
   "sent": [
@@ -227,6 +227,12 @@
       "at": "2026-12-12 08:55",
       "utc": "2026-12-12T00:55:17.163Z",
       "text": "Sat 12 Dec\n\n🏋️ 8:15am: Strength\n⏰ 10:53 HDB · 2:53 Shopee\n📚 5:53pm: PG MV prep\n🧘 Tomorrow 9am: Pilates\n\n🔗 Tweak any? Tap through"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-13 08:55",
+      "utc": "2026-12-13T00:55:22.063Z",
+      "text": "Sun 13 Dec\n\n🧘 9am: Pilates\n🎯 Focus plan starts today\n⏰ 10:53 HDB · 3:53 Shopee\n🌴 Mon–Tue: annual leave\n\n✏️ Edits? Link below"
     }
   ]
 }
