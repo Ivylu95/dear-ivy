@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-12T15:55:14.726Z"
     },
     "calories-check-1453": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-12 14:55",
-      "lastUtc": "2026-12-12T06:55:03.714Z"
+      "last": "2026-12-13 14:54",
+      "lastUtc": "2026-12-13T06:54:34.100Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3267,6 +3267,12 @@
       "at": "2026-12-13 12:54",
       "utc": "2026-12-13T04:54:47.368Z",
       "text": "Soup lunch, log it\n☕ 150 in, 1,050 room\n🥣 Salmon soup, two eggs\n🌸 Mindful bites, good day"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-13 14:54",
+      "utc": "2026-12-13T06:54:34.100Z",
+      "text": "Sunday afternoon calories\n🍵 Eaten: 150 so far\n🔥 Room left: 1,050\n📋 Planned: ~1,246 more"
     }
   ]
 }
