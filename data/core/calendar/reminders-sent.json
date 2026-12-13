@@ -654,6 +654,12 @@
       "first": "2026-12-12 19:55",
       "last": "2026-12-12 19:55",
       "lastUtc": "2026-12-12T11:55:11.690Z"
+    },
+    "pause-starts-dec13": {
+      "sent": 1,
+      "first": "2026-12-13 09:55",
+      "last": "2026-12-13 09:55",
+      "lastUtc": "2026-12-13T01:55:04.986Z"
     }
   },
   "sent": [
@@ -3223,6 +3229,12 @@
       "utc": "2026-12-13T01:54:35.707Z",
       "claimed": "cc-routine",
       "due": "2026-12-13 09:00"
+    },
+    {
+      "id": "pause-starts-dec13",
+      "at": "2026-12-13 09:55",
+      "utc": "2026-12-13T01:55:04.986Z",
+      "text": "Your focus plan starts today\nThree weeks, one step at a time. Go gently with yourself 🌱"
     }
   ]
 }
