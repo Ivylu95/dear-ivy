@@ -1192,6 +1192,31 @@
       "text": "Start prepping the PG MV lesson",
       "at": "2026-12-11 19:53",
       "set": "2026-12-07 09:00"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "emoji": "🏋️",
+      "text": "Check her calendar copy for today's workouts first: any workout there counts as done and is logged, said back in one line. Then ask only whether she did anything else today (sets and reps if she has them; a walk or the ankle routine counts). Nothing on the calendar: ask what workout or exercises she did today. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
+      "cron": "53 20 * * *",
+      "reads": [
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md",
+        "data/core/calendar/google.json"
+      ],
+      "set": "2026-12-10 10:50",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      },
+      "ended": "2026-12-13"
+    },
+    {
+      "id": "shopee-mon",
+      "emoji": "🛒",
+      "text": "Shopee: camera protector + kids' story books, use your break",
+      "at": "2026-12-14 13:53",
+      "set": "2026-12-11 09:00",
+      "ended": "2026-12-13"
     }
   ]
 }
