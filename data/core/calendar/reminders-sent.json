@@ -3370,6 +3370,13 @@
       "at": "2026-12-13 22:54",
       "utc": "2026-12-13T14:54:34.376Z",
       "text": "Kitchen's done for today\n💧 Just water now\n🪥 Brush and rest\n🌙 Good night, sleep well"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-13 23:54",
+      "utc": "2026-12-13T15:54:27.505Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 23:00"
     }
   ]
 }
