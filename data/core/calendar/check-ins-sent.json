@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-13 08:55",
-      "lastUtc": "2026-12-13T00:55:22.063Z"
+      "last": "2026-12-14 08:55",
+      "lastUtc": "2026-12-14T00:55:55.368Z"
     }
   },
   "sent": [
@@ -233,6 +233,12 @@
       "at": "2026-12-13 08:55",
       "utc": "2026-12-13T00:55:22.063Z",
       "text": "Sun 13 Dec\n\n🧘 9am: Pilates\n🎯 Focus plan starts today\n⏰ 10:53 HDB · 3:53 Shopee\n🌴 Mon–Tue: annual leave\n\n✏️ Edits? Link below"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-14 08:55",
+      "utc": "2026-12-14T00:55:55.368Z",
+      "text": "Mon 14 Dec\n\n🌴 Annual leave today\n🏋️ 6am: H.I.R.T\n⛺ Thu: K2 Camp\n\n🔄 Swap any? Tap the link"
     }
   ]
 }
