@@ -3394,6 +3394,13 @@
     {
       "id": "food-lunch-diet-s",
       "at": "2026-12-14 12:54",
+      "utc": "2026-12-14T04:54:32.093Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-14 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-14 12:54",
       "utc": "2026-12-14T04:54:51.521Z",
       "text": "Pita lunch, log it\n🔥 920 kcal room now\n🥙 Half pita leaves ~554\n🌷 Steady and kind, always"
     }

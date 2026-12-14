@@ -1217,6 +1217,13 @@
       "at": "2026-12-14 13:53",
       "set": "2026-12-11 09:00",
       "ended": "2026-12-13"
+    },
+    {
+      "id": "ask-joel-sat",
+      "emoji": "🏠",
+      "text": "Ask Joel about the HDB surrender appt",
+      "at": "2026-12-12 10:53",
+      "set": "2026-12-07 09:00"
     }
   ]
 }
