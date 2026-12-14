@@ -3416,6 +3416,13 @@
       "at": "2026-12-14 14:55",
       "utc": "2026-12-14T06:55:07.639Z",
       "text": "Monday afternoon calories\n🥪 Eaten: ~1,126 so far\n🔥 Room left: ~74\n📋 Planned: nothing more logged"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-14 16:54",
+      "utc": "2026-12-14T08:54:28.402Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-14 16:30"
     }
   ]
 }
