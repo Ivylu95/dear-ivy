@@ -3478,6 +3478,13 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-14 22:54",
+      "utc": "2026-12-14T14:54:25.844Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-14 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-14 22:54",
       "utc": "2026-12-14T14:54:52.758Z",
       "text": "Kitchen's closed for tonight\n🍵 Water from here on\n🪥 Teeth, then lights down\n💤 Big week, rest easy"
     }
