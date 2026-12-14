@@ -15,6 +15,7 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-07 | Diplomatic · Spontaneous · Exuberant |
 | 2026-12-08 | Inquisitive · Empathetic · Composed |
 | 2026-12-09 | Astute · Benevolent · Discerning |
+| 2026-12-12 | Steadfast · Perceptive · Gracious |
 
 ## Phrases given
 
@@ -27,3 +28,4 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-07 | Break the ice · Get the ball rolling |
 | 2026-12-08 | Touch base · Learn the ropes |
 | 2026-12-09 | Hit the ground running · Keep someone in the loop |
+| 2026-12-12 | Cross that bridge when you come to it · Call it a day |

@@ -62,10 +62,10 @@
       "lastUtc": "2026-11-08T04:54:37.480Z"
     },
     "feedback-sunday": {
-      "sent": 5,
+      "sent": 6,
       "first": "2026-11-08 17:54",
-      "last": "2026-12-06 17:54",
-      "lastUtc": "2026-12-06T09:54:52.850Z"
+      "last": "2026-12-13 17:55",
+      "lastUtc": "2026-12-13T09:55:35.743Z"
     },
     "food-dinner": {
       "sent": 1,
@@ -512,10 +512,10 @@
       "lastUtc": "2026-12-09T10:55:00.549Z"
     },
     "food-breakfast-diet": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-08 09:55",
-      "last": "2026-12-09 07:54",
-      "lastUtc": "2026-12-08T23:54:30.099Z"
+      "last": "2026-12-10 07:54",
+      "lastUtc": "2026-12-09T23:54:47.029Z"
     },
     "food-lunch-diet": {
       "sent": 2,
@@ -558,6 +558,126 @@
       "first": "2026-12-09 16:54",
       "last": "2026-12-09 16:54",
       "lastUtc": "2026-12-09T08:54:52.299Z"
+    },
+    "food-lunch-diet-s": {
+      "sent": 4,
+      "first": "2026-12-10 12:54",
+      "last": "2026-12-13 12:54",
+      "lastUtc": "2026-12-13T04:54:47.368Z"
+    },
+    "claims-thu-lunch": {
+      "sent": 1,
+      "first": "2026-12-10 13:54",
+      "last": "2026-12-10 13:54",
+      "lastUtc": "2026-12-10T05:54:34.407Z"
+    },
+    "claims-thu-last": {
+      "sent": 1,
+      "first": "2026-12-10 15:54",
+      "last": "2026-12-10 15:54",
+      "lastUtc": "2026-12-10T07:54:37.047Z"
+    },
+    "snack-before-home-s": {
+      "sent": 2,
+      "first": "2026-12-10 16:54",
+      "last": "2026-12-11 16:54",
+      "lastUtc": "2026-12-11T08:54:47.794Z"
+    },
+    "food-dinner-diet-s": {
+      "sent": 4,
+      "first": "2026-12-10 18:54",
+      "last": "2026-12-13 18:55",
+      "lastUtc": "2026-12-13T10:55:07.712Z"
+    },
+    "workout-ask-cal-s": {
+      "sent": 4,
+      "first": "2026-12-10 20:54",
+      "last": "2026-12-13 20:54",
+      "lastUtc": "2026-12-13T12:54:52.075Z"
+    },
+    "antidepressant-2053-s": {
+      "sent": 4,
+      "first": "2026-12-10 20:55",
+      "last": "2026-12-13 20:54",
+      "lastUtc": "2026-12-13T12:54:53.370Z"
+    },
+    "kitchen-shut-10-s": {
+      "sent": 4,
+      "first": "2026-12-10 22:54",
+      "last": "2026-12-13 22:54",
+      "lastUtc": "2026-12-13T14:54:34.376Z"
+    },
+    "week-cal-in-out-3-s": {
+      "sent": 5,
+      "first": "2026-12-10 23:54",
+      "last": "2026-12-13 23:54",
+      "lastUtc": "2026-12-13T15:54:49.199Z"
+    },
+    "calories-check-1453": {
+      "sent": 3,
+      "first": "2026-12-11 14:55",
+      "last": "2026-12-13 14:54",
+      "lastUtc": "2026-12-13T06:54:34.100Z"
+    },
+    "pg-mv-fri": {
+      "sent": 1,
+      "first": "2026-12-11 19:54",
+      "last": "2026-12-11 19:54",
+      "lastUtc": "2026-12-11T11:54:44.115Z"
+    },
+    "ask-joel-sat": {
+      "sent": 1,
+      "first": "2026-12-12 10:54",
+      "last": "2026-12-12 10:54",
+      "lastUtc": "2026-12-12T02:54:45.270Z"
+    },
+    "shopee-sat": {
+      "sent": 1,
+      "first": "2026-12-12 14:55",
+      "last": "2026-12-12 14:55",
+      "lastUtc": "2026-12-12T06:55:04.758Z"
+    },
+    "pg-mv-sat": {
+      "sent": 1,
+      "first": "2026-12-12 17:54",
+      "last": "2026-12-12 17:54",
+      "lastUtc": "2026-12-12T09:54:53.483Z"
+    },
+    "news-3-days-1953": {
+      "sent": 1,
+      "first": "2026-12-12 19:55",
+      "last": "2026-12-12 19:55",
+      "lastUtc": "2026-12-12T11:55:10.510Z"
+    },
+    "words-3-days-1953": {
+      "sent": 1,
+      "first": "2026-12-12 19:55",
+      "last": "2026-12-12 19:55",
+      "lastUtc": "2026-12-12T11:55:11.690Z"
+    },
+    "pause-starts-dec13": {
+      "sent": 1,
+      "first": "2026-12-13 09:55",
+      "last": "2026-12-13 09:55",
+      "lastUtc": "2026-12-13T01:55:04.986Z"
+    },
+    "ask-joel-sun": {
+      "sent": 1,
+      "first": "2026-12-13 10:54",
+      "last": "2026-12-13 10:54",
+      "lastUtc": "2026-12-13T02:54:51.351Z"
+    },
+    "shopee-sun": {
+      "sent": 1,
+      "first": "2026-12-13 15:55",
+      "last": "2026-12-13 15:55",
+      "lastUtc": "2026-12-13T07:55:25.253Z"
+    },
+    "workout-week-cal-s": {
+      "sent": 1,
+      "first": "2026-12-13 21:54",
+      "last": "2026-12-13 21:54",
+      "lastUtc": "2026-12-13T13:54:41.931Z"
     }
   },
   "sent": [
@@ -691,19 +811,6 @@
       "at": "2026-11-08 12:54",
       "utc": "2026-11-08T04:54:37.480Z",
       "text": "Lunch time soon\nNothing logged yet today, so it's a clean slate and a good moment to eat something you like.\n\nTell me what you have and I'll keep the day's count for you 🍱"
-    },
-    {
-      "id": "feedback-sunday",
-      "at": "2026-11-08 17:54",
-      "utc": "2026-11-08T09:54:17.982Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-08 17:00"
-    },
-    {
-      "id": "feedback-sunday",
-      "at": "2026-11-08 17:54",
-      "utc": "2026-11-08T09:54:32.892Z",
-      "text": "Feedback for Joel, ready to forward\nNewest first, in your short versions 💛\n\n🍽️ Food nudges come whether or not a meal is logged\n💬 Don't drop a setup question when I change topic\n⏰ Send my reminders at the exact time I set\n🗓️ Look at my calendar and suggest reminders I might need\n🔔 Show me my reminders after any change, so I can tweak them\n📊 Keep that 3-column table for ideas and reminders\n⏰ Messages come at the time I set, not up to an hour late\n📨 \"Send it now\" means now\n💾 Saving works on the first try\n🌙 Only my own things run in the background in my copy\n📱 Easy to read on my phone. Lists, not wide tables\n🙈 No techy stuff in my chats. Only my life\n🔒 Only my own notes get changed. Nothing else\n💬 All feedback goes to my Any Feedback chat"
     },
     {
       "id": "food-dinner",
@@ -1791,13 +1898,6 @@
       "text": "Friday bfk, the last stretch of the week\nNothing logged yet today\n\n🔥 Eaten ▱▱▱▱▱▱▱▱▱▱ 0% · 1,200 kcal room\n\nYour HM matcha latte with a boiled egg is about 230, a bit of protein to start, and it leaves plenty of room for lunch and dinner."
     },
     {
-      "id": "workout-catchup-cal",
-      "at": "2026-12-04 08:54",
-      "utc": "2026-12-04T00:54:03.324Z",
-      "held": true,
-      "why": "yesterday already logged"
-    },
-    {
       "id": "food-lunch-1253",
       "at": "2026-12-04 12:54",
       "utc": "2026-12-04T04:54:26.929Z",
@@ -2690,6 +2790,599 @@
       "at": "2026-12-09 23:54",
       "utc": "2026-12-09T15:54:38.671Z",
       "text": "Your week, Monday to Wednesday\nThree BFT sessions in three days 💪\n\n🍽️ Mon: in ~2,710 · out 150 · ~1,360 over\n🍽️ Tue: in ~2,160 · out 200 · ~760 over\n🍽️ Wed: in ~3,080 · out 150 · ~1,730 over\n⚖️ Week so far: in ~7,940 · out 500\n\nMonday and Tuesday now carry the BFT sessions you told me about today. Wednesday's lower body counts as planned; tell me if it didn't happen and it comes out.\n~ some of this is estimated"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-10 07:54",
+      "utc": "2026-12-09T23:54:25.333Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 07:53"
+    },
+    {
+      "id": "food-breakfast-diet",
+      "at": "2026-12-10 07:54",
+      "utc": "2026-12-09T23:54:47.029Z",
+      "text": "Morning, bfk time\n\n🍳 Nothing logged yet today\n🔥 1,200 kcal of room, none used yet\n\nSend bfk over once you've had it and I'll log it.\n\nEating slowly gives your tummy time to say it's full 🌿"
+    },
+    {
+      "id": "workout-catchup-cal",
+      "at": "2026-12-10 08:54",
+      "utc": "2026-12-10T00:54:08.432Z",
+      "held": true,
+      "why": "yesterday's workout already in record and calendar"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-10 12:54",
+      "utc": "2026-12-10T04:54:26.984Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-10 12:54",
+      "utc": "2026-12-10T04:54:55.415Z",
+      "text": "Lunch time, log it\n🔥 850 kcal room left\n🍗 Chicken and veg bowl\n🌱 Gentle choices add up"
+    },
+    {
+      "id": "claims-thu-lunch",
+      "at": "2026-12-10 13:54",
+      "utc": "2026-12-10T05:54:20.501Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 13:53"
+    },
+    {
+      "id": "claims-thu-lunch",
+      "at": "2026-12-10 13:54",
+      "utc": "2026-12-10T05:54:34.407Z",
+      "text": "Your MLK claims close at 4:15 today\nLunch break is the perfect window\n\nA few quiet minutes now and they're off your plate ✅"
+    },
+    {
+      "id": "claims-thu-last",
+      "at": "2026-12-10 15:54",
+      "utc": "2026-12-10T07:54:18.411Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 15:53"
+    },
+    {
+      "id": "claims-thu-last",
+      "at": "2026-12-10 15:54",
+      "utc": "2026-12-10T07:54:37.047Z",
+      "text": "MLK claims close at 4:15 pm\n\n🧾 About 20 minutes left to submit\n✅ Send them in now and it's done"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-10 16:54",
+      "utc": "2026-12-10T08:54:26.048Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 16:30"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-10 16:54",
+      "utc": "2026-12-10T08:54:56.250Z",
+      "text": "Snack before your facial\n🥚 Protein first\n🍓 Add a fruit\n✨ Fuel up, then glow"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-10 18:54",
+      "utc": "2026-12-10T10:54:35.066Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-10 18:54",
+      "utc": "2026-12-10T10:54:57.822Z",
+      "text": "Dinner time, log it\n🔥 1,290 of 1,200 so far\n🥗 Veggie soup, light tofu\n🌱 Small swaps add up"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-10 20:54",
+      "utc": "2026-12-10T12:54:38.693Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-10 20:54",
+      "utc": "2026-12-10T12:54:38.824Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-10 20:54",
+      "utc": "2026-12-10T12:54:58.726Z",
+      "text": "Workout check\n\n✅ BFT HIIT logged\n➕ Anything else today?\n🦶 Walk or ankle routine?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-10 20:55",
+      "utc": "2026-12-10T12:55:00.135Z",
+      "text": "Bedtime meds\n\n🌙 Take before sleep"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-10 22:54",
+      "utc": "2026-12-10T14:54:20.599Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-10 22:54",
+      "utc": "2026-12-10T14:54:36.142Z",
+      "text": "Kitchen's closed now\n💧 Water only from here\n🦷 Brush, then done\n😴 Rest up well"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-10 23:54",
+      "utc": "2026-12-10T15:54:34.219Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-10 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-10 23:54",
+      "utc": "2026-12-10T15:54:50.430Z",
+      "text": "Your week, Mon to Thu\nFour BFT sessions in four days 💪\n\n🔥 Mon: 2,710 in · 150 out · 1,360 over\n🏃 Tue: 2,160 in · 200 out · 760 over\n🍜 Wed: 3,080 in · 150 out · 1,730 over\n🍝 Thu: 2,180 in · 200 out · 780 over\n\n~ some of this is estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-11 08:54",
+      "utc": "2026-12-11T00:54:11.007Z",
+      "held": true,
+      "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-11 12:54",
+      "utc": "2026-12-11T04:54:41.844Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-11 12:55",
+      "utc": "2026-12-11T04:55:10.648Z",
+      "text": "Lunch break, log it\n🍽️ Nothing logged yet, 1,200 room\n🥗 Lean protein, lots veg\n🌿 Small swaps, steady wins"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-11 14:54",
+      "utc": "2026-12-11T06:54:40.389Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-11 14:55",
+      "utc": "2026-12-11T06:55:38.135Z",
+      "text": "Nothing logged yet today\n🍽️ Eaten: 0 logged\n🔥 Room left: 1,200\n📋 Planned: none yet"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-11 16:54",
+      "utc": "2026-12-11T08:54:28.260Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 16:30"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-11 16:54",
+      "utc": "2026-12-11T08:54:47.794Z",
+      "text": "Protein snack before home\n🥛 Yogurt or a milk\n🍌 Plus one fruit\n💪 Protein's light today"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-11 18:54",
+      "utc": "2026-12-11T10:54:25.867Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-11 18:54",
+      "utc": "2026-12-11T10:54:53.917Z",
+      "text": "BFT done, dinner next\n🔥 ~1,880 eaten today\n🥬 Clear soup, steamed fish\n🌿 Gentle choices still count"
+    },
+    {
+      "id": "pg-mv-fri",
+      "at": "2026-12-11 19:54",
+      "utc": "2026-12-11T11:54:25.841Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 19:53"
+    },
+    {
+      "id": "pg-mv-fri",
+      "at": "2026-12-11 19:54",
+      "utc": "2026-12-11T11:54:44.115Z",
+      "text": "Time to start PG MV prep\n\n📚 First go at the lesson tonight\n⏰ Done by Sat night\n\nA small start now makes tomorrow lighter."
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-11 20:54",
+      "utc": "2026-12-11T12:54:43.069Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-11 20:54",
+      "utc": "2026-12-11T12:54:43.230Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-11 20:54",
+      "utc": "2026-12-11T12:54:57.206Z",
+      "text": "Workout check\n\n✅ BFT strength logged\n➕ Anything else today?\n🚶 Walk or ankle stretches?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-11 20:54",
+      "utc": "2026-12-11T12:54:58.766Z",
+      "text": "Meds before bed\n\n🌙 Take it tonight"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-11 22:54",
+      "utc": "2026-12-11T14:54:36.888Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-11 22:54",
+      "utc": "2026-12-11T14:54:57.275Z",
+      "text": "Kitchen's closed, 10 pm\n🚰 Sips of water only\n🪥 Teeth brushed, lights low\n🌙 Sweet dreams tonight"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-11 23:54",
+      "utc": "2026-12-11T15:54:30.781Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-11 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-11 23:54",
+      "utc": "2026-12-11T15:54:58.538Z",
+      "text": "Mon to Fri so far\nFive days, five BFT sessions 🔥\n\n💪 Mon: 2,710 in · 150 out · 1,360 over\n🏃 Tue: 2,160 in · 200 out · 760 over\n🍜 Wed: 3,080 in · 150 out · 1,730 over\n🍝 Thu: 2,180 in · 200 out · 780 over\n🍛 Fri: 1,880 in · 150 out · 530 over\n\n~ some days are estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-12 08:55",
+      "utc": "2026-12-12T00:55:27.292Z",
+      "held": true,
+      "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-12 09:50",
+      "utc": "2026-12-12T01:50:42.185Z",
+      "text": "⚖️ My week so far (Mon–Sat)\n\n🗓️ Mon · in 2,706 · out 150 · +1,506\n🗓️ Tue · in 2,158 · out 200 · +958\n🗓️ Wed · in 3,080 · out 150 · +1,880\n🗓️ Thu · in 2,180 · out 200 · +980\n🗓️ Fri · in 2,910 · out 0 · +1,710\n🗓️ Sat · in ~350 so far · out 150 · 850 left\n\n📊 Week so far: in 13,384 · out 850\n\n(+ = over your 1,200)"
+    },
+    {
+      "id": "ask-joel-sat",
+      "at": "2026-12-12 10:54",
+      "utc": "2026-12-12T02:54:26.208Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 10:53"
+    },
+    {
+      "id": "ask-joel-sat",
+      "at": "2026-12-12 10:54",
+      "utc": "2026-12-12T02:54:45.270Z",
+      "text": "HDB surrender appointment\nWorth asking about it today, while it's on your mind."
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-12 12:54",
+      "utc": "2026-12-12T04:54:11.130Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-12 12:55",
+      "utc": "2026-12-12T04:55:09.632Z",
+      "text": "Lunch hour, log it\n🔥 850 kcal room\n🍳 Eggs, tofu, greens\n💚 Eat slow, enjoy it"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-12 14:54",
+      "utc": "2026-12-12T06:54:32.348Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 14:53"
+    },
+    {
+      "id": "shopee-sat",
+      "at": "2026-12-12 14:54",
+      "utc": "2026-12-12T06:54:32.453Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-12 14:55",
+      "utc": "2026-12-12T06:55:03.714Z",
+      "text": "Calories check, mid-afternoon\n\n🥐 Eaten: ~350 so far\n🔥 Room left: ~850\n📋 Planned: nothing pre-logged"
+    },
+    {
+      "id": "shopee-sat",
+      "at": "2026-12-12 14:55",
+      "utc": "2026-12-12T06:55:04.758Z",
+      "text": "Shopee: have a look at iPhone camera protectors today"
+    },
+    {
+      "id": "pg-mv-sat",
+      "at": "2026-12-12 17:54",
+      "utc": "2026-12-12T09:54:26.969Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 17:53"
+    },
+    {
+      "id": "pg-mv-sat",
+      "at": "2026-12-12 17:54",
+      "utc": "2026-12-12T09:54:53.483Z",
+      "text": "PG MV lesson prep, tonight\nAfter Strength this morning, one last push.\n\nGet the PG MV lesson ready tonight, so it's off your mind before Pilates tomorrow 🌙"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-12 18:54",
+      "utc": "2026-12-12T10:54:53.739Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-12 18:55",
+      "utc": "2026-12-12T10:55:23.647Z",
+      "text": "Dinner time, log it\n🔥 ~350 eaten, ~850 room\n🍗 Chicken, greens, some rice\n💚 Every mindful bite counts"
+    },
+    {
+      "id": "news-3-days-1953",
+      "at": "2026-12-12 19:54",
+      "utc": "2026-12-12T11:54:35.259Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 19:53"
+    },
+    {
+      "id": "words-3-days-1953",
+      "at": "2026-12-12 19:54",
+      "utc": "2026-12-12T11:54:35.320Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 19:53"
+    },
+    {
+      "id": "news-3-days-1953",
+      "at": "2026-12-12 19:55",
+      "utc": "2026-12-12T11:55:10.510Z",
+      "text": "Your news for today\n3 quick ones 🗞️\n\n💰 New pay guidelines started 1 Dec\nWage council's yearly advice to bosses (MOM)\n\n🧑‍💼 More help for mid-career workers\nMOM reviewing worker protections too (Straits Times)\n\n🤝 PM Wong met Malaysia's PM\nYearly talks, 4 to 5 Dec (PMO)"
+    },
+    {
+      "id": "words-3-days-1953",
+      "at": "2026-12-12 19:55",
+      "utc": "2026-12-12T11:55:11.690Z",
+      "text": "Your words for today\n\n✨ Steadfast: firm, loyal\n\"She stayed steadfast all term.\"\n\n✨ Perceptive: notices small things\n\"Kids are so perceptive.\"\n\n✨ Gracious: kind and polite\n\"She was gracious about it.\"\n\n💬 Cross that bridge when you come to it\nDeal with it later, not now\n\n💬 Call it a day\nStop work for now"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-12 20:54",
+      "utc": "2026-12-12T12:54:48.713Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-12 20:54",
+      "utc": "2026-12-12T12:54:48.770Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-12 20:55",
+      "utc": "2026-12-12T12:55:20.882Z",
+      "text": "Saturday workout\n\n💪 Strength done, logged\n➕ Any extra moves?\n🦶 Ankle routine today?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-12 20:55",
+      "utc": "2026-12-12T12:55:27.513Z",
+      "text": "Night meds\n\n😴 Pill, then sleep"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-12 22:54",
+      "utc": "2026-12-12T14:54:33.853Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-12 22:55",
+      "utc": "2026-12-12T14:55:01.535Z",
+      "text": "Kitchen's shut for tonight\n🫖 Plain water from now\n🪥 Teeth done, all set\n🛌 Wind down slowly"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-12 23:54",
+      "utc": "2026-12-12T15:54:41.913Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-12 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-12 23:55",
+      "utc": "2026-12-12T15:55:14.726Z",
+      "text": "Mon to Sat so far\nFive sessions this week 💪\n\n🏋️ Mon: 2,706 in · 150 out · +1,356\n🔥 Tue: 2,158 in · 200 out · +758\n🍜 Wed: 3,080 in · 150 out · +1,730\n🏃 Thu: 2,180 in · 200 out · +780\n🍛 Fri: 2,910 in · 0 out · +1,710\n🌙 Sat: ~350 in · 150 out · 1,000 under\n\n+ = over 1,200 · ~ some estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-13 08:55",
+      "utc": "2026-12-13T00:55:24.475Z",
+      "held": true,
+      "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "pause-starts-dec13",
+      "at": "2026-12-13 09:54",
+      "utc": "2026-12-13T01:54:35.707Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 09:00"
+    },
+    {
+      "id": "pause-starts-dec13",
+      "at": "2026-12-13 09:55",
+      "utc": "2026-12-13T01:55:04.986Z",
+      "text": "Your focus plan starts today\nThree weeks, one step at a time. Go gently with yourself 🌱"
+    },
+    {
+      "id": "ask-joel-sun",
+      "at": "2026-12-13 10:54",
+      "utc": "2026-12-13T02:54:22.199Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 10:53"
+    },
+    {
+      "id": "ask-joel-sun",
+      "at": "2026-12-13 10:54",
+      "utc": "2026-12-13T02:54:51.351Z",
+      "text": "Follow-up: HDB surrender appointment\n\n💬 One quick message today to check where it stands."
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-13 12:54",
+      "utc": "2026-12-13T04:54:23.548Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-13 12:54",
+      "utc": "2026-12-13T04:54:47.368Z",
+      "text": "Soup lunch, log it\n☕ 150 in, 1,050 room\n🥣 Salmon soup, two eggs\n🌸 Mindful bites, good day"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-13 14:54",
+      "utc": "2026-12-13T06:54:21.613Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-13 14:54",
+      "utc": "2026-12-13T06:54:34.100Z",
+      "text": "Sunday afternoon calories\n🍵 Eaten: 150 so far\n🔥 Room left: 1,050\n📋 Planned: ~1,246 more"
+    },
+    {
+      "id": "shopee-sun",
+      "at": "2026-12-13 15:54",
+      "utc": "2026-12-13T07:54:55.459Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 15:53"
+    },
+    {
+      "id": "shopee-sun",
+      "at": "2026-12-13 15:55",
+      "utc": "2026-12-13T07:55:25.253Z",
+      "text": "Quick Shopee browse for the kids' story books 📚\n\nA calm Sunday afternoon is a nice time to pick a few."
+    },
+    {
+      "id": "feedback-sunday",
+      "at": "2026-12-13 17:54",
+      "utc": "2026-12-13T09:54:50.874Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 17:00"
+    },
+    {
+      "id": "feedback-sunday",
+      "at": "2026-12-13 17:55",
+      "utc": "2026-12-13T09:55:35.743Z",
+      "text": "Feedback list, ready to forward\nTwo new this week, newest first ✨\n\n📅 \"This week\" = just this week's special ones\n✂️ Luna: shorter, always. About 6 short lines\n🔗 Never link chats I've archived\n📱 Luna: short phrases, groups, gaps, emojis\n🏋️ My workouts show with my calories\n😊 One emoji on each Luna point\n⏰ Luna at the exact time I pick\n🍽️ Food nudges even with nothing logged\n💬 Keep a setup question going if I change topic\n⏰ Reminders right on the time set\n🗓️ Suggest reminders from my calendar\n🔔 Show my reminders after any change\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations in a small phone table\n📨 \"Send it now\" means now\n💾 Saves work first time\n🌙 Only my own things run in the background\n📱 Phone first: lists, not wide tables\n🙈 No tech talk in my chats\n🔒 Only my own notes get changed\n💬 All feedback to my Any Feedback chat"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-13 18:54",
+      "utc": "2026-12-13T10:54:46.509Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-13 18:55",
+      "utc": "2026-12-13T10:55:07.712Z",
+      "text": "Bagel night, log dinner\n🍵 Only matcha logged so far\n🥯 Bagel, eggs, one cheese?\n🌿 Eat slow, enjoy it"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:37.693Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:37.776Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:52.075Z",
+      "text": "Sunday moves\n\n🧘 Pilates in, logged\n➕ Anything extra today?\n🚶 Walk or ankle work?"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-13 20:54",
+      "utc": "2026-12-13T12:54:53.370Z",
+      "text": "Meds time\n\n🌙 Take it before bed"
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-13 21:54",
+      "utc": "2026-12-13T13:54:17.114Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 21:53"
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-13 21:54",
+      "utc": "2026-12-13T13:54:41.931Z",
+      "text": "Your week, Mon 7 to Sun 13 Dec\nA strong week 💪\n\n🏋️ Mon: BFT strength\n🔥 Tue: BFT HIIT\n🦵 Wed: lower body, unconfirmed\n🔥 Thu: BFT HIIT\n😴 Fri: rest\n\n🏋️ Sat: BFT strength\n🧘 Sun: Pilates"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-13 22:54",
+      "utc": "2026-12-13T14:54:09.804Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-13 22:54",
+      "utc": "2026-12-13T14:54:34.376Z",
+      "text": "Kitchen's done for today\n💧 Just water now\n🪥 Brush and rest\n🌙 Good night, sleep well"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-13 23:54",
+      "utc": "2026-12-13T15:54:27.505Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-13 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-13 23:54",
+      "utc": "2026-12-13T15:54:49.199Z",
+      "text": "Your week, Mon to Sun\nSix sessions, and Sunday almost on budget 💪\n\n🏋️ Mon 2,706 / 150 · +1,356\n🔥 Tue 2,158 / 200 · +758\n🍜 Wed 3,080 / 150 · +1,730\n🏃 Thu 2,180 / 200 · +780\n🍛 Fri 2,910 / 0 · +1,710\n☕ Sat ~3,000 / 150 · +1,650\n🧘 Sun 1,320 / 100 · +20\n\n📊 Week: 17,354 in · 950 out\n\n1️⃣ Dec wk 1: 13,594 in · 1,780 out\n2️⃣ Dec wk 2: 17,354 in · 950 out\n\nin / out · + is over 1,200 · ~ estimated"
     }
   ]
 }

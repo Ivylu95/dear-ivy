@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-09 23:53",
+  "sent_through": "2026-12-13 23:53",
   "send": "routine",
   "reminders": [
     {
@@ -12,94 +12,6 @@
         "data/FEEDBACK.md"
       ],
       "set": "2026-11-06 21:50"
-    },
-    {
-      "id": "no-snacks-after-10",
-      "emoji": "🌙",
-      "text": "Stop snacking after 10 pm (at 8 pm: anything still wanted tonight, have it soon; at 10 pm: kitchen's closed for tonight)",
-      "cron": "0 20,22 * * *",
-      "set": "2026-11-07 11:03"
-    },
-    {
-      "id": "antidepressant-2053",
-      "emoji": "💊",
-      "text": "Take your antidepressant before bed",
-      "cron": "53 20 * * *",
-      "set": "2026-11-11 08:57"
-    },
-    {
-      "id": "workout-ask-cal",
-      "emoji": "🏋️",
-      "text": "Check her calendar copy for today's workouts first: any workout there counts as done and is logged, said back in one line. Then ask only whether she did anything else today (sets and reps if she has them; a walk or the ankle routine counts). Nothing on the calendar: ask what workout or exercises she did today",
-      "cron": "53 20 * * *",
-      "reads": [
-        "data/fitness/training.md",
-        "data/fitness/daily_log.md",
-        "data/core/calendar/google.json"
-      ],
-      "set": "2026-11-11 12:00",
-      "chat": {
-        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-        "title": "🍽️ Calories and Fitness"
-      }
-    },
-    {
-      "id": "workout-catchup-cal",
-      "emoji": "⏰",
-      "text": "Only if yesterday has no workout in her record and none on her calendar copy: ask what workout she did yesterday. If yesterday's workout is on her calendar, it counts as done: log it and send nothing",
-      "cron": "53 8 * * *",
-      "reads": [
-        "data/fitness/training.md",
-        "data/fitness/daily_log.md",
-        "data/core/calendar/google.json"
-      ],
-      "set": "2026-11-11 12:00",
-      "chat": {
-        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-        "title": "🍽️ Calories and Fitness"
-      }
-    },
-    {
-      "id": "workout-week-cal",
-      "emoji": "📊",
-      "text": "Her week of workouts as a phone-friendly list, Mon to Sun: each day and what she did, as logged, with workouts on her calendar copy counted as done. Weeks from Mon 9 Nov 2026 only",
-      "cron": "53 21 * * sun",
-      "reads": [
-        "data/fitness/training.md",
-        "data/fitness/daily_log.md",
-        "data/core/calendar/google.json"
-      ],
-      "set": "2026-11-11 12:00",
-      "chat": {
-        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-        "title": "🍽️ Calories and Fitness"
-      }
-    },
-    {
-      "id": "week-cal-in-out-3",
-      "emoji": "⚖️",
-      "text": "My week so far, Monday to today, one line a day: calories in, calories out (lower end, kept apart) and the balance against my 1,200; restarts each Monday. On Sundays also: this week's total in and total out; this month's weeks so far, each with total in and out (restarts each month; a week counts in the month its Sunday falls in). No list of months for the year",
-      "module": "fitness",
-      "reads": [
-        "data/fitness/days/",
-        "data/fitness/README.md",
-        "data/fitness/training.md",
-        "data/fitness/daily_log.md"
-      ],
-      "cron": "0 23 * * *",
-      "set": "2026-11-23 18:30",
-      "bot": "main",
-      "chat": {
-        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-        "title": "🍽️ Calories and Fitness"
-      }
-    },
-    {
-      "id": "snack-before-home",
-      "emoji": "🍎",
-      "text": "Snack time: protein and fruit before you head home",
-      "cron": "30 16 * * 1-5",
-      "set": "2026-11-21 12:40"
     },
     {
       "id": "pause-starts-dec13",
@@ -137,27 +49,6 @@
       "set": "2026-12-04 09:10"
     },
     {
-      "id": "lp-tue",
-      "emoji": "💡",
-      "text": "Think about LP for Tod and PG",
-      "at": "2026-12-08 13:53",
-      "set": "2026-12-07 09:00"
-    },
-    {
-      "id": "lp-wed",
-      "emoji": "💡",
-      "text": "Think about LP for Tod and PG",
-      "at": "2026-12-09 13:53",
-      "set": "2026-12-07 09:00"
-    },
-    {
-      "id": "pg-mv-fri",
-      "emoji": "📚",
-      "text": "Start prepping the PG MV lesson",
-      "at": "2026-12-11 19:53",
-      "set": "2026-12-07 09:00"
-    },
-    {
       "id": "pg-mv-sat",
       "emoji": "📚",
       "text": "Finish prepping the PG MV lesson tonight",
@@ -179,28 +70,28 @@
       "set": "2026-12-07 09:00"
     },
     {
-      "id": "food-breakfast-diet",
-      "emoji": "🍳",
-      "text": "Breakfast nudge: time to eat and log breakfast; where today stands against my goals. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding.",
-      "module": "fitness",
-      "reads": [
-        "data/fitness/days/",
-        "data/fitness/README.md",
-        "data/fitness/usual_meals.md",
-        "data/fitness/supplements.md"
-      ],
-      "cron": "53 7 * * *",
-      "set": "2026-12-07 18:08",
-      "chat": {
-        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-        "title": "🍽️ Calories and Fitness"
-      },
-      "bot": "main"
+      "id": "news-3-days-1953",
+      "emoji": "📰",
+      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. A little background in simple words, from a fresh web search, with sources. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
+      "set": "2026-12-10 10:20",
+      "every": "3 days",
+      "start": "2026-12-12 19:53"
     },
     {
-      "id": "food-lunch-diet",
+      "id": "words-3-days-1953",
+      "emoji": "📖",
+      "text": "Words and phrases of the day: 3 new big words and 2 new phrases that sound impressive but natural in everyday talk, each with a meaning and an example, none already on her list",
+      "reads": [
+        "data/core/me/words_and_phrases.md"
+      ],
+      "set": "2026-12-10 10:20",
+      "every": "3 days",
+      "start": "2026-12-12 19:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
       "emoji": "🍱",
-      "text": "Lunch nudge: time to eat and log lunch; where today stands, what's left, and what I could eat. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding.",
+      "text": "Lunch nudge: time to eat and log lunch; where today stands, what's left, and what I could eat. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
       "module": "fitness",
       "reads": [
         "data/fitness/days/",
@@ -209,7 +100,7 @@
         "data/fitness/supplements.md"
       ],
       "cron": "53 12 * * *",
-      "set": "2026-12-07 18:08",
+      "set": "2026-12-10 10:50",
       "chat": {
         "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
         "title": "🍽️ Calories and Fitness"
@@ -217,9 +108,9 @@
       "bot": "main"
     },
     {
-      "id": "food-dinner-diet",
+      "id": "food-dinner-diet-s",
       "emoji": "🍲",
-      "text": "Dinner nudge: time to eat and log dinner; where today stands, what's left, and what I could eat. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding.",
+      "text": "Dinner nudge: time to eat and log dinner; where today stands, what's left, and what I could eat. End with one short diet line, new wording each day (never the same twice in a row), kind and plain: she is on a weight loss journey and wants to mind what she eats; no numbers, no comments on her body, no scolding. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
       "module": "fitness",
       "reads": [
         "data/fitness/days/",
@@ -228,7 +119,7 @@
         "data/fitness/supplements.md"
       ],
       "cron": "53 18 * * *",
-      "set": "2026-12-07 18:08",
+      "set": "2026-12-10 10:50",
       "chat": {
         "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
         "title": "🍽️ Calories and Fitness"
@@ -236,51 +127,124 @@
       "bot": "main"
     },
     {
-      "id": "news-every-2-days",
-      "emoji": "📰",
-      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. A little background in simple words, from a fresh web search, with sources. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
-      "set": "2026-12-09 06:02",
-      "every": "2 days",
-      "start": "2026-12-09 13:53"
+      "id": "snack-before-home-s",
+      "emoji": "🍎",
+      "text": "Snack time: protein and fruit before you head home. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
+      "cron": "30 16 * * 1-5",
+      "set": "2026-12-10 10:50"
     },
     {
-      "id": "words-every-2-days",
-      "emoji": "📖",
-      "text": "Words and phrases of the day: 3 new big words and 2 new phrases that sound impressive but natural in everyday talk, each with a meaning and an example, none already on her list",
+      "id": "workout-catchup-cal-s",
+      "emoji": "⏰",
+      "text": "Only if yesterday has no workout in her record and none on her calendar copy: ask what workout she did yesterday. If yesterday's workout is on her calendar, it counts as done: log it and send nothing. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
+      "cron": "53 8 * * *",
       "reads": [
-        "data/core/me/words_and_phrases.md"
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md",
+        "data/core/calendar/google.json"
       ],
-      "set": "2026-12-09 06:02",
-      "every": "2 days",
-      "start": "2026-12-09 13:53"
+      "set": "2026-12-10 10:50",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
     },
     {
-      "id": "claims-wed-lunch",
-      "emoji": "🧾",
-      "text": "Submit your MLK claims: use your break",
-      "at": "2026-12-09 13:53",
-      "set": "2026-12-09 06:02"
+      "id": "workout-week-cal-s",
+      "emoji": "📊",
+      "text": "Her week of workouts as a phone-friendly list, Mon to Sun: each day and what she did, as logged, with workouts on her calendar copy counted as done. Weeks from Mon 9 Nov 2026 only. FORMAT: compact. One short line per day, 5 words or fewer each, one emoji per line, blank line between groups, no explaining.",
+      "cron": "53 21 * * sun",
+      "reads": [
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md",
+        "data/core/calendar/google.json"
+      ],
+      "set": "2026-12-10 10:50",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
     },
     {
-      "id": "claims-wed-late",
-      "emoji": "🧾",
-      "text": "Submit your MLK claims: before 5:30 pm",
-      "at": "2026-12-09 16:53",
-      "set": "2026-12-09 06:02"
+      "id": "kitchen-shut-10-s",
+      "emoji": "🌙",
+      "text": "Kitchen's closed for tonight (10 pm). FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
+      "cron": "0 22 * * *",
+      "set": "2026-12-10 10:50"
     },
     {
-      "id": "claims-thu-lunch",
-      "emoji": "🧾",
-      "text": "Submit your MLK claims: use your break",
-      "at": "2026-12-10 13:53",
-      "set": "2026-12-09 06:02"
+      "id": "antidepressant-2053-s",
+      "emoji": "💊",
+      "text": "Take your antidepressant before bed. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
+      "cron": "53 20 * * *",
+      "set": "2026-12-10 10:50"
     },
     {
-      "id": "claims-thu-last",
-      "emoji": "⚠️",
-      "text": "Last call: submit your MLK claims before 4:15 pm",
-      "at": "2026-12-10 15:53",
-      "set": "2026-12-09 06:02"
+      "id": "week-cal-in-out-3-s",
+      "emoji": "⚖️",
+      "text": "My week so far, Monday to today, one line a day: calories in, calories out (lower end, kept apart) and the balance against my 1,200; restarts each Monday. On Sundays also: this week's total in and total out; this month's weeks so far, each with total in and out (restarts each month; a week counts in the month its Sunday falls in). No list of months for the year. FORMAT: compact. One short line per day, 5 words or fewer each, one emoji per line, blank line between groups, no explaining.",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md"
+      ],
+      "cron": "0 23 * * *",
+      "set": "2026-12-10 10:50",
+      "bot": "main",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
+    },
+    {
+      "id": "calories-check-1453",
+      "emoji": "🍽️",
+      "text": "Calories check for today: calories eaten so far, calories left against her 1,200 limit, and calories already planned or pre-logged for the rest of today. FORMAT: very short, 4 short lines, 5 words or fewer each, one emoji per line, no comments on her body, no scolding.",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/usual_meals.md"
+      ],
+      "cron": "53 14 * * *",
+      "set": "2026-12-10 16:15",
+      "bot": "main",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
+    },
+    {
+      "id": "shopee-sat",
+      "emoji": "🛒",
+      "text": "Shopee: look at iPhone camera protector",
+      "at": "2026-12-12 14:53",
+      "set": "2026-12-11 09:00"
+    },
+    {
+      "id": "shopee-sun",
+      "emoji": "🛒",
+      "text": "Shopee: look at kids' story books",
+      "at": "2026-12-13 15:53",
+      "set": "2026-12-11 09:00"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "emoji": "🏋️",
+      "text": "Check her calendar copy for today's workouts first: any workout there counts as done and is logged, said back in one line. Then ask only whether she did anything else today (sets and reps if she has them; a walk counts). Nothing on the calendar: ask what workout or exercises she did today. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
+      "cron": "53 20 * * *",
+      "reads": [
+        "data/fitness/training.md",
+        "data/fitness/daily_log.md",
+        "data/core/calendar/google.json"
+      ],
+      "set": "2026-12-13 20:05",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
     }
   ]
 }
