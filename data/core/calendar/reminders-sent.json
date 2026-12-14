@@ -602,10 +602,10 @@
       "lastUtc": "2026-12-14T12:55:01.020Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-13 22:54",
-      "lastUtc": "2026-12-13T14:54:34.376Z"
+      "last": "2026-12-14 22:54",
+      "lastUtc": "2026-12-14T14:54:52.758Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 5,
@@ -3481,6 +3481,12 @@
       "utc": "2026-12-14T14:54:25.844Z",
       "claimed": "cc-routine",
       "due": "2026-12-14 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-14 22:54",
+      "utc": "2026-12-14T14:54:52.758Z",
+      "text": "Kitchen's closed for tonight\n🍵 Water from here on\n🪥 Teeth, then lights down\n💤 Big week, rest easy"
     }
   ]
 }
