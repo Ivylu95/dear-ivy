@@ -3487,6 +3487,13 @@
       "at": "2026-12-14 22:54",
       "utc": "2026-12-14T14:54:52.758Z",
       "text": "Kitchen's closed for tonight\n🍵 Water from here on\n🪥 Teeth, then lights down\n💤 Big week, rest easy"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-14 23:54",
+      "utc": "2026-12-14T15:54:57.159Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-14 23:00"
     }
   ]
 }
