@@ -3484,6 +3484,13 @@
     },
     {
       "id": "week-cal-in-out-3-s",
+      "at": "2026-12-14 23:54",
+      "utc": "2026-12-14T15:54:57.159Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-14 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
       "at": "2026-12-14 23:55",
       "utc": "2026-12-14T15:55:28.562Z",
       "text": "Your week starts here\nH.I.R.T at 6am done, nice way to open it 💪\n\n🏋️ Mon 1,870 / 200 · +470\n\nin / out · + is over 1,200 · ~ estimated"
