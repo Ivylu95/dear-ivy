@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-14T08:54:51.544Z"
     },
     "food-dinner-diet-s": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-13 18:55",
-      "lastUtc": "2026-12-13T10:55:07.712Z"
+      "last": "2026-12-14 18:55",
+      "lastUtc": "2026-12-14T10:55:07.689Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3429,6 +3429,12 @@
       "at": "2026-12-14 16:54",
       "utc": "2026-12-14T08:54:51.544Z",
       "text": "Snack o'clock\n🧀 Some protein first\n🍊 Then one fruit\n🌿 Easy leave-day fuel"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-14 18:55",
+      "utc": "2026-12-14T10:55:07.689Z",
+      "text": "Dinner o'clock, log it\n🔥 ~1,126 eaten, ~74 room\n🥒 Clear soup or veggies\n💛 Slow and steady wins"
     }
   ]
 }
