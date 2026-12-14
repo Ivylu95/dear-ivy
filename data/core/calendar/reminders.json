@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-14 16:54",
+  "sent_through": "2026-12-14 18:54",
   "send": "routine",
   "reminders": [
     {
@@ -47,13 +47,6 @@
       "text": "IMH appointment today at 9:30 am",
       "at": "2027-02-19 07:30",
       "set": "2026-12-04 09:10"
-    },
-    {
-      "id": "pg-mv-sat",
-      "emoji": "📚",
-      "text": "Finish prepping the PG MV lesson tonight",
-      "at": "2026-12-12 17:53",
-      "set": "2026-12-07 09:00"
     },
     {
       "id": "ask-joel-sun",
