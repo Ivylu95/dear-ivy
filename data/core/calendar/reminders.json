@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-14 08:54",
+  "sent_through": "2026-12-14 12:53",
   "send": "routine",
   "reminders": [
     {
@@ -53,13 +53,6 @@
       "emoji": "📚",
       "text": "Finish prepping the PG MV lesson tonight",
       "at": "2026-12-12 17:53",
-      "set": "2026-12-07 09:00"
-    },
-    {
-      "id": "ask-joel-sat",
-      "emoji": "🏠",
-      "text": "Ask Joel about the HDB surrender appt",
-      "at": "2026-12-12 10:53",
       "set": "2026-12-07 09:00"
     },
     {
