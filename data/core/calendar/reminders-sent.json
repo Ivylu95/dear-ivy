@@ -3429,6 +3429,13 @@
       "at": "2026-12-14 16:54",
       "utc": "2026-12-14T08:54:51.544Z",
       "text": "Snack o'clock\n🧀 Some protein first\n🍊 Then one fruit\n🌿 Easy leave-day fuel"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-14 18:54",
+      "utc": "2026-12-14T10:54:31.423Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-14 18:53"
     }
   ]
 }
