@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-14T15:55:28.562Z"
     },
     "calories-check-1453": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-14 14:55",
-      "lastUtc": "2026-12-14T06:55:07.639Z"
+      "last": "2026-12-15 14:55",
+      "lastUtc": "2026-12-15T06:55:04.077Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3508,6 +3508,12 @@
       "utc": "2026-12-15T06:54:43.319Z",
       "claimed": "cc-routine",
       "due": "2026-12-15 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-15 14:55",
+      "utc": "2026-12-15T06:55:04.077Z",
+      "text": "Tuesday afternoon calories\n🍳 Eaten: ~1,830 so far\n🔥 Budget: ~630 over\n🥤 Dinner shake already counted"
     }
   ]
 }
