@@ -2859,13 +2859,6 @@
     {
       "id": "food-dinner-diet-s",
       "at": "2026-12-10 18:54",
-      "utc": "2026-12-10T10:54:35.066Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-10 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-10 18:54",
       "utc": "2026-12-10T10:54:57.822Z",
       "text": "Dinner time, log it\n🔥 1,290 of 1,200 so far\n🥗 Veggie soup, light tofu\n🌱 Small swaps add up"
     },
@@ -3527,6 +3520,13 @@
       "at": "2026-12-15 16:54",
       "utc": "2026-12-15T08:54:38.070Z",
       "text": "Snack check\n🍎 A fruit if peckish\n🥚 Eggs covered protein today\n🌿 Enjoy leave's last evening"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-15 18:54",
+      "utc": "2026-12-15T10:54:25.340Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 18:53"
     }
   ]
 }
