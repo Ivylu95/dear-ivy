@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-15T08:54:38.070Z"
     },
     "food-dinner-diet-s": {
-      "sent": 5,
+      "sent": 6,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-14 18:55",
-      "lastUtc": "2026-12-14T10:55:07.689Z"
+      "last": "2026-12-15 18:54",
+      "lastUtc": "2026-12-15T10:54:42.490Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -2864,12 +2864,6 @@
       "due": "2026-12-10 18:53"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-10 18:54",
-      "utc": "2026-12-10T10:54:57.822Z",
-      "text": "Dinner time, log it\n🔥 1,290 of 1,200 so far\n🥗 Veggie soup, light tofu\n🌱 Small swaps add up"
-    },
-    {
       "id": "workout-ask-cal-s",
       "at": "2026-12-10 20:54",
       "utc": "2026-12-10T12:54:38.693Z",
@@ -3527,6 +3521,12 @@
       "at": "2026-12-15 16:54",
       "utc": "2026-12-15T08:54:38.070Z",
       "text": "Snack check\n🍎 A fruit if peckish\n🥚 Eggs covered protein today\n🌿 Enjoy leave's last evening"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-15 18:54",
+      "utc": "2026-12-15T10:54:42.490Z",
+      "text": "Shake logged, dinner sorted\n🔥 ~1,830 so far today\n💧 Water if still peckish\n🌿 Tomorrow, a fresh page"
     }
   ]
 }
