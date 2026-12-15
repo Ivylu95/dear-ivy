@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 5,
+      "sent": 6,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-14 12:54",
-      "lastUtc": "2026-12-14T04:54:51.521Z"
+      "last": "2026-12-15 12:54",
+      "lastUtc": "2026-12-15T04:54:55.194Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -2825,12 +2825,6 @@
       "due": "2026-12-10 12:53"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-10 12:54",
-      "utc": "2026-12-10T04:54:55.415Z",
-      "text": "Lunch time, log it\n🔥 850 kcal room left\n🍗 Chicken and veg bowl\n🌱 Gentle choices add up"
-    },
-    {
       "id": "claims-thu-lunch",
       "at": "2026-12-10 13:54",
       "utc": "2026-12-10T05:54:20.501Z",
@@ -3501,6 +3495,12 @@
       "utc": "2026-12-15T00:54:20.746Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-15 12:54",
+      "utc": "2026-12-15T04:54:55.194Z",
+      "text": "Lunch's planned, log it\n🔥 900 room, ~750 planned\n🥚 Leaves ~150 after lunch\n🌼 Little choices, big kindness"
     }
   ]
 }
