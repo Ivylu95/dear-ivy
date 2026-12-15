@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 5,
+      "sent": 6,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-14 20:55",
-      "lastUtc": "2026-12-14T12:55:01.020Z"
+      "last": "2026-12-15 20:55",
+      "lastUtc": "2026-12-15T12:55:00.451Z"
     },
     "kitchen-shut-10-s": {
       "sent": 5,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-13T13:54:41.931Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-14 20:55",
-      "lastUtc": "2026-12-14T12:55:02.311Z"
+      "last": "2026-12-15 20:55",
+      "lastUtc": "2026-12-15T12:55:01.813Z"
     }
   },
   "sent": [
@@ -2870,12 +2870,6 @@
       "text": "Workout check\n\n✅ BFT HIIT logged\n➕ Anything else today?\n🦶 Walk or ankle routine?"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-10 20:55",
-      "utc": "2026-12-10T12:55:00.135Z",
-      "text": "Bedtime meds\n\n🌙 Take before sleep"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-10 22:54",
       "utc": "2026-12-10T14:54:20.599Z",
@@ -3560,6 +3554,18 @@
       "utc": "2026-12-15T12:54:35.200Z",
       "claimed": "cc-routine",
       "due": "2026-12-15 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-15 20:55",
+      "utc": "2026-12-15T12:55:00.451Z",
+      "text": "Evening meds reminder\n\n🌙 Pill before you sleep"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-15 20:55",
+      "utc": "2026-12-15T12:55:01.813Z",
+      "text": "No WO on calendar today\n\n🏋️ Any workout today?\n🚶 Even a walk counts"
     }
   ]
 }
