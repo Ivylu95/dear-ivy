@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-14 08:55",
-      "lastUtc": "2026-12-14T00:55:55.368Z"
+      "last": "2026-12-15 08:55",
+      "lastUtc": "2026-12-15T00:55:54.566Z"
     }
   },
   "sent": [
@@ -239,6 +239,12 @@
       "at": "2026-12-14 08:55",
       "utc": "2026-12-14T00:55:55.368Z",
       "text": "Mon 14 Dec\n\n🌴 Annual leave today\n🏋️ 6am: H.I.R.T\n⛺ Thu: K2 Camp\n\n🔄 Swap any? Tap the link"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-15 08:55",
+      "utc": "2026-12-15T00:55:54.566Z",
+      "text": "Tue 15 Dec\n\n🌴 Last day of leave\n📅 Nothing else on\n\n👇 Adjust? Link's below"
     }
   ]
 }
