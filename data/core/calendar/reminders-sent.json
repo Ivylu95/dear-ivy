@@ -3514,6 +3514,13 @@
       "at": "2026-12-15 14:55",
       "utc": "2026-12-15T06:55:04.077Z",
       "text": "Tuesday afternoon calories\n🍳 Eaten: ~1,830 so far\n🔥 Budget: ~630 over\n🥤 Dinner shake already counted"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-15 16:54",
+      "utc": "2026-12-15T08:54:15.716Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 16:30"
     }
   ]
 }
