@@ -1259,6 +1259,15 @@
       "text": "Shopee: look at kids' story books",
       "at": "2026-12-13 15:53",
       "set": "2026-12-11 09:00"
+    },
+    {
+      "id": "news-3-days-1953",
+      "emoji": "📰",
+      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. A little background in simple words, from a fresh web search, with sources. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
+      "set": "2026-12-10 10:20",
+      "every": "3 days",
+      "start": "2026-12-12 19:53",
+      "ended": "2026-12-15"
     }
   ]
 }

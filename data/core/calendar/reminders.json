@@ -42,14 +42,6 @@
       "set": "2026-12-04 09:10"
     },
     {
-      "id": "news-3-days-1953",
-      "emoji": "📰",
-      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. A little background in simple words, from a fresh web search, with sources. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights",
-      "set": "2026-12-10 10:20",
-      "every": "3 days",
-      "start": "2026-12-12 19:53"
-    },
-    {
       "id": "words-3-days-1953",
       "emoji": "📖",
       "text": "Words and phrases of the day: 3 new big words and 2 new phrases that sound impressive but natural in everyday talk, each with a meaning and an example, none already on her list",
@@ -203,6 +195,14 @@
         "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
         "title": "🍽️ Calories and Fitness"
       }
+    },
+    {
+      "id": "news-3-days-long",
+      "emoji": "📰",
+      "text": "News of the day: 2 to 3 stories only, chosen because they relate to her, she should know them, they matter or they are interesting. From a fresh web search, with sources. FORMAT: NOT short. This is the one message the short-and-sweet rule does NOT apply to. For each story: a bold headline with an emoji, then 4 to 6 sentences of real detail and background in simple words, then one line on why it matters to her, then the source. Relevant news only. Topics to pick from: world and Singapore news, preschool news, preschool teachers' news and rights and benefits, employment and career news, and employee rights.",
+      "set": "2026-12-15 09:00",
+      "every": "3 days",
+      "start": "2026-12-12 19:53"
     }
   ]
 }
