@@ -1238,6 +1238,20 @@
       "text": "Finish prepping the PG MV lesson tonight",
       "at": "2026-12-12 17:53",
       "set": "2026-12-07 09:00"
+    },
+    {
+      "id": "pause-starts-dec13",
+      "emoji": "🎯",
+      "text": "Your plan to focus on Del starts today",
+      "at": "2026-12-13 09:00",
+      "set": "2026-12-03 23:30"
+    },
+    {
+      "id": "ask-joel-sun",
+      "emoji": "🏠",
+      "text": "Ask Joel again: HDB surrender appt",
+      "at": "2026-12-13 10:53",
+      "set": "2026-12-07 09:00"
     }
   ]
 }

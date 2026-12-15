@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-15 08:54",
+  "sent_through": "2026-12-15 12:53",
   "send": "routine",
   "reminders": [
     {
@@ -12,13 +12,6 @@
         "data/FEEDBACK.md"
       ],
       "set": "2026-11-06 21:50"
-    },
-    {
-      "id": "pause-starts-dec13",
-      "emoji": "🎯",
-      "text": "Your plan to focus on Del starts today",
-      "at": "2026-12-13 09:00",
-      "set": "2026-12-03 23:30"
     },
     {
       "id": "mwm-intake-eve",
@@ -47,13 +40,6 @@
       "text": "IMH appointment today at 9:30 am",
       "at": "2027-02-19 07:30",
       "set": "2026-12-04 09:10"
-    },
-    {
-      "id": "ask-joel-sun",
-      "emoji": "🏠",
-      "text": "Ask Joel again: HDB surrender appt",
-      "at": "2026-12-13 10:53",
-      "set": "2026-12-07 09:00"
     },
     {
       "id": "news-3-days-1953",
