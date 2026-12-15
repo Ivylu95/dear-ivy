@@ -2870,13 +2870,6 @@
       "text": "Workout check\n\n✅ BFT HIIT logged\n➕ Anything else today?\n🦶 Walk or ankle routine?"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-10 22:54",
-      "utc": "2026-12-10T14:54:20.599Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-10 22:00"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-10 23:54",
       "utc": "2026-12-10T15:54:34.219Z",
@@ -3560,6 +3553,13 @@
       "at": "2026-12-15 20:55",
       "utc": "2026-12-15T12:55:01.813Z",
       "text": "No WO on calendar today\n\n🏋️ Any workout today?\n🚶 Even a walk counts"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-15 22:54",
+      "utc": "2026-12-15T14:54:33.803Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 22:00"
     },
     {
       "id": "kitchen-shut-10-s",
