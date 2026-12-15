@@ -2864,13 +2864,6 @@
       "due": "2026-12-10 20:53"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-10 20:54",
-      "utc": "2026-12-10T12:54:38.824Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-10 20:53"
-    },
-    {
       "id": "workout-ask-cal-s",
       "at": "2026-12-10 20:54",
       "utc": "2026-12-10T12:54:58.726Z",
@@ -3553,6 +3546,20 @@
       "at": "2026-12-15 19:55",
       "utc": "2026-12-15T11:55:22.487Z",
       "text": "Your words for today\n\n✨ Versatile: good at many things\n\"She's so versatile in class.\"\n\n✨ Earnest: sincere and serious\n\"He gave an earnest apology.\"\n\n✨ Wholesome: good for you\n\"A wholesome weekend.\"\n\n💬 On the fence\nNot decided yet\n\n💬 Rise to the occasion\nDo well when it counts"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-15 20:54",
+      "utc": "2026-12-15T12:54:35.126Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-15 20:54",
+      "utc": "2026-12-15T12:54:35.200Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 20:53"
     }
   ]
 }
