@@ -2872,13 +2872,6 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-10 22:54",
-      "utc": "2026-12-10T14:54:20.599Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-10 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-10 22:54",
       "utc": "2026-12-10T14:54:36.142Z",
       "text": "Kitchen's closed now\n💧 Water only from here\n🦷 Brush, then done\n😴 Rest up well"
     },
@@ -3566,6 +3559,13 @@
       "at": "2026-12-15 20:55",
       "utc": "2026-12-15T12:55:01.813Z",
       "text": "No WO on calendar today\n\n🏋️ Any workout today?\n🚶 Even a walk counts"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-15 22:54",
+      "utc": "2026-12-15T14:54:33.803Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 22:00"
     }
   ]
 }
