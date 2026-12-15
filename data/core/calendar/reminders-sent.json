@@ -2870,13 +2870,6 @@
       "text": "Workout check\n\n✅ BFT HIIT logged\n➕ Anything else today?\n🦶 Walk or ankle routine?"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-10 23:54",
-      "utc": "2026-12-10T15:54:34.219Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-10 23:00"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-11 08:54",
       "utc": "2026-12-11T00:54:11.007Z",
@@ -3566,6 +3559,13 @@
       "at": "2026-12-15 22:55",
       "utc": "2026-12-15T14:55:03.292Z",
       "text": "Kitchen's shut, 10 pm\n💧 Water till morning\n🪥 Brush and switch off\n🌙 Early night, fresh start"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-15 23:54",
+      "utc": "2026-12-15T15:54:43.344Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 23:00"
     }
   ]
 }
