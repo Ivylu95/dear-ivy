@@ -3518,6 +3518,13 @@
     {
       "id": "snack-before-home-s",
       "at": "2026-12-15 16:54",
+      "utc": "2026-12-15T08:54:15.716Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-15 16:30"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-15 16:54",
       "utc": "2026-12-15T08:54:38.070Z",
       "text": "Snack check\n🍎 A fruit if peckish\n🥚 Eggs covered protein today\n🌿 Enjoy leave's last evening"
     }
