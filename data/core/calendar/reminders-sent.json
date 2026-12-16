@@ -2871,13 +2871,6 @@
     },
     {
       "id": "calories-check-1453",
-      "at": "2026-12-11 14:54",
-      "utc": "2026-12-11T06:54:40.389Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-11 14:53"
-    },
-    {
-      "id": "calories-check-1453",
       "at": "2026-12-11 14:55",
       "utc": "2026-12-11T06:55:38.135Z",
       "text": "Nothing logged yet today\n🍽️ Eaten: 0 logged\n🔥 Room left: 1,200\n📋 Planned: none yet"
@@ -3566,6 +3559,13 @@
       "at": "2026-12-16 12:55",
       "utc": "2026-12-16T04:55:01.439Z",
       "text": "Lunch o'clock, log it\n🔥 825 room left\n🥙 Pita plan leaves ~390\n🍃 Gentle choices add up"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-16 14:54",
+      "utc": "2026-12-16T06:54:37.777Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-16 14:53"
     }
   ]
 }
