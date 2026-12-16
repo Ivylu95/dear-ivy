@@ -2871,13 +2871,6 @@
     },
     {
       "id": "food-lunch-diet-s",
-      "at": "2026-12-11 12:54",
-      "utc": "2026-12-11T04:54:41.844Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-11 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
       "at": "2026-12-11 12:55",
       "utc": "2026-12-11T04:55:10.648Z",
       "text": "Lunch break, log it\n🍽️ Nothing logged yet, 1,200 room\n🥗 Lean protein, lots veg\n🌿 Small swaps, steady wins"
@@ -3566,6 +3559,13 @@
       "utc": "2026-12-16T00:54:11.834Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-16 12:54",
+      "utc": "2026-12-16T04:54:37.747Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-16 12:53"
     }
   ]
 }
