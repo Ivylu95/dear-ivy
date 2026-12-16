@@ -2885,13 +2885,6 @@
     {
       "id": "food-dinner-diet-s",
       "at": "2026-12-11 18:54",
-      "utc": "2026-12-11T10:54:25.867Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-11 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-11 18:54",
       "utc": "2026-12-11T10:54:53.917Z",
       "text": "BFT done, dinner next\n🔥 ~1,880 eaten today\n🥬 Clear soup, steamed fish\n🌿 Gentle choices still count"
     },
@@ -3579,6 +3572,13 @@
       "at": "2026-12-16 16:54",
       "utc": "2026-12-16T08:54:57.446Z",
       "text": "Pre-home snack\n🍗 Protein's low today\n🍏 Pair it with fruit\n🦵 Legs tonight, fuel up"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-16 18:54",
+      "utc": "2026-12-16T10:54:20.570Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-16 18:53"
     }
   ]
 }
