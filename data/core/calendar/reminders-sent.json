@@ -2870,13 +2870,6 @@
       "text": "Workout check\n\n✅ BFT HIIT logged\n➕ Anything else today?\n🦶 Walk or ankle routine?"
     },
     {
-      "id": "workout-catchup-cal-s",
-      "at": "2026-12-11 08:54",
-      "utc": "2026-12-11T00:54:11.007Z",
-      "held": true,
-      "why": "yesterday's workout already logged"
-    },
-    {
       "id": "food-lunch-diet-s",
       "at": "2026-12-11 12:54",
       "utc": "2026-12-11T04:54:41.844Z",
@@ -3566,6 +3559,13 @@
       "at": "2026-12-15 23:55",
       "utc": "2026-12-15T15:55:02.551Z",
       "text": "Mon and Tue so far\nTwo HIIT days in a row 💪\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n\nin / out · + is over 1,200 · ~ estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-16 08:54",
+      "utc": "2026-12-16T00:54:11.834Z",
+      "held": true,
+      "why": "yesterday's workout already logged"
     }
   ]
 }
