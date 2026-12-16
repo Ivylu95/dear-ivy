@@ -602,10 +602,10 @@
       "lastUtc": "2026-12-16T12:54:47.847Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 6,
+      "sent": 7,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-15 22:55",
-      "lastUtc": "2026-12-15T14:55:03.292Z"
+      "last": "2026-12-16 22:54",
+      "lastUtc": "2026-12-16T14:54:38.489Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 7,
@@ -2909,12 +2909,6 @@
       "text": "Workout check\n\n✅ BFT strength logged\n➕ Anything else today?\n🚶 Walk or ankle stretches?"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-11 22:54",
-      "utc": "2026-12-11T14:54:57.275Z",
-      "text": "Kitchen's closed, 10 pm\n🚰 Sips of water only\n🪥 Teeth brushed, lights low\n🌙 Sweet dreams tonight"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-11 23:54",
       "utc": "2026-12-11T15:54:30.781Z",
@@ -3592,6 +3586,12 @@
       "utc": "2026-12-16T14:54:19.164Z",
       "claimed": "cc-routine",
       "due": "2026-12-16 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-16 22:54",
+      "utc": "2026-12-16T14:54:38.489Z",
+      "text": "Kitchen off, 10 pm\n💧 Water's fine now\n🏕️ Camp day tomorrow\n🛌 Early night, rest up"
     }
   ]
 }
