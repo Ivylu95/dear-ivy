@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 6,
+      "sent": 7,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-15 12:54",
-      "lastUtc": "2026-12-15T04:54:55.194Z"
+      "last": "2026-12-16 12:55",
+      "lastUtc": "2026-12-16T04:55:01.439Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -2870,12 +2870,6 @@
       "text": "Workout check\n\n✅ BFT HIIT logged\n➕ Anything else today?\n🦶 Walk or ankle routine?"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-11 12:55",
-      "utc": "2026-12-11T04:55:10.648Z",
-      "text": "Lunch break, log it\n🍽️ Nothing logged yet, 1,200 room\n🥗 Lean protein, lots veg\n🌿 Small swaps, steady wins"
-    },
-    {
       "id": "calories-check-1453",
       "at": "2026-12-11 14:54",
       "utc": "2026-12-11T06:54:40.389Z",
@@ -3566,6 +3560,12 @@
       "utc": "2026-12-16T04:54:37.747Z",
       "claimed": "cc-routine",
       "due": "2026-12-16 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-16 12:55",
+      "utc": "2026-12-16T04:55:01.439Z",
+      "text": "Lunch o'clock, log it\n🔥 825 room left\n🥙 Pita plan leaves ~390\n🍃 Gentle choices add up"
     }
   ]
 }
