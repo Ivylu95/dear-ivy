@@ -2903,13 +2903,6 @@
       "due": "2026-12-11 20:53"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-11 20:54",
-      "utc": "2026-12-11T12:54:43.230Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-11 20:53"
-    },
-    {
       "id": "workout-ask-cal-s",
       "at": "2026-12-11 20:54",
       "utc": "2026-12-11T12:54:57.206Z",
@@ -3579,6 +3572,20 @@
       "at": "2026-12-16 18:54",
       "utc": "2026-12-16T10:54:36.460Z",
       "text": "Dinner logged already, nice\n🔥 ~1,811 eaten today\n🏋️ Lower body at 8:40\n🌱 Small steps add up"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-16 20:54",
+      "utc": "2026-12-16T12:54:27.973Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-16 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-16 20:54",
+      "utc": "2026-12-16T12:54:28.038Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-16 20:53"
     }
   ]
 }
