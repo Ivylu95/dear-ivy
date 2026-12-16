@@ -53,3 +53,4 @@ Check-in morning-update-5 (2026-12-11 08:55): Did the claims go in?
 Check-in morning-update-5 (2026-12-12 08:56): Morning update only (Strength, HDB, Shopee, PG MV prep, Pilates tomorrow); no question
 Check-in morning-update-5 (2026-12-13 08:55): Morning update only (Pilates, focus plan, HDB, Shopee, annual leave Mon–Tue); no question
 Check-in morning-update-5 (2026-12-14 08:55): Morning update only (annual leave today, H.I.R.T 6am, K2 Camp Thu); no question
+Check-in morning-update-5 (2026-12-15 08:55): Morning update only (last day of leave, nothing else on); no question
