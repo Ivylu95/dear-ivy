@@ -3603,6 +3603,13 @@
     {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-17 23:54",
+      "utc": "2026-12-17T15:54:26.839Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-17 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-17 23:54",
       "utc": "2026-12-17T15:54:52.949Z",
       "text": "Mon to Thu so far\nYour lightest day this week 👏\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n🦵 Wed 1,811 / 150 · +461\n🍝 Thu ~1,300 / 0 · +100\n\nin / out · + over 1,200 · ~ some estimated"
     }
