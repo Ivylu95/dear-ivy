@@ -1,14 +1,7 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-16T00:55:15.756Z",
+  "synced_at": "2026-12-17T00:55:07.060Z",
   "events": [
-    {
-      "start": "2026-12-16T20:40:00+08:00",
-      "end": "2026-12-16T21:35:00+08:00",
-      "all_day": false,
-      "title": "Strength - Lower Body",
-      "calendar": "ivyyypotatopls@gmail.com"
-    },
     {
       "start": "2026-12-17",
       "end": "2026-12-18",
@@ -42,6 +35,13 @@
       "end": "2026-12-28T11:00:00+08:00",
       "all_day": false,
       "title": "MLK BL???",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2026-12-30T18:00:00+08:00",
+      "end": "2026-12-30T19:00:00+08:00",
+      "all_day": false,
+      "title": "Bft potluck",
       "calendar": "ivyyypotatopls@gmail.com"
     }
   ]
