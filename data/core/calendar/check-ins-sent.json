@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 6,
+      "sent": 7,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-16 08:55",
-      "lastUtc": "2026-12-16T00:55:27.542Z"
+      "last": "2026-12-17 08:55",
+      "lastUtc": "2026-12-17T00:55:20.803Z"
     }
   },
   "sent": [
@@ -218,12 +218,6 @@
     },
     {
       "id": "morning-update-5",
-      "at": "2026-12-12 08:55",
-      "utc": "2026-12-12T00:55:17.163Z",
-      "text": "Sat 12 Dec\n\n🏋️ 8:15am: Strength\n⏰ 10:53 HDB · 2:53 Shopee\n📚 5:53pm: PG MV prep\n🧘 Tomorrow 9am: Pilates\n\n🔗 Tweak any? Tap through"
-    },
-    {
-      "id": "morning-update-5",
       "at": "2026-12-13 08:55",
       "utc": "2026-12-13T00:55:22.063Z",
       "text": "Sun 13 Dec\n\n🧘 9am: Pilates\n🎯 Focus plan starts today\n⏰ 10:53 HDB · 3:53 Shopee\n🌴 Mon–Tue: annual leave\n\n✏️ Edits? Link below"
@@ -245,6 +239,12 @@
       "at": "2026-12-16 08:55",
       "utc": "2026-12-16T00:55:27.542Z",
       "text": "Wed 16 Dec\n\n🏋️ 8:40pm: Lower body\n⛺ Tomorrow: K2 Camp\n\n📲 Change? Tap below"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-17 08:55",
+      "utc": "2026-12-17T00:55:20.803Z",
+      "text": "Thu 17 Dec\n\n⛺ K2 Camp today\n🧹 Tomorrow: MLK spring cleaning\n\n✨ Anything off? Link below"
     }
   ]
 }
