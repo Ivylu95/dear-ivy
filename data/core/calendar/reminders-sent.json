@@ -602,10 +602,10 @@
       "lastUtc": "2026-12-17T12:54:50.242Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 7,
+      "sent": 8,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-16 22:54",
-      "lastUtc": "2026-12-16T14:54:38.489Z"
+      "last": "2026-12-17 22:54",
+      "lastUtc": "2026-12-17T14:54:46.290Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 8,
@@ -2981,12 +2981,6 @@
       "due": "2026-12-12 22:00"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-12 22:55",
-      "utc": "2026-12-12T14:55:01.535Z",
-      "text": "Kitchen's shut for tonight\n🫖 Plain water from now\n🪥 Teeth done, all set\n🛌 Wind down slowly"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-12 23:54",
       "utc": "2026-12-12T15:54:41.913Z",
@@ -3605,6 +3599,12 @@
       "at": "2026-12-17 20:54",
       "utc": "2026-12-17T12:54:51.671Z",
       "text": "Camp day, no WO booked\n\n🏋️ Any exercise today?\n🚶 Camp walking counts too"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-17 22:54",
+      "utc": "2026-12-17T14:54:46.290Z",
+      "text": "Kitchen shut for the night\n💧 Water only now\n🧹 Cleaning day tomorrow\n😴 Rest those camp legs"
     }
   ]
 }
