@@ -2936,13 +2936,6 @@
     },
     {
       "id": "food-dinner-diet-s",
-      "at": "2026-12-12 18:54",
-      "utc": "2026-12-12T10:54:53.739Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-12 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
       "at": "2026-12-12 18:55",
       "utc": "2026-12-12T10:55:23.647Z",
       "text": "Dinner time, log it\n🔥 ~350 eaten, ~850 room\n🍗 Chicken, greens, some rice\n💚 Every mindful bite counts"
@@ -3592,6 +3585,13 @@
       "at": "2026-12-17 16:54",
       "utc": "2026-12-17T08:54:43.170Z",
       "text": "Snack before home\n🥚 Protein's light so far\n🍐 Grab a pear too\n🏕️ Camp day, refuel well"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-17 18:54",
+      "utc": "2026-12-17T10:54:19.624Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-17 18:53"
     }
   ]
 }
