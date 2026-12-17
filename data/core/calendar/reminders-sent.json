@@ -2968,13 +2968,6 @@
       "due": "2026-12-12 20:53"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-12 20:54",
-      "utc": "2026-12-12T12:54:48.770Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-12 20:53"
-    },
-    {
       "id": "workout-ask-cal-s",
       "at": "2026-12-12 20:55",
       "utc": "2026-12-12T12:55:20.882Z",
@@ -3592,6 +3585,20 @@
       "at": "2026-12-17 18:54",
       "utc": "2026-12-17T10:54:39.871Z",
       "text": "Log dinner when you eat\n🔥 ~1,300 eaten, ~100 over\n🥬 Greens and tofu, keep light\n🌙 Easy and gentle tonight"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-17 20:54",
+      "utc": "2026-12-17T12:54:29.550Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-17 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-17 20:54",
+      "utc": "2026-12-17T12:54:29.616Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-17 20:53"
     }
   ]
 }
