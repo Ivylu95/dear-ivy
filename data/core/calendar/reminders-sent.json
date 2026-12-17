@@ -2846,13 +2846,6 @@
     {
       "id": "snack-before-home-s",
       "at": "2026-12-10 16:54",
-      "utc": "2026-12-10T08:54:26.048Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-10 16:30"
-    },
-    {
-      "id": "snack-before-home-s",
-      "at": "2026-12-10 16:54",
       "utc": "2026-12-10T08:54:56.250Z",
       "text": "Snack before your facial\n🥚 Protein first\n🍓 Add a fruit\n✨ Fuel up, then glow"
     },
@@ -3592,6 +3585,13 @@
       "at": "2026-12-17 14:54",
       "utc": "2026-12-17T06:54:53.267Z",
       "text": "Thursday afternoon calories\n🍝 Eaten: ~1,300 so far\n🔥 Budget: ~100 over\n☕ Latte already counted in"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-17 16:54",
+      "utc": "2026-12-17T08:54:13.903Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-17 16:30"
     }
   ]
 }
