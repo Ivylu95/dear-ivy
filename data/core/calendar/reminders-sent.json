@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-17T14:54:46.290Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 8,
+      "sent": 9,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-16 23:54",
-      "lastUtc": "2026-12-16T15:54:49.411Z"
+      "last": "2026-12-17 23:54",
+      "lastUtc": "2026-12-17T15:54:52.949Z"
     },
     "calories-check-1453": {
       "sent": 7,
@@ -2974,12 +2974,6 @@
       "text": "Saturday workout\n\n💪 Strength done, logged\n➕ Any extra moves?\n🦶 Ankle routine today?"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-12 23:55",
-      "utc": "2026-12-12T15:55:14.726Z",
-      "text": "Mon to Sat so far\nFive sessions this week 💪\n\n🏋️ Mon: 2,706 in · 150 out · +1,356\n🔥 Tue: 2,158 in · 200 out · +758\n🍜 Wed: 3,080 in · 150 out · +1,730\n🏃 Thu: 2,180 in · 200 out · +780\n🍛 Fri: 2,910 in · 0 out · +1,710\n🌙 Sat: ~350 in · 150 out · 1,000 under\n\n+ = over 1,200 · ~ some estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-13 08:55",
       "utc": "2026-12-13T00:55:24.475Z",
@@ -3605,6 +3599,12 @@
       "utc": "2026-12-17T15:54:26.839Z",
       "claimed": "cc-routine",
       "due": "2026-12-17 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-17 23:54",
+      "utc": "2026-12-17T15:54:52.949Z",
+      "text": "Mon to Thu so far\nYour lightest day this week 👏\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n🦵 Wed 1,811 / 150 · +461\n🍝 Thu ~1,300 / 0 · +100\n\nin / out · + over 1,200 · ~ some estimated"
     }
   ]
 }
