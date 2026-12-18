@@ -3605,6 +3605,20 @@
       "at": "2026-12-18 18:54",
       "utc": "2026-12-18T10:54:56.411Z",
       "text": "Dinner time, log it\n📝 Nothing logged yet today\n🥗 Tofu, eggs and greens\n🌱 Gentle choices, every bite"
+    },
+    {
+      "id": "news-3-stories",
+      "at": "2026-12-18 19:54",
+      "utc": "2026-12-18T11:54:57.116Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-18 19:53"
+    },
+    {
+      "id": "words-3-days-adv",
+      "at": "2026-12-18 19:54",
+      "utc": "2026-12-18T11:54:57.192Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-18 19:53"
     }
   ]
 }
