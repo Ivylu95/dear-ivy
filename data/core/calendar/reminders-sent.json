@@ -684,6 +684,18 @@
       "first": "2026-12-14 20:55",
       "last": "2026-12-17 20:54",
       "lastUtc": "2026-12-17T12:54:51.671Z"
+    },
+    "news-3-stories": {
+      "sent": 1,
+      "first": "2026-12-18 19:55",
+      "last": "2026-12-18 19:55",
+      "lastUtc": "2026-12-18T11:55:33.889Z"
+    },
+    "words-3-days-adv": {
+      "sent": 1,
+      "first": "2026-12-18 19:55",
+      "last": "2026-12-18 19:55",
+      "lastUtc": "2026-12-18T11:55:35.285Z"
     }
   },
   "sent": [
@@ -3619,6 +3631,18 @@
       "utc": "2026-12-18T11:54:57.192Z",
       "claimed": "cc-routine",
       "due": "2026-12-18 19:53"
+    },
+    {
+      "id": "news-3-stories",
+      "at": "2026-12-18 19:55",
+      "utc": "2026-12-18T11:55:33.889Z",
+      "text": "Your news for tonight\n3 stories, with the full picture 🗞️\n\n🇸🇬 PM Wong: go into 2027 with confidence\nPM Lawrence Wong spoke on 17 Dec while on a trip to Canada. He said 2026 was a hard and busy year for Singapore. He thinks the world outside will stay tough, and may even get worse. But he said Singapore handled this year well, so it can face next year with some confidence. In 2027 Singapore also takes its turn leading ASEAN, the group of 10 Southeast Asian countries, so it will be a busy year for the government.\nWhy it matters to you: it hints at the mood for jobs and prices next year.\nSource: AsiaOne\n\n📉 More job cuts, even as hiring grows\nThese are still the latest official job numbers from MOM. About 4,800 workers were retrenched from July to September. That is the highest in one quarter since late 2020. Most cuts came from companies reorganising, mainly in services. Unemployment stayed low at 2%. But more companies now say they plan to cut jobs, and MOM says it is watching closely. The full report is due out this month.\nWhy it matters to you: good to know your rights and options if work ever changes.\nSource: MOM, NTUC\n\n🏠 New rest-day spaces for migrant workers\nOn 13 Dec, Acting Manpower Minister Jasmin Lau announced 8 new pop-up spaces for migrant workers. They add to 2 already open, at the Lifelong Learning Institute and Old Kallang Airport. Workers can go there on rest days for sports, workshops and cultural events. It is a 6-month trial run by charities and community groups. A new recreation club membership is also coming, with details in mid-2027. Her words: \"Your rest days should be yours to enjoy.\"\nWhy it matters to you: it is part of how Singapore looks after workers' rest and wellbeing.\nSource: MOM, The Star"
+    },
+    {
+      "id": "words-3-days-adv",
+      "at": "2026-12-18 19:55",
+      "utc": "2026-12-18T11:55:35.285Z",
+      "text": "Your words for tonight\nA step up today ✨\n\n✨ Judicious: wise, careful choices\n\"She was judicious with the budget.\"\n\n✨ Unassuming: humble, not showy\n\"He's so unassuming for a boss.\"\n\n✨ Equanimity: calm under pressure\n\"She handled the chaos with equanimity.\"\n\n💬 Read the room\nSense the mood first\n\n💬 Bear the brunt\nTake the worst of it"
     }
   ]
 }
