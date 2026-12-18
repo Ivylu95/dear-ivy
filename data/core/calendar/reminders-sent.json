@@ -3602,6 +3602,13 @@
     },
     {
       "id": "food-lunch-diet-s",
+      "at": "2026-12-18 12:54",
+      "utc": "2026-12-18T04:54:37.119Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-18 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
       "at": "2026-12-18 12:55",
       "utc": "2026-12-18T04:55:11.030Z",
       "text": "Cleaning day lunch, log it\n🔥 Full 1,200 room, nothing logged\n🥚 Eggs or soup, steady fuel\n🌱 Slow bites, kind choices"
