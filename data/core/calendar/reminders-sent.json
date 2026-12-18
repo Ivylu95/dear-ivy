@@ -3057,13 +3057,6 @@
       "text": "Your week, Mon 7 to Sun 13 Dec\nA strong week 💪\n\n🏋️ Mon: BFT strength\n🔥 Tue: BFT HIIT\n🦵 Wed: lower body, unconfirmed\n🔥 Thu: BFT HIIT\n😴 Fri: rest\n\n🏋️ Sat: BFT strength\n🧘 Sun: Pilates"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-13 22:54",
-      "utc": "2026-12-13T14:54:09.804Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-13 22:00"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-13 23:54",
       "utc": "2026-12-13T15:54:27.505Z",
@@ -3669,6 +3662,13 @@
       "at": "2026-12-18 20:55",
       "utc": "2026-12-18T12:55:17.961Z",
       "text": "Cleaning day done\n\n🏋️ Did you work out?\n👟 Steps and walks count"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-18 22:54",
+      "utc": "2026-12-18T14:54:22.718Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-18 22:00"
     },
     {
       "id": "kitchen-shut-10-s",
