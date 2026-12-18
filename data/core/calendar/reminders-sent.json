@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-18T14:54:50.831Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 9,
+      "sent": 10,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-17 23:54",
-      "lastUtc": "2026-12-17T15:54:52.949Z"
+      "last": "2026-12-18 23:55",
+      "lastUtc": "2026-12-18T15:55:01.433Z"
     },
     "calories-check-1453": {
       "sent": 8,
@@ -3057,12 +3057,6 @@
       "text": "Your week, Mon 7 to Sun 13 Dec\nA strong week 💪\n\n🏋️ Mon: BFT strength\n🔥 Tue: BFT HIIT\n🦵 Wed: lower body, unconfirmed\n🔥 Thu: BFT HIIT\n😴 Fri: rest\n\n🏋️ Sat: BFT strength\n🧘 Sun: Pilates"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-13 23:54",
-      "utc": "2026-12-13T15:54:49.199Z",
-      "text": "Your week, Mon to Sun\nSix sessions, and Sunday almost on budget 💪\n\n🏋️ Mon 2,706 / 150 · +1,356\n🔥 Tue 2,158 / 200 · +758\n🍜 Wed 3,080 / 150 · +1,730\n🏃 Thu 2,180 / 200 · +780\n🍛 Fri 2,910 / 0 · +1,710\n☕ Sat ~3,000 / 150 · +1,650\n🧘 Sun 1,320 / 100 · +20\n\n📊 Week: 17,354 in · 950 out\n\n1️⃣ Dec wk 1: 13,594 in · 1,780 out\n2️⃣ Dec wk 2: 17,354 in · 950 out\n\nin / out · + is over 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-14 08:54",
       "utc": "2026-12-14T00:54:18.847Z",
@@ -3675,6 +3669,12 @@
       "utc": "2026-12-18T15:54:32.089Z",
       "claimed": "cc-routine",
       "due": "2026-12-18 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-18 23:55",
+      "utc": "2026-12-18T15:55:01.433Z",
+      "text": "Mon to Fri so far\nFour classes in this week 💪\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n🦵 Wed 1,811 / 150 · +461\n🍝 Thu ~1,300 / 0 · +100\n🧹 Fri nothing logged yet\n\nin / out · + over 1,200 · ~ some estimated"
     }
   ]
 }
