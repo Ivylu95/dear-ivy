@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-17T15:54:52.949Z"
     },
     "calories-check-1453": {
-      "sent": 7,
+      "sent": 8,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-17 14:54",
-      "lastUtc": "2026-12-17T06:54:53.267Z"
+      "last": "2026-12-18 14:54",
+      "lastUtc": "2026-12-18T06:54:22.890Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3000,24 +3000,11 @@
       "text": "Follow-up: HDB surrender appointment\n\n💬 One quick message today to check where it stands."
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-13 12:54",
-      "utc": "2026-12-13T04:54:23.548Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-13 12:53"
-    },
-    {
       "id": "calories-check-1453",
       "at": "2026-12-13 14:54",
       "utc": "2026-12-13T06:54:21.613Z",
       "claimed": "cc-routine",
       "due": "2026-12-13 14:53"
-    },
-    {
-      "id": "calories-check-1453",
-      "at": "2026-12-13 14:54",
-      "utc": "2026-12-13T06:54:34.100Z",
-      "text": "Sunday afternoon calories\n🍵 Eaten: 150 so far\n🔥 Room left: 1,050\n📋 Planned: ~1,246 more"
     },
     {
       "id": "shopee-sun",
@@ -3612,6 +3599,12 @@
       "at": "2026-12-18 12:55",
       "utc": "2026-12-18T04:55:11.030Z",
       "text": "Cleaning day lunch, log it\n🔥 Full 1,200 room, nothing logged\n🥚 Eggs or soup, steady fuel\n🌱 Slow bites, kind choices"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-18 14:54",
+      "utc": "2026-12-18T06:54:22.890Z",
+      "text": "Friday afternoon calories\n🍽️ Eaten: nothing logged yet\n🔥 Room left: full 1,200\n📋 Planned: nothing pre-logged"
     }
   ]
 }
