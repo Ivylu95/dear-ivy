@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-18T08:55:03.704Z"
     },
     "food-dinner-diet-s": {
-      "sent": 8,
+      "sent": 9,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-17 18:54",
-      "lastUtc": "2026-12-17T10:54:39.871Z"
+      "last": "2026-12-18 18:54",
+      "lastUtc": "2026-12-18T10:54:56.411Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3013,12 +3013,6 @@
       "text": "Feedback list, ready to forward\nTwo new this week, newest first ✨\n\n📅 \"This week\" = just this week's special ones\n✂️ Luna: shorter, always. About 6 short lines\n🔗 Never link chats I've archived\n📱 Luna: short phrases, groups, gaps, emojis\n🏋️ My workouts show with my calories\n😊 One emoji on each Luna point\n⏰ Luna at the exact time I pick\n🍽️ Food nudges even with nothing logged\n💬 Keep a setup question going if I change topic\n⏰ Reminders right on the time set\n🗓️ Suggest reminders from my calendar\n🔔 Show my reminders after any change\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations in a small phone table\n📨 \"Send it now\" means now\n💾 Saves work first time\n🌙 Only my own things run in the background\n📱 Phone first: lists, not wide tables\n🙈 No tech talk in my chats\n🔒 Only my own notes get changed\n💬 All feedback to my Any Feedback chat"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-13 18:55",
-      "utc": "2026-12-13T10:55:07.712Z",
-      "text": "Bagel night, log dinner\n🍵 Only matcha logged so far\n🥯 Bagel, eggs, one cheese?\n🌿 Eat slow, enjoy it"
-    },
-    {
       "id": "workout-ask-cal-s",
       "at": "2026-12-13 20:54",
       "utc": "2026-12-13T12:54:37.693Z",
@@ -3605,6 +3599,12 @@
       "utc": "2026-12-18T10:54:40.162Z",
       "claimed": "cc-routine",
       "due": "2026-12-18 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-18 18:54",
+      "utc": "2026-12-18T10:54:56.411Z",
+      "text": "Dinner time, log it\n📝 Nothing logged yet today\n🥗 Tofu, eggs and greens\n🌱 Gentle choices, every bite"
     }
   ]
 }
