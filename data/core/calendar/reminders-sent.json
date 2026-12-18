@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 8,
+      "sent": 9,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-17 12:55",
-      "lastUtc": "2026-12-17T04:55:03.033Z"
+      "last": "2026-12-18 12:55",
+      "lastUtc": "2026-12-18T04:55:11.030Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3000,12 +3000,6 @@
       "text": "Follow-up: HDB surrender appointment\n\n💬 One quick message today to check where it stands."
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-13 12:54",
-      "utc": "2026-12-13T04:54:47.368Z",
-      "text": "Soup lunch, log it\n☕ 150 in, 1,050 room\n🥣 Salmon soup, two eggs\n🌸 Mindful bites, good day"
-    },
-    {
       "id": "calories-check-1453",
       "at": "2026-12-13 14:54",
       "utc": "2026-12-13T06:54:21.613Z",
@@ -3605,6 +3599,12 @@
       "utc": "2026-12-18T04:54:37.119Z",
       "claimed": "cc-routine",
       "due": "2026-12-18 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-18 12:55",
+      "utc": "2026-12-18T04:55:11.030Z",
+      "text": "Cleaning day lunch, log it\n🔥 Full 1,200 room, nothing logged\n🥚 Eggs or soup, steady fuel\n🌱 Slow bites, kind choices"
     }
   ]
 }
