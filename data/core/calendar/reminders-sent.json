@@ -578,10 +578,10 @@
       "lastUtc": "2026-12-10T07:54:37.047Z"
     },
     "snack-before-home-s": {
-      "sent": 6,
+      "sent": 7,
       "first": "2026-12-10 16:54",
-      "last": "2026-12-17 16:54",
-      "lastUtc": "2026-12-17T08:54:43.170Z"
+      "last": "2026-12-18 16:55",
+      "lastUtc": "2026-12-18T08:55:03.704Z"
     },
     "food-dinner-diet-s": {
       "sent": 8,
@@ -2864,12 +2864,6 @@
       "due": "2026-12-11 16:30"
     },
     {
-      "id": "snack-before-home-s",
-      "at": "2026-12-11 16:54",
-      "utc": "2026-12-11T08:54:47.794Z",
-      "text": "Protein snack before home\n🥛 Yogurt or a milk\n🍌 Plus one fruit\n💪 Protein's light today"
-    },
-    {
       "id": "pg-mv-fri",
       "at": "2026-12-11 19:54",
       "utc": "2026-12-11T11:54:25.841Z",
@@ -2998,13 +2992,6 @@
       "at": "2026-12-13 10:54",
       "utc": "2026-12-13T02:54:51.351Z",
       "text": "Follow-up: HDB surrender appointment\n\n💬 One quick message today to check where it stands."
-    },
-    {
-      "id": "calories-check-1453",
-      "at": "2026-12-13 14:54",
-      "utc": "2026-12-13T06:54:21.613Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-13 14:53"
     },
     {
       "id": "shopee-sun",
@@ -3612,6 +3599,12 @@
       "at": "2026-12-18 14:54",
       "utc": "2026-12-18T06:54:22.890Z",
       "text": "Friday afternoon calories\n🍽️ Eaten: nothing logged yet\n🔥 Room left: full 1,200\n📋 Planned: nothing pre-logged"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-18 16:55",
+      "utc": "2026-12-18T08:55:03.704Z",
+      "text": "Snack before heading home\n🥛 Protein first, any kind\n🍎 Then a fruit\n🧹 Cleaning day, refuel well"
     }
   ]
 }
