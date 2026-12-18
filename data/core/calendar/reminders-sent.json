@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 8,
+      "sent": 9,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-17 20:54",
-      "lastUtc": "2026-12-17T12:54:50.242Z"
+      "last": "2026-12-18 20:55",
+      "lastUtc": "2026-12-18T12:55:16.659Z"
     },
     "kitchen-shut-10-s": {
       "sent": 8,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-13T13:54:41.931Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-17 20:54",
-      "lastUtc": "2026-12-17T12:54:51.671Z"
+      "last": "2026-12-18 20:55",
+      "lastUtc": "2026-12-18T12:55:17.961Z"
     },
     "news-3-stories": {
       "sent": 1,
@@ -696,6 +696,12 @@
       "first": "2026-12-18 19:55",
       "last": "2026-12-18 19:55",
       "lastUtc": "2026-12-18T11:55:35.285Z"
+    },
+    "mwm-intake-eve": {
+      "sent": 1,
+      "first": "2026-12-18 20:55",
+      "last": "2026-12-18 20:55",
+      "lastUtc": "2026-12-18T12:55:15.223Z"
     }
   },
   "sent": [
@@ -3045,12 +3051,6 @@
       "text": "Sunday moves\n\n🧘 Pilates in, logged\n➕ Anything extra today?\n🚶 Walk or ankle work?"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-13 20:54",
-      "utc": "2026-12-13T12:54:53.370Z",
-      "text": "Meds time\n\n🌙 Take it before bed"
-    },
-    {
       "id": "workout-week-cal-s",
       "at": "2026-12-13 21:54",
       "utc": "2026-12-13T13:54:17.114Z",
@@ -3643,6 +3643,24 @@
       "at": "2026-12-18 19:55",
       "utc": "2026-12-18T11:55:35.285Z",
       "text": "Your words for tonight\nA step up today ✨\n\n✨ Judicious: wise, careful choices\n\"She was judicious with the budget.\"\n\n✨ Unassuming: humble, not showy\n\"He's so unassuming for a boss.\"\n\n✨ Equanimity: calm under pressure\n\"She handled the chaos with equanimity.\"\n\n💬 Read the room\nSense the mood first\n\n💬 Bear the brunt\nTake the worst of it"
+    },
+    {
+      "id": "mwm-intake-eve",
+      "at": "2026-12-18 20:55",
+      "utc": "2026-12-18T12:55:15.223Z",
+      "text": "Big day tomorrow\n\n🕐 Appointment, 1 to 4 pm\n🌙 Early night tonight"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-18 20:55",
+      "utc": "2026-12-18T12:55:16.659Z",
+      "text": "Pill, then pillow\n\n💊 Meds now\n😴 Sleep tight"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-18 20:55",
+      "utc": "2026-12-18T12:55:17.961Z",
+      "text": "Cleaning day done\n\n🏋️ Did you work out?\n👟 Steps and walks count"
     }
   ]
 }
