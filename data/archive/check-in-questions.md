@@ -55,3 +55,4 @@ Check-in morning-update-5 (2026-12-13 08:55): Morning update only (Pilates, focu
 Check-in morning-update-5 (2026-12-14 08:55): Morning update only (annual leave today, H.I.R.T 6am, K2 Camp Thu); no question
 Check-in morning-update-5 (2026-12-15 08:55): Morning update only (last day of leave, nothing else on); no question
 Check-in morning-update-5 (2026-12-16 08:56): Morning update only (lower body tonight, K2 Camp tomorrow); no question
+Check-in morning-update-5 (2026-12-17 08:56): Morning update only (K2 Camp today, spring cleaning tomorrow); no question

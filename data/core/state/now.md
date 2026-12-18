@@ -32,7 +32,7 @@ _What lands badly, what she's asked you not to push on, what's raw at the moment
 
 ## Next session opens with
 
-Check-in morning-update-5 (2026-12-17 08:56): Morning update only (K2 Camp today, spring cleaning tomorrow); no question
+Check-in morning-update-5 (2026-12-18 08:56): How was K2 Camp? (with the update: spring cleaning today, her appointment tomorrow)
 Check-in morning-update-3 (2026-12-10 08:58): Slept okay, and are claims on track for 4:15?
 Check-in afternoon (2026-11-18 16:56): How about two glasses before 6, then tell me?
 Check-in morning-update-2 (2026-11-23 08:58): How did you sleep, and how does your body feel after Pilates?
