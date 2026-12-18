@@ -3059,13 +3059,6 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-13 22:54",
-      "utc": "2026-12-13T14:54:09.804Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-13 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-13 22:54",
       "utc": "2026-12-13T14:54:34.376Z",
       "text": "Kitchen's done for today\n💧 Just water now\n🪥 Brush and rest\n🌙 Good night, sleep well"
     },
@@ -3675,6 +3668,13 @@
       "at": "2026-12-18 20:55",
       "utc": "2026-12-18T12:55:17.961Z",
       "text": "Cleaning day done\n\n🏋️ Did you work out?\n👟 Steps and walks count"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-18 22:54",
+      "utc": "2026-12-18T14:54:22.718Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-18 22:00"
     }
   ]
 }
