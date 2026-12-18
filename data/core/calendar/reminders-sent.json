@@ -3014,13 +3014,6 @@
     },
     {
       "id": "food-dinner-diet-s",
-      "at": "2026-12-13 18:54",
-      "utc": "2026-12-13T10:54:46.509Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-13 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
       "at": "2026-12-13 18:55",
       "utc": "2026-12-13T10:55:07.712Z",
       "text": "Bagel night, log dinner\n🍵 Only matcha logged so far\n🥯 Bagel, eggs, one cheese?\n🌿 Eat slow, enjoy it"
@@ -3605,6 +3598,13 @@
       "at": "2026-12-18 16:55",
       "utc": "2026-12-18T08:55:03.704Z",
       "text": "Snack before heading home\n🥛 Protein first, any kind\n🍎 Then a fruit\n🧹 Cleaning day, refuel well"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-18 18:54",
+      "utc": "2026-12-18T10:54:40.162Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-18 18:53"
     }
   ]
 }
