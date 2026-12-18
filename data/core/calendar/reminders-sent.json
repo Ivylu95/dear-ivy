@@ -3002,13 +3002,6 @@
     {
       "id": "food-lunch-diet-s",
       "at": "2026-12-13 12:54",
-      "utc": "2026-12-13T04:54:23.548Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-13 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-13 12:54",
       "utc": "2026-12-13T04:54:47.368Z",
       "text": "Soup lunch, log it\n☕ 150 in, 1,050 room\n🥣 Salmon soup, two eggs\n🌸 Mindful bites, good day"
     },
@@ -3605,6 +3598,13 @@
       "utc": "2026-12-18T00:54:33.068Z",
       "held": true,
       "why": "workout on her calendar; logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-18 12:54",
+      "utc": "2026-12-18T04:54:37.119Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-18 12:53"
     }
   ]
 }
