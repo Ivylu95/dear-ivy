@@ -1,14 +1,7 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-17T00:55:07.060Z",
+  "synced_at": "2026-12-18T00:55:44.301Z",
   "events": [
-    {
-      "start": "2026-12-17",
-      "end": "2026-12-18",
-      "all_day": true,
-      "title": "K2 Camp",
-      "calendar": "ivyyypotatopls@gmail.com"
-    },
     {
       "start": "2026-12-18",
       "end": "2026-12-19",
