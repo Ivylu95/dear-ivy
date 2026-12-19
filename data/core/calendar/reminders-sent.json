@@ -702,6 +702,12 @@
       "first": "2026-12-18 20:55",
       "last": "2026-12-18 20:55",
       "lastUtc": "2026-12-18T12:55:15.223Z"
+    },
+    "workout-catchup-cal-s": {
+      "sent": 1,
+      "first": "2026-12-19 08:55",
+      "last": "2026-12-19 08:55",
+      "lastUtc": "2026-12-19T00:55:16.171Z"
     }
   },
   "sent": [
@@ -3675,6 +3681,12 @@
       "at": "2026-12-18 23:55",
       "utc": "2026-12-18T15:55:01.433Z",
       "text": "Mon to Fri so far\nFour classes in this week 💪\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n🦵 Wed 1,811 / 150 · +461\n🍝 Thu ~1,300 / 0 · +100\n🧹 Fri nothing logged yet\n\nin / out · + over 1,200 · ~ some estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-19 08:55",
+      "utc": "2026-12-19T00:55:16.171Z",
+      "text": "Yesterday's workout? 💪\n🏋️ What did you do?\n🥚 Protein first today"
     }
   ]
 }
