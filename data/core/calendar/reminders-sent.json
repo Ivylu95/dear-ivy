@@ -702,6 +702,12 @@
       "first": "2026-12-18 20:55",
       "last": "2026-12-18 20:55",
       "lastUtc": "2026-12-18T12:55:15.223Z"
+    },
+    "workout-catchup-cal-s": {
+      "sent": 1,
+      "first": "2026-12-19 08:55",
+      "last": "2026-12-19 08:55",
+      "lastUtc": "2026-12-19T00:55:16.171Z"
     }
   },
   "sent": [
@@ -3682,6 +3688,12 @@
       "utc": "2026-12-19T00:54:37.584Z",
       "claimed": "cc-routine",
       "due": "2026-12-19 08:53"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-19 08:55",
+      "utc": "2026-12-19T00:55:16.171Z",
+      "text": "Yesterday's workout? 💪\n🏋️ What did you do?\n🥚 Protein first today"
     }
   ]
 }
