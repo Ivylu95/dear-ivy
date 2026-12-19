@@ -708,6 +708,12 @@
       "first": "2026-12-19 08:55",
       "last": "2026-12-19 08:55",
       "lastUtc": "2026-12-19T00:55:16.171Z"
+    },
+    "mwm-intake-day": {
+      "sent": 1,
+      "first": "2026-12-19 11:55",
+      "last": "2026-12-19 11:55",
+      "lastUtc": "2026-12-19T03:55:57.206Z"
     }
   },
   "sent": [
@@ -3694,6 +3700,12 @@
       "at": "2026-12-19 08:55",
       "utc": "2026-12-19T00:55:16.171Z",
       "text": "Yesterday's workout? 💪\n🏋️ What did you do?\n🥚 Protein first today"
+    },
+    {
+      "id": "mwm-intake-day",
+      "at": "2026-12-19 11:55",
+      "utc": "2026-12-19T03:55:57.206Z",
+      "text": "Your appointment is today, 1 to 4 pm. Give yourself time to get there, and go gently."
     }
   ]
 }
