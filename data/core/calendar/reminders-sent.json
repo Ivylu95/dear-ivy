@@ -3089,20 +3089,6 @@
       "text": "Snack o'clock\n🧀 Some protein first\n🍊 Then one fruit\n🌿 Easy leave-day fuel"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-14 22:54",
-      "utc": "2026-12-14T14:54:25.844Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-14 22:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-14 23:54",
-      "utc": "2026-12-14T15:54:57.159Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-14 23:00"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-14 23:55",
       "utc": "2026-12-14T15:55:28.562Z",
@@ -3720,6 +3706,13 @@
       "at": "2026-12-19 22:55",
       "utc": "2026-12-19T14:55:14.141Z",
       "text": "Kitchen's closed now\nJust water from here\nRest when you're ready"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-19 23:54",
+      "utc": "2026-12-19T15:54:32.091Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-19 23:00"
     }
   ]
 }
