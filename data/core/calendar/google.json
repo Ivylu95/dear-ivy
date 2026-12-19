@@ -1,12 +1,12 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-18T00:55:44.301Z",
+  "synced_at": "2026-12-19T00:56:08.628Z",
   "events": [
     {
-      "start": "2026-12-18",
-      "end": "2026-12-19",
-      "all_day": true,
-      "title": "MLK Spring cleaning",
+      "start": "2026-12-19T08:15:00+08:00",
+      "end": "2026-12-19T09:20:00+08:00",
+      "all_day": false,
+      "title": "CrewFit",
       "calendar": "ivyyypotatopls@gmail.com"
     },
     {
@@ -35,6 +35,13 @@
       "end": "2026-12-30T19:00:00+08:00",
       "all_day": false,
       "title": "Bft potluck",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "all_day": true,
+      "title": "Bft closes",
       "calendar": "ivyyypotatopls@gmail.com"
     }
   ]
