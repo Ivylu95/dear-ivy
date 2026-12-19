@@ -3710,6 +3710,13 @@
     },
     {
       "id": "kitchen-shut-10-s",
+      "at": "2026-12-19 22:54",
+      "utc": "2026-12-19T14:54:24.917Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-19 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
       "at": "2026-12-19 22:55",
       "utc": "2026-12-19T14:55:14.141Z",
       "text": "Kitchen's closed now\nJust water from here\nRest when you're ready"
