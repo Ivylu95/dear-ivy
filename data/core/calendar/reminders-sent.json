@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-19T14:55:14.141Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 10,
+      "sent": 11,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-18 23:55",
-      "lastUtc": "2026-12-18T15:55:01.433Z"
+      "last": "2026-12-19 23:54",
+      "lastUtc": "2026-12-19T15:54:47.796Z"
     },
     "calories-check-1453": {
       "sent": 9,
@@ -3089,24 +3089,11 @@
       "text": "Snack o'clock\n🧀 Some protein first\n🍊 Then one fruit\n🌿 Easy leave-day fuel"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-14 22:54",
-      "utc": "2026-12-14T14:54:25.844Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-14 22:00"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-14 23:54",
       "utc": "2026-12-14T15:54:57.159Z",
       "claimed": "cc-routine",
       "due": "2026-12-14 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-14 23:55",
-      "utc": "2026-12-14T15:55:28.562Z",
-      "text": "Your week starts here\nH.I.R.T at 6am done, nice way to open it 💪\n\n🏋️ Mon 1,870 / 200 · +470\n\nin / out · + is over 1,200 · ~ estimated"
     },
     {
       "id": "workout-catchup-cal-s",
@@ -3720,6 +3707,12 @@
       "at": "2026-12-19 22:55",
       "utc": "2026-12-19T14:55:14.141Z",
       "text": "Kitchen's closed now\nJust water from here\nRest when you're ready"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-19 23:54",
+      "utc": "2026-12-19T15:54:47.796Z",
+      "text": "Mon to Sat so far\n\nMon 1,945 / 200 · +545\nTue 2,000 / 200 · +600\nWed 1,811 / 150 · +461\nThu ~1,300 / 0 · +100\nFri nothing logged\nSat CrewFit, nothing logged\n\nin / out · + over 1,200 · ~ estimated"
     }
   ]
 }
