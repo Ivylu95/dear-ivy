@@ -3091,13 +3091,6 @@
     {
       "id": "food-lunch-diet-s",
       "at": "2026-12-15 12:54",
-      "utc": "2026-12-15T04:54:24.710Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-15 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-15 12:54",
       "utc": "2026-12-15T04:54:55.194Z",
       "text": "Lunch's planned, log it\n🔥 900 room, ~750 planned\n🥚 Leaves ~150 after lunch\n🌼 Little choices, big kindness"
     },
@@ -3713,6 +3706,13 @@
       "utc": "2026-12-20T00:54:34.942Z",
       "held": true,
       "why": "yesterday's workout is on her calendar; logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-20 12:54",
+      "utc": "2026-12-20T04:54:37.314Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 12:53"
     }
   ]
 }
