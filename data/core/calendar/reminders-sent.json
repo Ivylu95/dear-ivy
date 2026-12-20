@@ -3134,13 +3134,6 @@
     },
     {
       "id": "kitchen-shut-10-s",
-      "at": "2026-12-15 22:54",
-      "utc": "2026-12-15T14:54:33.803Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-15 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
       "at": "2026-12-15 22:55",
       "utc": "2026-12-15T14:55:03.292Z",
       "text": "Kitchen's shut, 10 pm\n💧 Water till morning\n🪥 Brush and switch off\n🌙 Early night, fresh start"
@@ -3783,6 +3776,13 @@
       "at": "2026-12-20 21:54",
       "utc": "2026-12-20T13:54:53.682Z",
       "text": "Last push tonight\n\nP1 plan\nLesson plan\nPTC comments"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-20 22:54",
+      "utc": "2026-12-20T14:54:11.961Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 22:00"
     }
   ]
 }
