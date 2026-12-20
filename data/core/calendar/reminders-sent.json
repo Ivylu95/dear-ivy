@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 10,
+      "sent": 11,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-19 20:54",
-      "lastUtc": "2026-12-19T12:54:54.463Z"
+      "last": "2026-12-20 21:54",
+      "lastUtc": "2026-12-20T13:54:51.751Z"
     },
     "kitchen-shut-10-s": {
       "sent": 10,
@@ -674,16 +674,16 @@
       "lastUtc": "2026-12-13T07:55:25.253Z"
     },
     "workout-week-cal-s": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-13 21:54",
-      "last": "2026-12-13 21:54",
-      "lastUtc": "2026-12-13T13:54:41.931Z"
+      "last": "2026-12-20 21:54",
+      "lastUtc": "2026-12-20T13:54:50.557Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 6,
+      "sent": 7,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-19 20:54",
-      "lastUtc": "2026-12-19T12:54:55.741Z"
+      "last": "2026-12-20 21:54",
+      "lastUtc": "2026-12-20T13:54:52.722Z"
     },
     "news-3-stories": {
       "sent": 1,
@@ -726,6 +726,12 @@
       "first": "2026-12-20 19:54",
       "last": "2026-12-20 19:54",
       "lastUtc": "2026-12-20T11:54:30.878Z"
+    },
+    "plans-last-push": {
+      "sent": 1,
+      "first": "2026-12-20 21:54",
+      "last": "2026-12-20 21:54",
+      "lastUtc": "2026-12-20T13:54:53.682Z"
     }
   },
   "sent": [
@@ -3127,18 +3133,6 @@
       "text": "Your words for today\n\n✨ Versatile: good at many things\n\"She's so versatile in class.\"\n\n✨ Earnest: sincere and serious\n\"He gave an earnest apology.\"\n\n✨ Wholesome: good for you\n\"A wholesome weekend.\"\n\n💬 On the fence\nNot decided yet\n\n💬 Rise to the occasion\nDo well when it counts"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-15 20:55",
-      "utc": "2026-12-15T12:55:00.451Z",
-      "text": "Evening meds reminder\n\n🌙 Pill before you sleep"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-15 20:55",
-      "utc": "2026-12-15T12:55:01.813Z",
-      "text": "No WO on calendar today\n\n🏋️ Any workout today?\n🚶 Even a walk counts"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-15 22:54",
       "utc": "2026-12-15T14:54:33.803Z",
@@ -3765,6 +3759,30 @@
       "utc": "2026-12-20T13:54:30.850Z",
       "claimed": "cc-routine",
       "due": "2026-12-20 21:53"
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:50.557Z",
+      "text": "Your week, Mon 14 to Sun 20 Dec\n\nMon: HIIT\nTue: HIIT\nWed: BFT strength\nThu: Summit class\nFri: nothing logged\n\nSat: CrewFit\nSun: nothing logged"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:51.751Z",
+      "text": "Bedtime pill tonight\n\nThen rest easy"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:52.722Z",
+      "text": "Nothing booked today\n\nDid you move today?\nWalks count too"
+    },
+    {
+      "id": "plans-last-push",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:53.682Z",
+      "text": "Last push tonight\n\nP1 plan\nLesson plan\nPTC comments"
     }
   ]
 }

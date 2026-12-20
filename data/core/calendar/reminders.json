@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-20 19:53",
+  "sent_through": "2026-12-20 21:53",
   "send": "routine",
   "reminders": [
     {
@@ -12,13 +12,6 @@
         "data/FEEDBACK.md"
       ],
       "set": "2026-11-06 21:50"
-    },
-    {
-      "id": "mwm-intake-eve",
-      "emoji": "🧠",
-      "text": "ADHD intake at MWM tomorrow, 1 to 4 pm",
-      "at": "2026-12-18 20:00",
-      "set": "2026-12-04 09:10"
     },
     {
       "id": "mwm-intake-day",

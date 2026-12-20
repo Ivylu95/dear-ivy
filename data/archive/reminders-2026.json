@@ -1289,6 +1289,13 @@
       "every": "3 days",
       "start": "2026-12-12 19:53",
       "ended": "2026-12-16"
+    },
+    {
+      "id": "mwm-intake-eve",
+      "emoji": "🧠",
+      "text": "ADHD intake at MWM tomorrow, 1 to 4 pm",
+      "at": "2026-12-18 20:00",
+      "set": "2026-12-04 09:10"
     }
   ]
 }
