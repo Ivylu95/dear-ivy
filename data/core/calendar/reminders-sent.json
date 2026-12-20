@@ -3780,6 +3780,13 @@
     },
     {
       "id": "week-cal-in-out-3-s",
+      "at": "2026-12-20 23:54",
+      "utc": "2026-12-20T15:54:51.596Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
       "at": "2026-12-20 23:55",
       "utc": "2026-12-20T15:55:29.014Z",
       "text": "Your week, Monday to Sunday\n\nMon 1,945 / 200 · +545\nTue 2,000 / 200 · +600\nWed 1,811 / 150 · +461\nThu ~1,300 / 0 · +100\nFri nothing logged\nSat nothing logged\nSun nothing logged\n\nThis week ~7,056 / 550\n\nDecember so far\nWeek to 6th ~13,594 / 1,780\nWeek to 13th ~17,354 / 950\nWeek to 20th ~7,056 / 550\n\nin / out · + over 1,200 · ~ estimated"
