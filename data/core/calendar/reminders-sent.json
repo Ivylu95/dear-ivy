@@ -3713,6 +3713,20 @@
       "at": "2026-12-20 18:55",
       "utc": "2026-12-20T10:55:08.295Z",
       "text": "Dinner time, no rush\nNothing logged so far today\nRoom for a warm meal\nGo gently tonight"
+    },
+    {
+      "id": "p1-plan-tonight",
+      "at": "2026-12-20 19:54",
+      "utc": "2026-12-20T11:54:15.800Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 19:53"
+    },
+    {
+      "id": "elliot-ptc-tonight",
+      "at": "2026-12-20 19:54",
+      "utc": "2026-12-20T11:54:15.867Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 19:53"
     }
   ]
 }
