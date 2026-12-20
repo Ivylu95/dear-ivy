@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-18T08:55:03.704Z"
     },
     "food-dinner-diet-s": {
-      "sent": 10,
+      "sent": 11,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-19 18:54",
-      "lastUtc": "2026-12-19T10:54:51.870Z"
+      "last": "2026-12-20 18:55",
+      "lastUtc": "2026-12-20T10:55:08.295Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3089,12 +3089,6 @@
       "text": "Snack check\n🍎 A fruit if peckish\n🥚 Eggs covered protein today\n🌿 Enjoy leave's last evening"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-15 18:54",
-      "utc": "2026-12-15T10:54:42.490Z",
-      "text": "Shake logged, dinner sorted\n🔥 ~1,830 so far today\n💧 Water if still peckish\n🌿 Tomorrow, a fresh page"
-    },
-    {
       "id": "news-3-days-1953",
       "at": "2026-12-15 19:54",
       "utc": "2026-12-15T11:54:52.962Z",
@@ -3713,6 +3707,12 @@
       "utc": "2026-12-20T10:54:49.445Z",
       "claimed": "cc-routine",
       "due": "2026-12-20 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-20 18:55",
+      "utc": "2026-12-20T10:55:08.295Z",
+      "text": "Dinner time, no rush\nNothing logged so far today\nRoom for a warm meal\nGo gently tonight"
     }
   ]
 }
