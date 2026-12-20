@@ -3134,13 +3134,6 @@
     },
     {
       "id": "week-cal-in-out-3-s",
-      "at": "2026-12-15 23:54",
-      "utc": "2026-12-15T15:54:43.344Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-15 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
       "at": "2026-12-15 23:55",
       "utc": "2026-12-15T15:55:02.551Z",
       "text": "Mon and Tue so far\nTwo HIIT days in a row 💪\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n\nin / out · + is over 1,200 · ~ estimated"
@@ -3783,6 +3776,13 @@
       "at": "2026-12-20 22:54",
       "utc": "2026-12-20T14:54:33.131Z",
       "text": "Kitchen's done for tonight\nWater if you're thirsty\nGo gently, sleep well"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-20 23:54",
+      "utc": "2026-12-20T15:54:51.596Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 23:00"
     }
   ]
 }
