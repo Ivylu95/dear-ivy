@@ -714,6 +714,18 @@
       "first": "2026-12-19 11:55",
       "last": "2026-12-19 11:55",
       "lastUtc": "2026-12-19T03:55:57.206Z"
+    },
+    "p1-plan-tonight": {
+      "sent": 1,
+      "first": "2026-12-20 19:54",
+      "last": "2026-12-20 19:54",
+      "lastUtc": "2026-12-20T11:54:29.814Z"
+    },
+    "elliot-ptc-tonight": {
+      "sent": 1,
+      "first": "2026-12-20 19:54",
+      "last": "2026-12-20 19:54",
+      "lastUtc": "2026-12-20T11:54:30.878Z"
     }
   },
   "sent": [
@@ -3727,6 +3739,18 @@
       "utc": "2026-12-20T11:54:15.867Z",
       "claimed": "cc-routine",
       "due": "2026-12-20 19:53"
+    },
+    {
+      "id": "p1-plan-tonight",
+      "at": "2026-12-20 19:54",
+      "utc": "2026-12-20T11:54:29.814Z",
+      "text": "Tonight: the P1 transition plan\nThen a little of the LP, if there's room. A rough draft is enough."
+    },
+    {
+      "id": "elliot-ptc-tonight",
+      "at": "2026-12-20 19:54",
+      "utc": "2026-12-20T11:54:30.878Z",
+      "text": "PTC comments for your student, tonight\nA few honest lines will do. No need to polish."
     }
   ]
 }
