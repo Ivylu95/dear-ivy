@@ -7,6 +7,7 @@ The basics, so I never have to explain them twice.
 _Age, work, where I live, who I live with, how the days actually go._
 
 - Work: preschool teacher. Her class is 1.5 to 3 years old (told 2026-10-03).
+- Work, next year (told 2026-12-20): she will teach 6-year-olds, Kindergarten 2 (K2), the graduating class. This year's songs for her 1.5 to 3 year olds are Itsy Bitsy Spider, One Little Finger and Baby Shark. She wants songs that are a bit harder and suit 6-year-olds.
 - Workplace (told 2026-11-11): MLK, short for My Little Kingdom preschool. Her words: *"MLK stands for My little kingdom preschool = my workplace"*.
 - Work days (told 2026-11-11): weekdays only. Her words: *"I don't work on weekends"*. Work reminders go on weekdays.
 - Work time for admin (told 2026-11-11; changed the same day: admin in the break is 1 to 2:30 pm, *"move my lunch break work to between 1pm to 2:30pm"*): lunch break is 12:30 to 2:30 pm; admin and prep work only fits then, or after 7 pm. Her words: *"my lunch break at work is from 12:30 to 2:30, so that's when I will have time to do admin work... I can only either work during my lunch break or after work at after 7 p.m."*
