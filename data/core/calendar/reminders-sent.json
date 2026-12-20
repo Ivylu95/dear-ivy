@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-20T14:54:33.131Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-19 23:54",
-      "lastUtc": "2026-12-19T15:54:47.796Z"
+      "last": "2026-12-20 23:55",
+      "lastUtc": "2026-12-20T15:55:29.014Z"
     },
     "calories-check-1453": {
       "sent": 10,
@@ -3133,12 +3133,6 @@
       "text": "Your words for today\n\n✨ Versatile: good at many things\n\"She's so versatile in class.\"\n\n✨ Earnest: sincere and serious\n\"He gave an earnest apology.\"\n\n✨ Wholesome: good for you\n\"A wholesome weekend.\"\n\n💬 On the fence\nNot decided yet\n\n💬 Rise to the occasion\nDo well when it counts"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-15 23:55",
-      "utc": "2026-12-15T15:55:02.551Z",
-      "text": "Mon and Tue so far\nTwo HIIT days in a row 💪\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n\nin / out · + is over 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-16 08:54",
       "utc": "2026-12-16T00:54:11.834Z",
@@ -3783,6 +3777,12 @@
       "utc": "2026-12-20T15:54:51.596Z",
       "claimed": "cc-routine",
       "due": "2026-12-20 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-20 23:55",
+      "utc": "2026-12-20T15:55:29.014Z",
+      "text": "Your week, Monday to Sunday\n\nMon 1,945 / 200 · +545\nTue 2,000 / 200 · +600\nWed 1,811 / 150 · +461\nThu ~1,300 / 0 · +100\nFri nothing logged\nSat nothing logged\nSun nothing logged\n\nThis week ~7,056 / 550\n\nDecember so far\nWeek to 6th ~13,594 / 1,780\nWeek to 13th ~17,354 / 950\nWeek to 20th ~7,056 / 550\n\nin / out · + over 1,200 · ~ estimated"
     }
   ]
 }
