@@ -3069,13 +3069,6 @@
       "text": "Your week, Mon 7 to Sun 13 Dec\nA strong week 💪\n\n🏋️ Mon: BFT strength\n🔥 Tue: BFT HIIT\n🦵 Wed: lower body, unconfirmed\n🔥 Thu: BFT HIIT\n😴 Fri: rest\n\n🏋️ Sat: BFT strength\n🧘 Sun: Pilates"
     },
     {
-      "id": "workout-catchup-cal-s",
-      "at": "2026-12-14 08:54",
-      "utc": "2026-12-14T00:54:18.847Z",
-      "held": true,
-      "why": "yesterday's workout already logged"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-14 16:54",
       "utc": "2026-12-14T08:54:28.402Z",
@@ -3713,6 +3706,13 @@
       "at": "2026-12-19 23:54",
       "utc": "2026-12-19T15:54:47.796Z",
       "text": "Mon to Sat so far\n\nMon 1,945 / 200 · +545\nTue 2,000 / 200 · +600\nWed 1,811 / 150 · +461\nThu ~1,300 / 0 · +100\nFri nothing logged\nSat CrewFit, nothing logged\n\nin / out · + over 1,200 · ~ estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-20 08:54",
+      "utc": "2026-12-20T00:54:34.942Z",
+      "held": true,
+      "why": "yesterday's workout is on her calendar; logged"
     }
   ]
 }

@@ -245,6 +245,13 @@
       "at": "2026-12-19 08:56",
       "utc": "2026-12-19T00:56:42.144Z",
       "text": "Sat 19 Dec\n\n🏋️ 8:15am: CrewFit\n📋 1pm: your appointment\n📝 Your notes, ready in chat\n\n🎓 Mon: class promotion day\n🔧 Edits? The link's here"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-20 08:54",
+      "utc": "2026-12-20T00:54:34.889Z",
+      "held": true,
+      "why": "a hard day"
     }
   ]
 }
