@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-19T15:54:47.796Z"
     },
     "calories-check-1453": {
-      "sent": 9,
+      "sent": 10,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-19 14:54",
-      "lastUtc": "2026-12-19T06:54:54.331Z"
+      "last": "2026-12-20 14:55",
+      "lastUtc": "2026-12-20T06:55:07.389Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3089,12 +3089,6 @@
       "why": "yesterday's workout already logged"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-15 14:55",
-      "utc": "2026-12-15T06:55:04.077Z",
-      "text": "Tuesday afternoon calories\n🍳 Eaten: ~1,830 so far\n🔥 Budget: ~630 over\n🥤 Dinner shake already counted"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-15 16:54",
       "utc": "2026-12-15T08:54:15.716Z",
@@ -3713,6 +3707,12 @@
       "utc": "2026-12-20T06:54:45.751Z",
       "claimed": "cc-routine",
       "due": "2026-12-20 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-20 14:55",
+      "utc": "2026-12-20T06:55:07.389Z",
+      "text": "Sunday afternoon calories\nNo food logged so far\nRoom left: all 1,200\nNothing planned in yet"
     }
   ]
 }
