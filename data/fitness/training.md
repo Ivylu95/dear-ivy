@@ -57,6 +57,7 @@ her words, blank when not said._
 - 2026-11-12 (Thu, told 7:14 am) · Cardio and strength at BFT, 50 min. Her words: *"Log my workout for the day 50 minutes cardio strength training at bft"*
 - 2026-11-13 (Fri, told 9:06 am) · Light training at BFT, mostly stretching; length not given. Her words: *"light training at bft, probably burned only 80-100c bc it's more of stretching?"*
 - 2026-11-14 (Sat, told 2026-11-15) · HIIT strength workout, 1 hour; 200 kcal burned, her figure. Her words: *"worked out 200 calories out"*, then *"Did a hiit strength work out for an [hour] yesterday"* (voice-typed "out" for "hour")
+- 2026-12-19 (Sat) · CrewFit, 8:15 to 9:20 am. From her Google Calendar, counted as done as she asked (2026-11-11); she has not said how it went, and no kcal figure, since the kind of class was not said
 - 2026-12-17 (Thu) · Summit class, 8:40 to 9:35 pm, at her usual BFT location. From her Google Calendar, counted as done as she asked (2026-11-11); she has not said how it went, and no kcal figure, since which kind of class it is was not said
 - 2026-12-16 (Wed, told 2026-12-16) · Strength at BFT, 1 hour; 150 kcal burned, her strength figure. Her words: *"wo = strenght at bft"*; the Lower Body class on her calendar at 8:40 pm. Sets and weights not given
 - 2026-12-15 (Tue, told 2026-12-15) · HIIT, 1 hour; 200 kcal burned, her cardio figure. Her words: *"Did hiit today"*; time of day not given
