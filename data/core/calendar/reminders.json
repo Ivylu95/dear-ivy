@@ -203,6 +203,69 @@
       "set": "2026-12-16 07:20",
       "every": "3 days",
       "start": "2026-12-12 19:53"
+    },
+    {
+      "id": "p1-plan-tonight",
+      "emoji": "📝",
+      "text": "P1 transition plan + a bit of lesson plan",
+      "at": "2026-12-20 19:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "elliot-ptc-tonight",
+      "emoji": "✍️",
+      "text": "Write Elliot's PTC comments tonight",
+      "at": "2026-12-20 19:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "plans-last-push",
+      "emoji": "⚠️",
+      "text": "Last push: P1 plan, lesson plan, Elliot's PTC comments",
+      "at": "2026-12-20 21:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "posters-mon-lunch",
+      "emoji": "🖨️",
+      "text": "Print posters, decorate your classroom: use your break",
+      "at": "2026-12-21 13:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "home-mon-eve",
+      "emoji": "🧹",
+      "text": "Clean your bedroom, then pack for JB",
+      "at": "2026-12-21 19:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "ask-joel-form",
+      "emoji": "💬",
+      "text": "Ask Joel to send his assessment form",
+      "at": "2026-12-23 19:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "adhd-results-fu1",
+      "emoji": "🧠",
+      "text": "Follow up on your ADHD assessment results",
+      "at": "2026-12-24 13:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "book-therapy-asess",
+      "emoji": "📞",
+      "text": "Book next week's therapy session with Asess",
+      "at": "2026-12-26 10:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "adhd-results-fu2",
+      "emoji": "🧠",
+      "text": "Follow up on your ADHD results again (4 weeks since assessment)",
+      "at": "2027-01-18 13:53",
+      "set": "2026-12-20 14:45"
     }
   ]
 }

@@ -19,6 +19,7 @@ _Age, work, where I live, who I live with, how the days actually go._
 
 _Health, mental health, big events. Only what's useful to have on the record._
 
+- **Therapist's name (told 2026-12-20):** Asess, said like *A-SSIST*. Her words: *"asess is the name of my therapist. it is pronounced as A-SSIST"*. She books her next session herself.
 - **Therapy (told 2026-10-03):** sees a therapist / psychologist. Name, how often, and how long: not yet known. Her view: *"I don't think they are very helpful"*. Detail → `data/therapy/what_im_working_on.md`.
 - **Antidepressant (told 2026-11-07):** takes an antidepressant at night, before bed; asked for a daily 10 pm reminder. Name, dose and prescriber: not yet known.
 - **Autism (told 2026-11-07):** asked about her childhood, she said *"they said I might be on the asd spectrum"*. Who said it, and whether she was ever assessed: not yet known. Not a diagnosis on the record. ADHD screener → `data/therapy/adhd/screener.md`.

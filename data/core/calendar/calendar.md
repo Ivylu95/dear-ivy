@@ -51,6 +51,12 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-12-12 | Ask Joel about the HDB surrender appointment, also Sun 13 Dec | Told 2026-12-07 |
 | 2026-12-06 13:00 | Pick Del up from the airport; no Pilates on Sunday anymore (told 2026-12-05) | Told 2026-12-05 |
 | 2027-02-19 09:30 | IMH appointment | Told 2026-12-04 |
+| 2026-12-20 | P1 transition plan, a bit of lesson plan, Elliot's PTC comments: by tonight | Told 2026-12-20 |
+| 2026-12-21 | Print posters and decorate classroom (lunch break); clean bedroom and pack for JB trip (evening) | Told 2026-12-20 |
+| 2026-12-23 | Ask Joel to send his assessment form | Told 2026-12-20 |
+| 2026-12-24 | Follow up on ADHD assessment results (done 2026-12-19; results in 4 to 6 weeks) | Told 2026-12-20 |
+| 2026-12-26 | Book next week's therapy session with Asess; drop off ADHD form at that visit | Told 2026-12-20 |
+| 2027-01-18 | Follow up on ADHD results again (4 weeks after 2026-12-19 is 16 Jan) | Told 2026-12-20 |
 | 2026-12-21 | MLK class promotion day | From her Google Calendar |
 | 2026-12-28 10:00 | MLK BL (marked "???" in her calendar) | From her Google Calendar |
 | 2026-12-26 – 2026-12-27 | JB trip | Told 2026-11-29; asked what to do there |
