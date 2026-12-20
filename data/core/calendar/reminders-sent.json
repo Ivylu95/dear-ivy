@@ -3128,20 +3128,6 @@
     },
     {
       "id": "antidepressant-2053-s",
-      "at": "2026-12-15 20:54",
-      "utc": "2026-12-15T12:54:35.126Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-15 20:53"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-15 20:54",
-      "utc": "2026-12-15T12:54:35.200Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-15 20:53"
-    },
-    {
-      "id": "antidepressant-2053-s",
       "at": "2026-12-15 20:55",
       "utc": "2026-12-15T12:55:00.451Z",
       "text": "Evening meds reminder\n\n🌙 Pill before you sleep"
@@ -3751,6 +3737,34 @@
       "at": "2026-12-20 19:54",
       "utc": "2026-12-20T11:54:30.878Z",
       "text": "PTC comments for your student, tonight\nA few honest lines will do. No need to polish."
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:30.680Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 21:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:30.736Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:30.793Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 20:53"
+    },
+    {
+      "id": "plans-last-push",
+      "at": "2026-12-20 21:54",
+      "utc": "2026-12-20T13:54:30.850Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-20 21:53"
     }
   ]
 }
