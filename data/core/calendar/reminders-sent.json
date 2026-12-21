@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-20 12:54",
-      "lastUtc": "2026-12-20T04:54:57.643Z"
+      "last": "2026-12-21 12:55",
+      "lastUtc": "2026-12-21T04:55:01.403Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3147,12 +3147,6 @@
       "due": "2026-12-16 12:53"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-16 12:55",
-      "utc": "2026-12-16T04:55:01.439Z",
-      "text": "Lunch o'clock, log it\n🔥 825 room left\n🥙 Pita plan leaves ~390\n🍃 Gentle choices add up"
-    },
-    {
       "id": "calories-check-1453",
       "at": "2026-12-16 14:54",
       "utc": "2026-12-16T06:54:37.777Z",
@@ -3796,6 +3790,12 @@
       "at": "2026-12-21 09:55",
       "utc": "2026-12-21T01:55:53.189Z",
       "text": "Sunday's workout? 🏋️\n🤸 Anything, or rest day?\n💧 Water before coffee"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-21 12:55",
+      "utc": "2026-12-21T04:55:01.403Z",
+      "text": "Busy day, grab lunch\n🔥 1,200 open, nothing logged\n🍲 Fuel for tonight's workout\n🌿 Steady bites, gentle wins"
     }
   ]
 }
