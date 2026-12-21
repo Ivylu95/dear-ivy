@@ -3154,13 +3154,6 @@
     {
       "id": "food-dinner-diet-s",
       "at": "2026-12-16 18:54",
-      "utc": "2026-12-16T10:54:20.570Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-16 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-16 18:54",
       "utc": "2026-12-16T10:54:36.460Z",
       "text": "Dinner logged already, nice\n🔥 ~1,811 eaten today\n🏋️ Lower body at 8:40\n🌱 Small steps add up"
     },
@@ -3829,6 +3822,13 @@
       "at": "2026-12-21 16:54",
       "utc": "2026-12-21T08:54:40.802Z",
       "text": "Snack before home\n🥚 Yogurt or eggs first\n🍓 Then some fruit\n💪 Hyper tonight, eat now"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-21 18:54",
+      "utc": "2026-12-21T10:54:44.768Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-21 18:53"
     }
   ]
 }
