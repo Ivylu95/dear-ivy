@@ -3082,13 +3082,6 @@
     {
       "id": "snack-before-home-s",
       "at": "2026-12-14 16:54",
-      "utc": "2026-12-14T08:54:28.402Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-14 16:30"
-    },
-    {
-      "id": "snack-before-home-s",
-      "at": "2026-12-14 16:54",
       "utc": "2026-12-14T08:54:51.544Z",
       "text": "Snack o'clock\n🧀 Some protein first\n🍊 Then one fruit\n🌿 Easy leave-day fuel"
     },
@@ -3829,6 +3822,13 @@
       "at": "2026-12-21 14:54",
       "utc": "2026-12-21T06:54:56.383Z",
       "text": "Poster time today\nPrint them on your break\nThen dress up the classroom"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-21 16:54",
+      "utc": "2026-12-21T08:54:17.624Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-21 16:30"
     }
   ]
 }
