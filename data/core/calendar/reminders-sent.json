@@ -3829,6 +3829,27 @@
       "at": "2026-12-21 18:55",
       "utc": "2026-12-21T10:55:07.733Z",
       "text": "Dinner check, log when eaten\n🔥 ~1,370 in, a bit over\n🥚 Eggs and veg, light\n🌿 Kind choices still count"
+    },
+    {
+      "id": "news-3-stories",
+      "at": "2026-12-21 19:55",
+      "utc": "2026-12-21T11:55:50.185Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-21 19:53"
+    },
+    {
+      "id": "words-3-days-adv",
+      "at": "2026-12-21 19:55",
+      "utc": "2026-12-21T11:55:50.259Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-21 19:53"
+    },
+    {
+      "id": "home-mon-eve",
+      "at": "2026-12-21 19:55",
+      "utc": "2026-12-21T11:55:50.332Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-21 19:53"
     }
   ]
 }
