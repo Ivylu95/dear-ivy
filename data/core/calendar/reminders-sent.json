@@ -3160,13 +3160,6 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-16 22:54",
-      "utc": "2026-12-16T14:54:19.164Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-16 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-16 22:54",
       "utc": "2026-12-16T14:54:38.489Z",
       "text": "Kitchen off, 10 pm\n💧 Water's fine now\n🏕️ Camp day tomorrow\n🛌 Early night, rest up"
     },
@@ -3874,6 +3867,13 @@
       "at": "2026-12-21 21:54",
       "utc": "2026-12-21T13:54:40.535Z",
       "text": "Two Hyper classes logged 💪\n\n🏋️ Anything else today?\n🚶 Even a stroll counts"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-21 22:54",
+      "utc": "2026-12-21T14:54:35.029Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-21 22:00"
     }
   ]
 }
