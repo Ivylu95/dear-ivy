@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-20T15:55:29.014Z"
     },
     "calories-check-1453": {
-      "sent": 10,
+      "sent": 11,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-20 14:55",
-      "lastUtc": "2026-12-20T06:55:07.389Z"
+      "last": "2026-12-21 14:54",
+      "lastUtc": "2026-12-21T06:54:55.301Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -732,6 +732,12 @@
       "first": "2026-12-20 21:54",
       "last": "2026-12-20 21:54",
       "lastUtc": "2026-12-20T13:54:53.682Z"
+    },
+    "posters-mon-lunch": {
+      "sent": 1,
+      "first": "2026-12-21 14:54",
+      "last": "2026-12-21 14:54",
+      "lastUtc": "2026-12-21T06:54:56.383Z"
     }
   },
   "sent": [
@@ -3146,12 +3152,6 @@
       "text": "Lunch o'clock, log it\n🔥 825 room left\n🥙 Pita plan leaves ~390\n🍃 Gentle choices add up"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-16 14:55",
-      "utc": "2026-12-16T06:55:12.077Z",
-      "text": "Wednesday afternoon calories\n🍵 Eaten: ~1,361 so far\n🔥 Budget: ~160 over\n📋 Nothing else planned yet"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-16 16:54",
       "utc": "2026-12-16T08:54:19.042Z",
@@ -3810,6 +3810,25 @@
       "utc": "2026-12-21T06:54:31.451Z",
       "claimed": "cc-routine",
       "due": "2026-12-21 13:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-21 14:54",
+      "utc": "2026-12-21T06:54:54.366Z",
+      "held": true,
+      "why": "lunch already logged; calories check covers it"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-21 14:54",
+      "utc": "2026-12-21T06:54:55.301Z",
+      "text": "Calories check, Monday\n🥗 Eaten: ~940 so far\n🔥 Room left: ~260\n📋 Dinner not planned yet"
+    },
+    {
+      "id": "posters-mon-lunch",
+      "at": "2026-12-21 14:54",
+      "utc": "2026-12-21T06:54:56.383Z",
+      "text": "Poster time today\nPrint them on your break\nThen dress up the classroom"
     }
   ]
 }
