@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 9,
+      "sent": 10,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-19 08:56",
-      "lastUtc": "2026-12-19T00:56:42.144Z"
+      "last": "2026-12-21 09:56",
+      "lastUtc": "2026-12-21T01:56:21.000Z"
     }
   },
   "sent": [
@@ -218,12 +218,6 @@
     },
     {
       "id": "morning-update-5",
-      "at": "2026-12-15 08:55",
-      "utc": "2026-12-15T00:55:54.566Z",
-      "text": "Tue 15 Dec\n\n🌴 Last day of leave\n📅 Nothing else on\n\n👇 Adjust? Link's below"
-    },
-    {
-      "id": "morning-update-5",
       "at": "2026-12-16 08:55",
       "utc": "2026-12-16T00:55:27.542Z",
       "text": "Wed 16 Dec\n\n🏋️ 8:40pm: Lower body\n⛺ Tomorrow: K2 Camp\n\n📲 Change? Tap below"
@@ -252,6 +246,12 @@
       "utc": "2026-12-20T00:54:34.889Z",
       "held": true,
       "why": "a hard day"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-21 09:56",
+      "utc": "2026-12-21T01:56:21.000Z",
+      "text": "Mon 21 Dec\n\n🎓 Promotion day, posters lunch\n🧳 Clean, pack JB tonight\n🏋️ 8:40pm Hyper Mixed\n\n🚴 Thu 7:30pm: Cycle\n🔄 Swap anything? Tap below"
     }
   ]
 }
