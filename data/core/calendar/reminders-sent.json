@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-20 21:54",
-      "lastUtc": "2026-12-20T13:54:51.751Z"
+      "last": "2026-12-21 21:54",
+      "lastUtc": "2026-12-21T13:54:39.487Z"
     },
     "kitchen-shut-10-s": {
       "sent": 11,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-20T13:54:50.557Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 7,
+      "sent": 8,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-20 21:54",
-      "lastUtc": "2026-12-20T13:54:52.722Z"
+      "last": "2026-12-21 21:54",
+      "lastUtc": "2026-12-21T13:54:40.535Z"
     },
     "news-3-stories": {
       "sent": 2,
@@ -3158,18 +3158,6 @@
       "text": "Pre-home snack\n🍗 Protein's low today\n🍏 Pair it with fruit\n🦵 Legs tonight, fuel up"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-16 20:54",
-      "utc": "2026-12-16T12:54:47.847Z",
-      "text": "Pill o'clock\n\n🌙 Meds, then bed"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-16 20:54",
-      "utc": "2026-12-16T12:54:49.254Z",
-      "text": "Lower body logged 💪\n\n🏋️ Anything else today?\n🚶 A walk counts too"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-16 22:54",
       "utc": "2026-12-16T14:54:19.164Z",
@@ -3874,6 +3862,18 @@
       "utc": "2026-12-21T13:54:21.260Z",
       "claimed": "cc-routine",
       "due": "2026-12-21 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-21 21:54",
+      "utc": "2026-12-21T13:54:39.487Z",
+      "text": "Pill before sleep\n\n💊 Quick one now\n🌙 Big day, all done"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-21 21:54",
+      "utc": "2026-12-21T13:54:40.535Z",
+      "text": "Two Hyper classes logged 💪\n\n🏋️ Anything else today?\n🚶 Even a stroll counts"
     }
   ]
 }
