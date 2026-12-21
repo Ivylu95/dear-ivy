@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-21T14:55:24.874Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 12,
+      "sent": 13,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-20 23:55",
-      "lastUtc": "2026-12-20T15:55:29.014Z"
+      "last": "2026-12-22 00:54",
+      "lastUtc": "2026-12-21T16:54:41.993Z"
     },
     "calories-check-1453": {
       "sent": 11,
@@ -3158,12 +3158,6 @@
       "text": "Pre-home snack\n🍗 Protein's low today\n🍏 Pair it with fruit\n🦵 Legs tonight, fuel up"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-16 23:54",
-      "utc": "2026-12-16T15:54:49.411Z",
-      "text": "Mon to Wed so far\nLower body done tonight 💪\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n🦵 Wed 1,811 / 150 · +461\n\nin / out · + over 1,200 · ~ some estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-17 08:54",
       "utc": "2026-12-17T00:54:12.613Z",
@@ -3874,6 +3868,12 @@
       "utc": "2026-12-21T16:54:21.816Z",
       "claimed": "cc-routine",
       "due": "2026-12-21 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-22 00:54",
+      "utc": "2026-12-21T16:54:41.993Z",
+      "text": "Monday so far\nClass done tonight 💪\n\n🏋️ Mon ~1,794 / 200 · +394\n\nin / out · + over 1,200 · ~ some estimated"
     }
   ]
 }
