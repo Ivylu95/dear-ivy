@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-21T08:54:40.802Z"
     },
     "food-dinner-diet-s": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-20 18:55",
-      "lastUtc": "2026-12-20T10:55:08.295Z"
+      "last": "2026-12-21 18:55",
+      "lastUtc": "2026-12-21T10:55:07.733Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3152,12 +3152,6 @@
       "text": "Pre-home snack\n🍗 Protein's low today\n🍏 Pair it with fruit\n🦵 Legs tonight, fuel up"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-16 18:54",
-      "utc": "2026-12-16T10:54:36.460Z",
-      "text": "Dinner logged already, nice\n🔥 ~1,811 eaten today\n🏋️ Lower body at 8:40\n🌱 Small steps add up"
-    },
-    {
       "id": "antidepressant-2053-s",
       "at": "2026-12-16 20:54",
       "utc": "2026-12-16T12:54:27.973Z",
@@ -3829,6 +3823,12 @@
       "utc": "2026-12-21T10:54:44.768Z",
       "claimed": "cc-routine",
       "due": "2026-12-21 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-21 18:55",
+      "utc": "2026-12-21T10:55:07.733Z",
+      "text": "Dinner check, log when eaten\n🔥 ~1,370 in, a bit over\n🥚 Eggs and veg, light\n🌿 Kind choices still count"
     }
   ]
 }
