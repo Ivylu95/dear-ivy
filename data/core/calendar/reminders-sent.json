@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-20 21:54",
-      "lastUtc": "2026-12-20T13:54:51.751Z"
+      "last": "2026-12-21 21:54",
+      "lastUtc": "2026-12-21T13:54:39.487Z"
     },
     "kitchen-shut-10-s": {
       "sent": 11,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-20T13:54:50.557Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 7,
+      "sent": 8,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-20 21:54",
-      "lastUtc": "2026-12-20T13:54:52.722Z"
+      "last": "2026-12-21 21:54",
+      "lastUtc": "2026-12-21T13:54:40.535Z"
     },
     "news-3-stories": {
       "sent": 2,
@@ -3172,18 +3172,6 @@
       "due": "2026-12-16 20:53"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-16 20:54",
-      "utc": "2026-12-16T12:54:47.847Z",
-      "text": "Pill o'clock\n\n🌙 Meds, then bed"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-16 20:54",
-      "utc": "2026-12-16T12:54:49.254Z",
-      "text": "Lower body logged 💪\n\n🏋️ Anything else today?\n🚶 A walk counts too"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-16 22:54",
       "utc": "2026-12-16T14:54:19.164Z",
@@ -3874,6 +3862,18 @@
       "at": "2026-12-21 19:57",
       "utc": "2026-12-21T11:57:25.434Z",
       "text": "Your news for tonight\n3 stories, with the full picture 🗞️\n\n👩‍🏫 Preschool teachers get 2 hours a week to plan\nFrom 1 November 2027, every ECDA-licensed preschool must give each full-time certified teacher at least 2 hours a week away from the children. The time is inside working hours, not after them. It is for planning lessons, talking with parents and other work that often gets pushed to the evening. ECDA says 2 hours is the minimum, not the limit, so centres can give more. The rule goes into the Code of Practice that every centre must follow. About 28,000 educators in 1,800 preschools are covered.\nWhy it matters to you: protected time for things like your LP, during work instead of after it.\nSource: ECDA, MSF, Money FM\n\n🎨 Studio Ghibli exhibition opens at Gardens by the Bay\nThe Story of Studio Ghibli had its world premiere here on 18 December, and opened to the public on 19 December. It is on the West Lawn at Gardens by the Bay and runs until 4 July 2027. You walk through 12 famous Ghibli film worlds, with big sets you can step into. It opens 10am to 7pm every day. Tickets are on Klook, about $49 to $55 for adults depending on the day; the early-bird deal ended on 17 December.\nWhy it matters to you: a fun outing for the holidays, with months left to go.\nSource: Time Out Singapore, TheSmartLocal\n\n⚡ Singapore plans for more power and cleaner air\nA Malay Mail look at Singapore's biggest issues says haze and keeping the lights on stay top worries going into 2027. Electricity use keeps rising, so the Energy Market Authority has a five-year plan. It aims to nearly triple how much power Singapore can store, by 2030. Big batteries hold power and release it fast when supply dips, which helps stop blackouts. Singapore also wants almost double today's solar power by 2035.\nWhy it matters to you: steadier power and a cleaner mix for everyday life here.\nSource: Malay Mail, EMA"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-21 21:54",
+      "utc": "2026-12-21T13:54:39.487Z",
+      "text": "Pill before sleep\n\n💊 Quick one now\n🌙 Big day, all done"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-21 21:54",
+      "utc": "2026-12-21T13:54:40.535Z",
+      "text": "Two Hyper classes logged 💪\n\n🏋️ Anything else today?\n🚶 Even a stroll counts"
     }
   ]
 }
