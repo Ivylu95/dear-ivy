@@ -58,3 +58,4 @@ _Anything marked `[inferred]` is my reading, not her words._
 | 2026-10-29 | question | `adhd` | Asked why she freezes when told to do something: knows the answer but thoughts jumble and she can't put the plan into words | → data/journal/2026-10-29.md |
 | 2026-10-29 | question | `adhd` | Sidetracked many times on the way to making her morning matcha; asked what this is | → data/journal/2026-10-29.md |
 | 2026-11-15 | plan | `dating` | Planning to meet Del at a cafe halfway between Serangoon and Dhoby Ghaut; date not yet known | → data/people/del.md |
+| 2026-12-21 | question | `adhd` | Asked why IQ tests are part of an ADHD assessment; whether one is booked not yet known | → data/journal/2026-12-21.md |
