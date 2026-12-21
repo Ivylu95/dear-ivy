@@ -686,16 +686,16 @@
       "lastUtc": "2026-12-20T13:54:52.722Z"
     },
     "news-3-stories": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-18 19:55",
-      "last": "2026-12-18 19:55",
-      "lastUtc": "2026-12-18T11:55:33.889Z"
+      "last": "2026-12-21 19:57",
+      "lastUtc": "2026-12-21T11:57:25.434Z"
     },
     "words-3-days-adv": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-18 19:55",
-      "last": "2026-12-18 19:55",
-      "lastUtc": "2026-12-18T11:55:35.285Z"
+      "last": "2026-12-21 19:57",
+      "lastUtc": "2026-12-21T11:57:16.781Z"
     },
     "mwm-intake-eve": {
       "sent": 1,
@@ -738,6 +738,12 @@
       "first": "2026-12-21 14:54",
       "last": "2026-12-21 14:54",
       "lastUtc": "2026-12-21T06:54:56.383Z"
+    },
+    "home-mon-eve": {
+      "sent": 1,
+      "first": "2026-12-21 19:57",
+      "last": "2026-12-21 19:57",
+      "lastUtc": "2026-12-21T11:57:15.683Z"
     }
   },
   "sent": [
@@ -3850,6 +3856,24 @@
       "utc": "2026-12-21T11:55:50.332Z",
       "claimed": "cc-routine",
       "due": "2026-12-21 19:53"
+    },
+    {
+      "id": "home-mon-eve",
+      "at": "2026-12-21 19:57",
+      "utc": "2026-12-21T11:57:15.683Z",
+      "text": "Bedroom tonight, then JB packing\n\n🧹 Clean your bedroom first\n🎒 Then pack for Sat–Sun in JB\n\nYour Hyper class is at 8:40, so fit it in before or after."
+    },
+    {
+      "id": "words-3-days-adv",
+      "at": "2026-12-21 19:57",
+      "utc": "2026-12-21T11:57:16.781Z",
+      "text": "Your words for tonight\nThree new ones to try ✨\n\n✨ Prudent: careful, thinks ahead\n\"It's prudent to save a little each month.\"\n\n✨ Magnanimous: generous, big-hearted\n\"She was magnanimous after the argument.\"\n\n✨ Resolute: firm and determined\n\"He stayed resolute through the setbacks.\"\n\n💬 Move the needle\nMake a real difference\n\n💬 Take a step back\nPause and see the bigger picture"
+    },
+    {
+      "id": "news-3-stories",
+      "at": "2026-12-21 19:57",
+      "utc": "2026-12-21T11:57:25.434Z",
+      "text": "Your news for tonight\n3 stories, with the full picture 🗞️\n\n👩‍🏫 Preschool teachers get 2 hours a week to plan\nFrom 1 November 2027, every ECDA-licensed preschool must give each full-time certified teacher at least 2 hours a week away from the children. The time is inside working hours, not after them. It is for planning lessons, talking with parents and other work that often gets pushed to the evening. ECDA says 2 hours is the minimum, not the limit, so centres can give more. The rule goes into the Code of Practice that every centre must follow. About 28,000 educators in 1,800 preschools are covered.\nWhy it matters to you: protected time for things like your LP, during work instead of after it.\nSource: ECDA, MSF, Money FM\n\n🎨 Studio Ghibli exhibition opens at Gardens by the Bay\nThe Story of Studio Ghibli had its world premiere here on 18 December, and opened to the public on 19 December. It is on the West Lawn at Gardens by the Bay and runs until 4 July 2027. You walk through 12 famous Ghibli film worlds, with big sets you can step into. It opens 10am to 7pm every day. Tickets are on Klook, about $49 to $55 for adults depending on the day; the early-bird deal ended on 17 December.\nWhy it matters to you: a fun outing for the holidays, with months left to go.\nSource: Time Out Singapore, TheSmartLocal\n\n⚡ Singapore plans for more power and cleaner air\nA Malay Mail look at Singapore's biggest issues says haze and keeping the lights on stay top worries going into 2027. Electricity use keeps rising, so the Energy Market Authority has a five-year plan. It aims to nearly triple how much power Singapore can store, by 2030. Big batteries hold power and release it fast when supply dips, which helps stop blackouts. Singapore also wants almost double today's solar power by 2035.\nWhy it matters to you: steadier power and a cleaner mix for everyday life here.\nSource: Malay Mail, EMA"
     }
   ]
 }

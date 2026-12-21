@@ -18,6 +18,7 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-12 | Steadfast · Perceptive · Gracious |
 | 2026-12-15 | Versatile · Earnest · Wholesome |
 | 2026-12-18 | Judicious · Unassuming · Equanimity |
+| 2026-12-21 | Prudent · Magnanimous · Resolute |
 
 ## Phrases given
 
@@ -33,3 +34,4 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-12 | Cross that bridge when you come to it · Call it a day |
 | 2026-12-15 | On the fence · Rise to the occasion |
 | 2026-12-18 | Read the room · Bear the brunt |
+| 2026-12-21 | Move the needle · Take a step back |
