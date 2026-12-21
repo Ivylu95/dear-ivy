@@ -1,41 +1,104 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-20T00:54:34.839Z",
+  "synced_at": "2026-12-21T02:54:48.361Z",
   "events": [
+    {
+      "start": "2026-12-21T07:10:00+08:00",
+      "end": "2026-12-21T08:05:00+08:00",
+      "all_day": false,
+      "title": "Hyper - Mixed",
+      "calendar": "primary"
+    },
     {
       "start": "2026-12-21",
       "end": "2026-12-22",
       "all_day": true,
       "title": "MLK class promotion day",
-      "calendar": "ivyyypotatopls@gmail.com"
+      "calendar": "primary"
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "all_day": true,
+      "title": "m0NTHsUBY w ugli0s",
+      "calendar": "Duck0 n xiaoyAyA"
+    },
+    {
+      "start": "2026-12-21T20:40:00+08:00",
+      "end": "2026-12-21T21:35:00+08:00",
+      "all_day": false,
+      "title": "Hyper - Mixed",
+      "calendar": "primary"
     },
     {
       "start": "2026-12-24T11:00:00+08:00",
       "end": "2026-12-27T12:00:00+08:00",
       "all_day": false,
       "title": "Freeze BFT",
-      "calendar": "ivyyypotatopls@gmail.com"
+      "calendar": "primary"
+    },
+    {
+      "start": "2026-12-24T19:30:00+08:00",
+      "end": "2026-12-24T20:15:00+08:00",
+      "all_day": false,
+      "title": "Cycle - Rhythm 45",
+      "calendar": "primary"
+    },
+    {
+      "start": "2026-12-25T05:30:00+08:00",
+      "end": "2026-12-25T06:30:00+08:00",
+      "all_day": false,
+      "title": "[I] Sunrise run at Chinese Garden > Jap Garden",
+      "calendar": "Duck0 n xiaoyAyA"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "all_day": true,
+      "title": "Movie night H0ng0r G0mes",
+      "calendar": "Duck0 n xiaoyAyA"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2026-12-28",
+      "all_day": true,
+      "title": "J b ! !",
+      "calendar": "Duck0 n xiaoyAyA"
     },
     {
       "start": "2026-12-28T10:00:00+08:00",
       "end": "2026-12-28T11:00:00+08:00",
       "all_day": false,
       "title": "MLK BL???",
-      "calendar": "ivyyypotatopls@gmail.com"
+      "calendar": "primary"
+    },
+    {
+      "start": "2026-12-29T20:30:00+08:00",
+      "end": "2026-12-29T21:30:00+08:00",
+      "all_day": false,
+      "title": "Dr Smile (Filling) use CDC vouchers",
+      "calendar": "primary"
     },
     {
       "start": "2026-12-30T18:00:00+08:00",
       "end": "2026-12-30T19:00:00+08:00",
       "all_day": false,
       "title": "Bft potluck",
-      "calendar": "ivyyypotatopls@gmail.com"
+      "calendar": "primary"
+    },
+    {
+      "start": "2026-12-31T20:00:00+08:00",
+      "end": "2026-12-31T21:00:00+08:00",
+      "all_day": false,
+      "title": "KIV Avengers Doomsday Movie",
+      "calendar": "Duck0 n xiaoyAyA"
     },
     {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "all_day": true,
       "title": "Bft closes",
-      "calendar": "ivyyypotatopls@gmail.com"
+      "calendar": "primary"
     }
   ]
 }
