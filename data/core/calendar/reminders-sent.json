@@ -3158,13 +3158,6 @@
       "text": "Snack before home\n🥚 Protein's light so far\n🍐 Grab a pear too\n🏕️ Camp day, refuel well"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-17 22:54",
-      "utc": "2026-12-17T14:54:14.122Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-17 22:00"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-17 23:54",
       "utc": "2026-12-17T15:54:52.949Z",
@@ -3299,13 +3292,6 @@
       "at": "2026-12-18 22:54",
       "utc": "2026-12-18T14:54:50.831Z",
       "text": "Kitchen closed, 10 pm\n💧 Water from now\n🧹 Cleaning day, done\n🌙 Sleep well tonight"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-18 23:54",
-      "utc": "2026-12-18T15:54:32.089Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-18 23:00"
     },
     {
       "id": "week-cal-in-out-3-s",
@@ -3881,6 +3867,13 @@
       "at": "2026-12-22 22:54",
       "utc": "2026-12-22T14:54:50.998Z",
       "text": "Kitchen's closed, sip only water\n\n🏋️ Upper Body, 7:10am\n😴 Early one, sleep soon"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-22 23:55",
+      "utc": "2026-12-22T15:55:01.781Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-22 23:00"
     }
   ]
 }
