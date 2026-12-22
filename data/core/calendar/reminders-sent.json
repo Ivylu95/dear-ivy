@@ -3088,13 +3088,6 @@
     {
       "id": "snack-before-home-s",
       "at": "2026-12-15 16:54",
-      "utc": "2026-12-15T08:54:15.716Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-15 16:30"
-    },
-    {
-      "id": "snack-before-home-s",
-      "at": "2026-12-15 16:54",
       "utc": "2026-12-15T08:54:38.070Z",
       "text": "Snack check\n🍎 A fruit if peckish\n🥚 Eggs covered protein today\n🌿 Enjoy leave's last evening"
     },
@@ -3156,13 +3149,6 @@
       "at": "2026-12-17 12:55",
       "utc": "2026-12-17T04:55:03.033Z",
       "text": "Camp day lunch, log it\n🔥 All 1,200 kcal room\n🥚 Eggs and greens travel well\n🌿 Each small choice counts"
-    },
-    {
-      "id": "calories-check-1453",
-      "at": "2026-12-17 14:54",
-      "utc": "2026-12-17T06:54:28.921Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-17 14:53"
     },
     {
       "id": "snack-before-home-s",
@@ -3881,6 +3867,13 @@
       "at": "2026-12-22 14:54",
       "utc": "2026-12-22T06:54:48.128Z",
       "text": "Tuesday calories so far\n\n🍝 Eaten: 1,000, lunch included\n🔥 Room left: 200\n🍲 Soup tonight: 170 planned"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-22 16:54",
+      "utc": "2026-12-22T08:54:32.625Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-22 16:30"
     }
   ]
 }
