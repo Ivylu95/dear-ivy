@@ -3160,13 +3160,6 @@
     {
       "id": "calories-check-1453",
       "at": "2026-12-17 14:54",
-      "utc": "2026-12-17T06:54:28.921Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-17 14:53"
-    },
-    {
-      "id": "calories-check-1453",
-      "at": "2026-12-17 14:54",
       "utc": "2026-12-17T06:54:53.267Z",
       "text": "Thursday afternoon calories\n🍝 Eaten: ~1,300 so far\n🔥 Budget: ~100 over\n☕ Latte already counted in"
     },
@@ -3874,6 +3867,13 @@
       "at": "2026-12-22 12:54",
       "utc": "2026-12-22T04:54:53.640Z",
       "text": "Lunch break, then log it\n🔥 400 in, 800 room left\n🐟 Salmon, eggs, roasted veg\n🌼 Eat slow, enjoy it"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-22 14:54",
+      "utc": "2026-12-22T06:54:24.383Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-22 14:53"
     }
   ]
 }
