@@ -578,10 +578,10 @@
       "lastUtc": "2026-12-10T07:54:37.047Z"
     },
     "snack-before-home-s": {
-      "sent": 8,
+      "sent": 9,
       "first": "2026-12-10 16:54",
-      "last": "2026-12-21 16:54",
-      "lastUtc": "2026-12-21T08:54:40.802Z"
+      "last": "2026-12-22 16:55",
+      "lastUtc": "2026-12-22T08:55:02.212Z"
     },
     "food-dinner-diet-s": {
       "sent": 12,
@@ -3086,12 +3086,6 @@
       "text": "Your week, Mon 7 to Sun 13 Dec\nA strong week 💪\n\n🏋️ Mon: BFT strength\n🔥 Tue: BFT HIIT\n🦵 Wed: lower body, unconfirmed\n🔥 Thu: BFT HIIT\n😴 Fri: rest\n\n🏋️ Sat: BFT strength\n🧘 Sun: Pilates"
     },
     {
-      "id": "snack-before-home-s",
-      "at": "2026-12-15 16:54",
-      "utc": "2026-12-15T08:54:38.070Z",
-      "text": "Snack check\n🍎 A fruit if peckish\n🥚 Eggs covered protein today\n🌿 Enjoy leave's last evening"
-    },
-    {
       "id": "news-3-days-1953",
       "at": "2026-12-15 19:54",
       "utc": "2026-12-15T11:54:52.962Z",
@@ -3874,6 +3868,12 @@
       "utc": "2026-12-22T08:54:32.625Z",
       "claimed": "cc-routine",
       "due": "2026-12-22 16:30"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-22 16:55",
+      "utc": "2026-12-22T08:55:02.212Z",
+      "text": "Snack before you go\n🥛 Small yogurt, good protein\n🍊 An orange travels well\n🌇 Easy walk out after"
     }
   ]
 }
