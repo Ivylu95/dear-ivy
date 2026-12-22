@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-22T14:54:50.998Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 13,
+      "sent": 14,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-22 00:54",
-      "lastUtc": "2026-12-21T16:54:41.993Z"
+      "last": "2026-12-22 23:55",
+      "lastUtc": "2026-12-22T15:55:28.161Z"
     },
     "calories-check-1453": {
       "sent": 12,
@@ -3158,12 +3158,6 @@
       "text": "Snack before home\n🥚 Protein's light so far\n🍐 Grab a pear too\n🏕️ Camp day, refuel well"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-17 23:54",
-      "utc": "2026-12-17T15:54:52.949Z",
-      "text": "Mon to Thu so far\nYour lightest day this week 👏\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n🦵 Wed 1,811 / 150 · +461\n🍝 Thu ~1,300 / 0 · +100\n\nin / out · + over 1,200 · ~ some estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-18 08:54",
       "utc": "2026-12-18T00:54:33.068Z",
@@ -3874,6 +3868,12 @@
       "utc": "2026-12-22T15:55:01.781Z",
       "claimed": "cc-routine",
       "due": "2026-12-22 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-22 23:55",
+      "utc": "2026-12-22T15:55:28.161Z",
+      "text": "Monday and Tuesday so far\n\n🏋️ Mon ~1,794 / 200 · +394\n🍝 Tue 2,000 / 0 · +800\n\n🏃 Cardio today? Not logged yet\n\nin / out · + over 1,200 · ~ estimated"
     }
   ]
 }
