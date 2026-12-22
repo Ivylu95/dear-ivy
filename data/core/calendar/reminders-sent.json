@@ -3872,6 +3872,13 @@
     {
       "id": "calories-check-1453",
       "at": "2026-12-22 14:54",
+      "utc": "2026-12-22T06:54:24.383Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-22 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-22 14:54",
       "utc": "2026-12-22T06:54:48.128Z",
       "text": "Tuesday calories so far\n\n🍝 Eaten: 1,000, lunch included\n🔥 Room left: 200\n🍲 Soup tonight: 170 planned"
     }
