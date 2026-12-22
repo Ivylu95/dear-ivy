@@ -1303,6 +1303,27 @@
       "text": "ADHD intake at MWM today, 1 to 4 pm",
       "at": "2026-12-19 10:00",
       "set": "2026-12-04 09:10"
+    },
+    {
+      "id": "p1-plan-tonight",
+      "emoji": "📝",
+      "text": "P1 transition plan + a bit of lesson plan",
+      "at": "2026-12-20 19:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "elliot-ptc-tonight",
+      "emoji": "✍️",
+      "text": "Write Elliot's PTC comments tonight",
+      "at": "2026-12-20 19:53",
+      "set": "2026-12-20 14:45"
+    },
+    {
+      "id": "plans-last-push",
+      "emoji": "⚠️",
+      "text": "Last push: P1 plan, lesson plan, Elliot's PTC comments",
+      "at": "2026-12-20 21:53",
+      "set": "2026-12-20 14:45"
     }
   ]
 }

@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 12,
+      "sent": 13,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-21 21:54",
-      "lastUtc": "2026-12-21T13:54:39.487Z"
+      "last": "2026-12-22 21:54",
+      "lastUtc": "2026-12-22T13:54:50.087Z"
     },
     "kitchen-shut-10-s": {
       "sent": 12,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-20T13:54:50.557Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 8,
+      "sent": 9,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-21 21:54",
-      "lastUtc": "2026-12-21T13:54:40.535Z"
+      "last": "2026-12-22 21:54",
+      "lastUtc": "2026-12-22T13:54:51.281Z"
     },
     "news-3-stories": {
       "sent": 2,
@@ -3158,18 +3158,6 @@
       "text": "Snack before home\n🥚 Protein's light so far\n🍐 Grab a pear too\n🏕️ Camp day, refuel well"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-17 20:54",
-      "utc": "2026-12-17T12:54:50.242Z",
-      "text": "Meds before bed\n\n💊 Quick pill now\n🌙 Then lights out"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-17 20:54",
-      "utc": "2026-12-17T12:54:51.671Z",
-      "text": "Camp day, no WO booked\n\n🏋️ Any exercise today?\n🚶 Camp walking counts too"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-17 22:54",
       "utc": "2026-12-17T14:54:14.122Z",
@@ -3874,6 +3862,18 @@
       "utc": "2026-12-22T13:54:31.142Z",
       "claimed": "cc-routine",
       "due": "2026-12-22 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-22 21:54",
+      "utc": "2026-12-22T13:54:50.087Z",
+      "text": "Tonight's tablet time\n\n💊 One with some water\n🛏️ Then wind down"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-22 21:54",
+      "utc": "2026-12-22T13:54:51.281Z",
+      "text": "6am cardio, in your log\n\n🏃 Any other exercise today?\n👣 Short walks count"
     }
   ]
 }
