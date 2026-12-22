@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-21T16:54:41.993Z"
     },
     "calories-check-1453": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-21 14:54",
-      "lastUtc": "2026-12-21T06:54:55.301Z"
+      "last": "2026-12-22 14:54",
+      "lastUtc": "2026-12-22T06:54:48.128Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3165,12 +3165,6 @@
       "due": "2026-12-17 14:53"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-17 14:54",
-      "utc": "2026-12-17T06:54:53.267Z",
-      "text": "Thursday afternoon calories\n🍝 Eaten: ~1,300 so far\n🔥 Budget: ~100 over\n☕ Latte already counted in"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-17 16:54",
       "utc": "2026-12-17T08:54:13.903Z",
@@ -3874,6 +3868,12 @@
       "at": "2026-12-22 12:54",
       "utc": "2026-12-22T04:54:53.640Z",
       "text": "Lunch break, then log it\n🔥 400 in, 800 room left\n🐟 Salmon, eggs, roasted veg\n🌼 Eat slow, enjoy it"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-22 14:54",
+      "utc": "2026-12-22T06:54:48.128Z",
+      "text": "Tuesday calories so far\n\n🍝 Eaten: 1,000, lunch included\n🔥 Room left: 200\n🍲 Soup tonight: 170 planned"
     }
   ]
 }
