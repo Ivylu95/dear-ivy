@@ -3418,13 +3418,6 @@
     },
     {
       "id": "food-lunch-diet-s",
-      "at": "2026-12-19 12:54",
-      "utc": "2026-12-19T04:54:40.004Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-19 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
       "at": "2026-12-19 12:55",
       "utc": "2026-12-19T04:55:03.525Z",
       "text": "Lunch, when you're ready\n\nNothing logged yet today\nFull 1,200 room\nSomething simple and warm"
@@ -3874,6 +3867,13 @@
       "utc": "2026-12-22T00:54:22.879Z",
       "held": true,
       "why": "yesterday's workout already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-22 12:54",
+      "utc": "2026-12-22T04:54:21.403Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-22 12:53"
     }
   ]
 }
