@@ -3872,6 +3872,13 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-22 22:54",
+      "utc": "2026-12-22T14:54:21.998Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-22 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-22 22:54",
       "utc": "2026-12-22T14:54:50.998Z",
       "text": "Kitchen's closed, sip only water\n\n🏋️ Upper Body, 7:10am\n😴 Early one, sleep soon"
     }
