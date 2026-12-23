@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-23T14:54:48.407Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 14,
+      "sent": 15,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-22 23:55",
-      "lastUtc": "2026-12-22T15:55:28.161Z"
+      "last": "2026-12-23 23:54",
+      "lastUtc": "2026-12-23T15:54:57.201Z"
     },
     "calories-check-1453": {
       "sent": 13,
@@ -3203,12 +3203,6 @@
       "text": "Big day tomorrow\n\n🕐 Appointment, 1 to 4 pm\n🌙 Early night tonight"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-18 23:55",
-      "utc": "2026-12-18T15:55:01.433Z",
-      "text": "Mon to Fri so far\nFour classes in this week 💪\n\n🏋️ Mon 1,945 / 200 · +545\n🔥 Tue 2,000 / 200 · +600\n🦵 Wed 1,811 / 150 · +461\n🍝 Thu ~1,300 / 0 · +100\n🧹 Fri nothing logged yet\n\nin / out · + over 1,200 · ~ some estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-19 08:54",
       "utc": "2026-12-19T00:54:37.584Z",
@@ -3893,6 +3887,12 @@
       "utc": "2026-12-23T15:54:27.960Z",
       "claimed": "cc-routine",
       "due": "2026-12-23 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-23 23:54",
+      "utc": "2026-12-23T15:54:57.201Z",
+      "text": "Three days in, all logged 💪\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~1,700 / 150 · +350\n\nin / out · + over 1,200 · ~ estimated"
     }
   ]
 }
