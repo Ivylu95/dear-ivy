@@ -3197,20 +3197,6 @@
       "due": "2026-12-18 20:00"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-18 20:54",
-      "utc": "2026-12-18T12:54:50.958Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-18 20:53"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-18 20:54",
-      "utc": "2026-12-18T12:54:51.092Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-18 20:53"
-    },
-    {
       "id": "mwm-intake-eve",
       "at": "2026-12-18 20:55",
       "utc": "2026-12-18T12:55:15.223Z",
@@ -3893,6 +3879,20 @@
       "at": "2026-12-23 19:55",
       "utc": "2026-12-23T11:55:24.706Z",
       "text": "Tonight's one small ask: the assessment form\n📄 One text to get it sent over"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-23 20:54",
+      "utc": "2026-12-23T12:54:30.160Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-23 20:54",
+      "utc": "2026-12-23T12:54:30.239Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 20:53"
     }
   ]
 }
