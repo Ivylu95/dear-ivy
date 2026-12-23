@@ -3205,13 +3205,6 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-18 22:54",
-      "utc": "2026-12-18T14:54:22.718Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-18 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-18 22:54",
       "utc": "2026-12-18T14:54:50.831Z",
       "text": "Kitchen closed, 10 pm\n💧 Water from now\n🧹 Cleaning day, done\n🌙 Sleep well tonight"
     },
@@ -3893,6 +3886,13 @@
       "at": "2026-12-23 20:55",
       "utc": "2026-12-23T12:55:01.329Z",
       "text": "Upper body is logged ✅\n\n💪 Did you do more?\n🔢 Sets and reps, if any\n🚶 Walking counts"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-23 22:54",
+      "utc": "2026-12-23T14:54:20.379Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 22:00"
     }
   ]
 }
