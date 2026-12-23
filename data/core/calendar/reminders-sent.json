@@ -578,10 +578,10 @@
       "lastUtc": "2026-12-10T07:54:37.047Z"
     },
     "snack-before-home-s": {
-      "sent": 9,
+      "sent": 10,
       "first": "2026-12-10 16:54",
-      "last": "2026-12-22 16:55",
-      "lastUtc": "2026-12-22T08:55:02.212Z"
+      "last": "2026-12-23 16:54",
+      "lastUtc": "2026-12-23T08:54:49.246Z"
     },
     "food-dinner-diet-s": {
       "sent": 13,
@@ -3112,12 +3112,6 @@
       "text": "Your words for today\n\n✨ Versatile: good at many things\n\"She's so versatile in class.\"\n\n✨ Earnest: sincere and serious\n\"He gave an earnest apology.\"\n\n✨ Wholesome: good for you\n\"A wholesome weekend.\"\n\n💬 On the fence\nNot decided yet\n\n💬 Rise to the occasion\nDo well when it counts"
     },
     {
-      "id": "snack-before-home-s",
-      "at": "2026-12-16 16:54",
-      "utc": "2026-12-16T08:54:57.446Z",
-      "text": "Pre-home snack\n🍗 Protein's low today\n🍏 Pair it with fruit\n🦵 Legs tonight, fuel up"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-17 08:54",
       "utc": "2026-12-17T00:54:12.613Z",
@@ -3874,6 +3868,12 @@
       "utc": "2026-12-23T08:54:22.190Z",
       "claimed": "cc-routine",
       "due": "2026-12-23 16:30"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-23 16:54",
+      "utc": "2026-12-23T08:54:49.246Z",
+      "text": "Snack, then home\n🧀 A protein bite first\n🍇 Small fruit alongside\n🏋️ Upper Body day, recover well"
     }
   ]
 }
