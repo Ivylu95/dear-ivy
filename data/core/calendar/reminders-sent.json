@@ -3160,13 +3160,6 @@
     {
       "id": "food-dinner-diet-s",
       "at": "2026-12-18 18:54",
-      "utc": "2026-12-18T10:54:40.162Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-18 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-18 18:54",
       "utc": "2026-12-18T10:54:56.411Z",
       "text": "Dinner time, log it\n📝 Nothing logged yet today\n🥗 Tofu, eggs and greens\n🌱 Gentle choices, every bite"
     },
@@ -3874,6 +3867,13 @@
       "at": "2026-12-23 16:54",
       "utc": "2026-12-23T08:54:49.246Z",
       "text": "Snack, then home\n🧀 A protein bite first\n🍇 Small fruit alongside\n🏋️ Upper Body day, recover well"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-23 18:54",
+      "utc": "2026-12-23T10:54:40.439Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 18:53"
     }
   ]
 }
