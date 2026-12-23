@@ -3891,6 +3891,13 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-23 22:54",
+      "utc": "2026-12-23T14:54:20.379Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-23 22:54",
       "utc": "2026-12-23T14:54:48.407Z",
       "text": "Kitchen's off duty tonight\n\n💧 Water's still open\n🚴 Cycle class tomorrow, 7:30pm\n😴 Cosy up, sleep well"
     }
