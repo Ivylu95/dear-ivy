@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-23T08:54:49.246Z"
     },
     "food-dinner-diet-s": {
-      "sent": 13,
+      "sent": 14,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-22 18:54",
-      "lastUtc": "2026-12-22T10:54:45.221Z"
+      "last": "2026-12-23 18:54",
+      "lastUtc": "2026-12-23T10:54:56.751Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3158,12 +3158,6 @@
       "text": "Snack before heading home\n🥛 Protein first, any kind\n🍎 Then a fruit\n🧹 Cleaning day, refuel well"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-18 18:54",
-      "utc": "2026-12-18T10:54:56.411Z",
-      "text": "Dinner time, log it\n📝 Nothing logged yet today\n🥗 Tofu, eggs and greens\n🌱 Gentle choices, every bite"
-    },
-    {
       "id": "news-3-stories",
       "at": "2026-12-18 19:54",
       "utc": "2026-12-18T11:54:57.116Z",
@@ -3874,6 +3868,12 @@
       "utc": "2026-12-23T10:54:40.439Z",
       "claimed": "cc-routine",
       "due": "2026-12-23 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-23 18:54",
+      "utc": "2026-12-23T10:54:56.751Z",
+      "text": "Dinner shake's in, nice one\n\n🔥 ~1,700 in today\n🥣 Still hungry? Clear soup\n🌿 Slow sips, easy evening"
     }
   ]
 }
