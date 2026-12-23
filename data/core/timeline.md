@@ -81,3 +81,4 @@ _Anything marked `[inferred]` is my reading, not her words._
 | unknown (told 2026-12-04) | event | `therapy` | Named past verbal and physical abuse by Joel; when not yet known | → data/core/people/joel.md |
 | 2026-12-04 (told 2026-12-04) | update | `therapy` · `adhd` | Del says she spirals when there's nothing to spiral about; she wonders if it's ADHD or protecting herself from closeness | → data/therapy/adhd/to_tell_mwm.md |
 | 2026-12-18 | question | `adhd` | Asked how often people with and without ADHD lose their keys | → data/core/journal/2026-12-18.md |
+| 2026-12-23 | question | `adhd` | Asked whether people with autism and ADHD feel emotions more strongly | → data/core/journal/2026-12-23.md |
