@@ -3406,13 +3406,6 @@
     {
       "id": "food-lunch-diet-s",
       "at": "2026-12-20 12:54",
-      "utc": "2026-12-20T04:54:37.314Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-20 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-20 12:54",
       "utc": "2026-12-20T04:54:57.643Z",
       "text": "Lunch time, whenever you can\nNothing in yet today\nFull 1,200 room\nA small steady plate"
     },
@@ -3874,6 +3867,13 @@
       "utc": "2026-12-23T00:55:08.543Z",
       "held": true,
       "why": "yesterday's workout is on her calendar; logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-23 12:54",
+      "utc": "2026-12-23T04:54:26.782Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 12:53"
     }
   ]
 }
