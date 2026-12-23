@@ -3160,13 +3160,6 @@
     {
       "id": "calories-check-1453",
       "at": "2026-12-18 14:54",
-      "utc": "2026-12-18T06:54:15.011Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-18 14:53"
-    },
-    {
-      "id": "calories-check-1453",
-      "at": "2026-12-18 14:54",
       "utc": "2026-12-18T06:54:22.890Z",
       "text": "Friday afternoon calories\n🍽️ Eaten: nothing logged yet\n🔥 Room left: full 1,200\n📋 Planned: nothing pre-logged"
     },
@@ -3874,6 +3867,13 @@
       "at": "2026-12-23 13:55",
       "utc": "2026-12-23T05:55:48.412Z",
       "text": "Lunch is logged, lovely\n🥗 Salad's in, thank you\n🔥 ~1,520 in, shake included\n🌷 Hungry later? Eat something kind"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-23 14:54",
+      "utc": "2026-12-23T06:54:35.157Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 14:53"
     }
   ]
 }
