@@ -602,10 +602,10 @@
       "lastUtc": "2026-12-23T12:54:59.995Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 13,
+      "sent": 14,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-22 22:54",
-      "lastUtc": "2026-12-22T14:54:50.998Z"
+      "last": "2026-12-23 22:54",
+      "lastUtc": "2026-12-23T14:54:48.407Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 14,
@@ -3210,12 +3210,6 @@
       "due": "2026-12-18 22:00"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-18 22:54",
-      "utc": "2026-12-18T14:54:50.831Z",
-      "text": "Kitchen closed, 10 pm\n💧 Water from now\n🧹 Cleaning day, done\n🌙 Sleep well tonight"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-18 23:55",
       "utc": "2026-12-18T15:55:01.433Z",
@@ -3893,6 +3887,12 @@
       "at": "2026-12-23 20:55",
       "utc": "2026-12-23T12:55:01.329Z",
       "text": "Upper body is logged ✅\n\n💪 Did you do more?\n🔢 Sets and reps, if any\n🚶 Walking counts"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-23 22:54",
+      "utc": "2026-12-23T14:54:48.407Z",
+      "text": "Kitchen's off duty tonight\n\n💧 Water's still open\n🚴 Cycle class tomorrow, 7:30pm\n😴 Cosy up, sleep well"
     }
   ]
 }
