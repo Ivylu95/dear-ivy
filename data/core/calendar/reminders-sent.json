@@ -3567,13 +3567,6 @@
     },
     {
       "id": "food-lunch-diet-s",
-      "at": "2026-12-21 12:54",
-      "utc": "2026-12-21T04:54:19.241Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-21 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
       "at": "2026-12-21 13:54",
       "utc": "2026-12-21T05:54:38.961Z",
       "claimed": "cc-routine",
@@ -3872,6 +3865,13 @@
       "id": "food-lunch-diet-s",
       "at": "2026-12-23 12:54",
       "utc": "2026-12-23T04:54:26.782Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-23 13:54",
+      "utc": "2026-12-23T05:54:35.006Z",
       "claimed": "cc-routine",
       "due": "2026-12-23 12:53"
     }
