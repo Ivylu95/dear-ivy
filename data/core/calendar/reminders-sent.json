@@ -3114,13 +3114,6 @@
     {
       "id": "snack-before-home-s",
       "at": "2026-12-16 16:54",
-      "utc": "2026-12-16T08:54:19.042Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-16 16:30"
-    },
-    {
-      "id": "snack-before-home-s",
-      "at": "2026-12-16 16:54",
       "utc": "2026-12-16T08:54:57.446Z",
       "text": "Pre-home snack\n🍗 Protein's low today\n🍏 Pair it with fruit\n🦵 Legs tonight, fuel up"
     },
@@ -3874,6 +3867,13 @@
       "at": "2026-12-23 14:55",
       "utc": "2026-12-23T06:55:08.584Z",
       "text": "Wednesday's calories so far\n\n🥗 Eaten: ~1,700, dinner included\n🔥 Limit: ~500 past 1,200\n📋 Planned: nothing else logged"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-23 16:54",
+      "utc": "2026-12-23T08:54:22.190Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-23 16:30"
     }
   ]
 }
