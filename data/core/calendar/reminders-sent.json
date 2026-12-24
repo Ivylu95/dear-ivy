@@ -3950,6 +3950,27 @@
       "at": "2026-12-24 18:55",
       "utc": "2026-12-24T10:55:08.080Z",
       "text": "Pita night, log when eaten\n🔥 1,110 in so far\n🚴 Ride's at 7:30, eat easy\n🌟 Slow bites, enjoy every one"
+    },
+    {
+      "id": "prudential-1953",
+      "at": "2026-12-24 19:54",
+      "utc": "2026-12-24T11:54:45.448Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-24 19:53"
+    },
+    {
+      "id": "words-3-days-adv",
+      "at": "2026-12-24 19:54",
+      "utc": "2026-12-24T11:54:45.563Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-24 19:53"
+    },
+    {
+      "id": "news-3-stories",
+      "at": "2026-12-24 19:54",
+      "utc": "2026-12-24T11:54:45.664Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-24 19:53"
     }
   ]
 }
