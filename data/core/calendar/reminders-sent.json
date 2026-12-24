@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 13,
+      "sent": 14,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-23 13:55",
-      "lastUtc": "2026-12-23T05:55:48.412Z"
+      "last": "2026-12-24 12:55",
+      "lastUtc": "2026-12-24T04:55:06.227Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -750,6 +750,12 @@
       "first": "2026-12-23 19:55",
       "last": "2026-12-23 19:55",
       "lastUtc": "2026-12-23T11:55:24.706Z"
+    },
+    "prudential-1253": {
+      "sent": 1,
+      "first": "2026-12-24 12:55",
+      "last": "2026-12-24 12:55",
+      "lastUtc": "2026-12-24T04:55:04.942Z"
     }
   },
   "sent": [
@@ -3138,12 +3144,6 @@
       "why": "workout on her calendar; logged"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-18 12:55",
-      "utc": "2026-12-18T04:55:11.030Z",
-      "text": "Cleaning day lunch, log it\n🔥 Full 1,200 room, nothing logged\n🥚 Eggs or soup, steady fuel\n🌱 Slow bites, kind choices"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-18 16:54",
       "utc": "2026-12-18T08:54:33.497Z",
@@ -3900,6 +3900,18 @@
       "utc": "2026-12-24T04:54:29.215Z",
       "claimed": "cc-routine",
       "due": "2026-12-24 12:53"
+    },
+    {
+      "id": "prudential-1253",
+      "at": "2026-12-24 12:55",
+      "utc": "2026-12-24T04:55:04.942Z",
+      "text": "Prudential payment, do it now\n💳 Pay by 2 pm today\n⏳ About an hour left"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-24 12:55",
+      "utc": "2026-12-24T04:55:06.227Z",
+      "text": "Lunch is in, thanks\n🔥 1,110 in, 90 left\n🍳 Dinner idea: your egg pita\n🌿 Savour each bite tonight"
     }
   ]
 }
