@@ -3229,13 +3229,6 @@
     {
       "id": "food-dinner-diet-s",
       "at": "2026-12-19 18:54",
-      "utc": "2026-12-19T10:54:31.356Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-19 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-19 18:54",
       "utc": "2026-12-19T10:54:51.870Z",
       "text": "Dinner, whenever you're ready\nNothing logged yet today\nSomething warm and simple\nEat kindly, no rush"
     },
@@ -3950,6 +3943,13 @@
       "at": "2026-12-24 16:54",
       "utc": "2026-12-24T08:54:52.301Z",
       "text": "Snack, then off you go\n🥚 Boiled egg or yogurt\n🍌 Banana for the ride\n🚴 Spin at 7:30 tonight"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-24 18:54",
+      "utc": "2026-12-24T10:54:36.226Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-24 18:53"
     }
   ]
 }
