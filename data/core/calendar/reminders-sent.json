@@ -3230,13 +3230,6 @@
     {
       "id": "calories-check-1453",
       "at": "2026-12-19 14:54",
-      "utc": "2026-12-19T06:54:26.047Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-19 14:53"
-    },
-    {
-      "id": "calories-check-1453",
-      "at": "2026-12-19 14:54",
       "utc": "2026-12-19T06:54:54.331Z",
       "text": "Saturday afternoon calories\n🍽️ Nothing logged today yet\n🔥 Your 1,200 is all there\n📋 Nothing pre-logged either"
     },
@@ -3912,6 +3905,27 @@
       "at": "2026-12-24 12:55",
       "utc": "2026-12-24T04:55:06.227Z",
       "text": "Lunch is in, thanks\n🔥 1,110 in, 90 left\n🍳 Dinner idea: your egg pita\n🌿 Savour each bite tonight"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-24 14:54",
+      "utc": "2026-12-24T06:54:35.204Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-24 14:53"
+    },
+    {
+      "id": "adhd-results-fu1",
+      "at": "2026-12-24 14:54",
+      "utc": "2026-12-24T06:54:35.301Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-24 13:53"
+    },
+    {
+      "id": "fitxpo-thu",
+      "at": "2026-12-24 14:54",
+      "utc": "2026-12-24T06:54:35.395Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-24 13:53"
     }
   ]
 }
