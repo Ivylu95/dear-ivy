@@ -596,16 +596,16 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 14,
+      "sent": 15,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-23 20:54",
-      "lastUtc": "2026-12-23T12:54:59.995Z"
+      "last": "2026-12-24 22:55",
+      "lastUtc": "2026-12-24T14:55:11.756Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 14,
+      "sent": 15,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-23 22:54",
-      "lastUtc": "2026-12-23T14:54:48.407Z"
+      "last": "2026-12-24 22:55",
+      "lastUtc": "2026-12-24T14:55:10.347Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 15,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-20T13:54:50.557Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 10,
+      "sent": 11,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-23 20:55",
-      "lastUtc": "2026-12-23T12:55:01.329Z"
+      "last": "2026-12-24 22:55",
+      "lastUtc": "2026-12-24T14:55:12.822Z"
     },
     "news-3-stories": {
       "sent": 3,
@@ -3233,24 +3233,6 @@
       "text": "Lunch, when you're ready\n\nNothing logged yet today\nFull 1,200 room\nSomething simple and warm"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-19 20:54",
-      "utc": "2026-12-19T12:54:54.463Z",
-      "text": "Night pill now\n\nThen rest gently"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-19 20:54",
-      "utc": "2026-12-19T12:54:55.741Z",
-      "text": "CrewFit this morning, counted\n\nAnything else today?\nA walk counts too"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-19 22:55",
-      "utc": "2026-12-19T14:55:14.141Z",
-      "text": "Kitchen's closed now\nJust water from here\nRest when you're ready"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-19 23:54",
       "utc": "2026-12-19T15:54:47.796Z",
@@ -3995,6 +3977,24 @@
       "utc": "2026-12-24T14:54:32.906Z",
       "claimed": "cc-routine",
       "due": "2026-12-24 20:53"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-24 22:55",
+      "utc": "2026-12-24T14:55:10.347Z",
+      "text": "Kitchen's tucked in too\n\n💧 Thirsty? Plain water\n⏰ Sunrise run, 5:30am\n😴 Off to bed soon"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-24 22:55",
+      "utc": "2026-12-24T14:55:11.756Z",
+      "text": "Your evening tablet\n\n💊 Antidepressant, before you sleep\n🛏️ Then snuggle in"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-24 22:55",
+      "utc": "2026-12-24T14:55:12.822Z",
+      "text": "Tonight's cycle class, counted 🚴\n\n👟 Any extra exercise today?\n📝 Add sets, or a walk"
     }
   ]
 }
