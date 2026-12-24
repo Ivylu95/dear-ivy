@@ -252,6 +252,20 @@
       "text": "Last call: read the Fitxpo schedule email tonight",
       "at": "2026-12-27 19:53",
       "set": "2026-12-21 09:00"
+    },
+    {
+      "id": "prudential-1253",
+      "emoji": "⚠️",
+      "text": "Pay your Prudential payment before 2 pm",
+      "at": "2026-12-24 12:53",
+      "set": "2026-12-24 09:35"
+    },
+    {
+      "id": "prudential-1953",
+      "emoji": "🌙",
+      "text": "Prudential payment: last chance tonight",
+      "at": "2026-12-24 19:53",
+      "set": "2026-12-24 09:35"
     }
   ]
 }

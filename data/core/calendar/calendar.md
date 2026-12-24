@@ -55,6 +55,7 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-12-21 | Print posters and decorate classroom (lunch break); clean bedroom and pack for JB trip (evening) | Told 2026-12-20 |
 | 2026-12-23 | Ask Joel to send his assessment form | Told 2026-12-20 |
 | 2026-12-24 | Follow up on ADHD assessment results (done 2026-12-19; results in 4 to 6 weeks) | Told 2026-12-20 |
+| 2026-12-24 | Make Prudential payment: before 2 pm, latest tonight | Told 2026-12-24 |
 | 2026-12-26 | Book next week's therapy session with Asess; drop off ADHD form at that visit | Told 2026-12-20 |
 | 2026-12-27 | Read the Fitxpo schedule email, latest by Sunday (reminders from Thu 24 Dec) | Told 2026-12-21 |
 | 2027-01-18 | Follow up on ADHD results again (4 weeks after 2026-12-19 is 16 Jan) | Told 2026-12-20 |
