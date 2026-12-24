@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 12,
+      "sent": 13,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-23 08:55",
-      "lastUtc": "2026-12-23T00:55:09.575Z"
+      "last": "2026-12-24 08:55",
+      "lastUtc": "2026-12-24T00:55:21.407Z"
     }
   },
   "sent": [
@@ -218,12 +218,6 @@
     },
     {
       "id": "morning-update-5",
-      "at": "2026-12-18 08:56",
-      "utc": "2026-12-18T00:56:06.297Z",
-      "text": "Fri 18 Dec\n\n🧹 MLK spring cleaning today\n📋 Tomorrow 1pm: your appointment\n📝 Notes for it, in chat\n\n⛺ How was K2 Camp?\n🔁 Change? Link below"
-    },
-    {
-      "id": "morning-update-5",
       "at": "2026-12-19 08:56",
       "utc": "2026-12-19T00:56:42.144Z",
       "text": "Sat 19 Dec\n\n🏋️ 8:15am: CrewFit\n📋 1pm: your appointment\n📝 Your notes, ready in chat\n\n🎓 Mon: class promotion day\n🔧 Edits? The link's here"
@@ -252,6 +246,12 @@
       "at": "2026-12-23 08:55",
       "utc": "2026-12-23T00:55:09.575Z",
       "text": "Wed 23 Dec\n\n🏋️ 7:10am: Upper Body\n📄 Tonight: ask for the form\n\n❄️ Tomorrow: BFT freeze starts\n\n😴 Sleep and body, both okay?\n✏️ Change? Tap below"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-24 08:55",
+      "utc": "2026-12-24T00:55:21.407Z",
+      "text": "Thu 24 Dec\n\n❄️ 11am: BFT freeze starts\n🚴 7:30pm: Cycle class\n📩 Fitxpo email, one follow-up\n\n🏃 Tomorrow 5:30am: sunrise run\n✏️ Edit? Link's below"
     }
   ]
 }
