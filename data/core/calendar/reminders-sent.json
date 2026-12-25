@@ -602,10 +602,10 @@
       "lastUtc": "2026-12-25T12:55:06.003Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 15,
+      "sent": 16,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-24 22:55",
-      "lastUtc": "2026-12-24T14:55:10.347Z"
+      "last": "2026-12-25 22:54",
+      "lastUtc": "2026-12-25T14:54:59.358Z"
     },
     "week-cal-in-out-3-s": {
       "sent": 16,
@@ -3291,12 +3291,6 @@
       "text": "Last push tonight\n\nP1 plan\nLesson plan\nPTC comments"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-20 22:54",
-      "utc": "2026-12-20T14:54:33.131Z",
-      "text": "Kitchen's done for tonight\nWater if you're thirsty\nGo gently, sleep well"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-20 23:55",
       "utc": "2026-12-20T15:55:29.014Z",
@@ -4014,6 +4008,12 @@
       "utc": "2026-12-25T14:54:48.226Z",
       "claimed": "cc-routine",
       "due": "2026-12-25 22:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-25 22:54",
+      "utc": "2026-12-25T14:54:59.358Z",
+      "text": "Kitchen's closed, birthday eve\n\n🎒 JB bag by the door\n💧 Just water now\n😴 Sleep well tonight"
     }
   ]
 }
