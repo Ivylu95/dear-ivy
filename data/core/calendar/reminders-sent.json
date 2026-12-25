@@ -578,10 +578,10 @@
       "lastUtc": "2026-12-10T07:54:37.047Z"
     },
     "snack-before-home-s": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-10 16:54",
-      "last": "2026-12-24 16:54",
-      "lastUtc": "2026-12-24T08:54:52.301Z"
+      "last": "2026-12-25 16:54",
+      "lastUtc": "2026-12-25T08:54:51.424Z"
     },
     "food-dinner-diet-s": {
       "sent": 15,
@@ -3148,12 +3148,6 @@
       "text": "Your words for today\n\n✨ Versatile: good at many things\n\"She's so versatile in class.\"\n\n✨ Earnest: sincere and serious\n\"He gave an earnest apology.\"\n\n✨ Wholesome: good for you\n\"A wholesome weekend.\"\n\n💬 On the fence\nNot decided yet\n\n💬 Rise to the occasion\nDo well when it counts"
     },
     {
-      "id": "snack-before-home-s",
-      "at": "2026-12-18 16:55",
-      "utc": "2026-12-18T08:55:03.704Z",
-      "text": "Snack before heading home\n🥛 Protein first, any kind\n🍎 Then a fruit\n🧹 Cleaning day, refuel well"
-    },
-    {
       "id": "news-3-stories",
       "at": "2026-12-18 19:54",
       "utc": "2026-12-18T11:54:57.116Z",
@@ -4014,6 +4008,12 @@
       "utc": "2026-12-25T08:54:25.636Z",
       "claimed": "cc-routine",
       "due": "2026-12-25 16:30"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-25 16:54",
+      "utc": "2026-12-25T08:54:51.424Z",
+      "text": "Christmas snack break\n\n🥣 Something with protein first\n🍐 Pear or any fruit\n🎬 Set for movie night"
     }
   ]
 }
