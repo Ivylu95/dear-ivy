@@ -60,3 +60,4 @@ Check-in morning-update-5 (2026-12-18 08:56): How was K2 Camp? (with the update:
 Check-in morning-update-5 (2026-12-19 08:57): Morning update only (CrewFit this morning, her appointment at 1pm with notes waiting, promotion day Monday); no question
 Check-in morning-update-5 (2026-12-21 10:56): Morning update only (promotion day, workout tonight, posters then packing, Thursday next); no question
 Check-in morning-update-5 (2026-12-22 08:55): How did you sleep? (with the update: Cardio U this morning, Upper Body tomorrow at 7:10am)
+Check-in morning-update-5 (2026-12-23 08:55): Sleep and body, both okay? (with the update: Upper Body this morning, asking for the form tonight, BFT freeze tomorrow)
