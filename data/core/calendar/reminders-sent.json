@@ -3293,13 +3293,6 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-20 22:54",
-      "utc": "2026-12-20T14:54:11.961Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-20 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-20 22:54",
       "utc": "2026-12-20T14:54:33.131Z",
       "text": "Kitchen's done for tonight\nWater if you're thirsty\nGo gently, sleep well"
     },
@@ -4014,6 +4007,13 @@
       "at": "2026-12-25 20:55",
       "utc": "2026-12-25T12:55:07.386Z",
       "text": "Sunrise run, on your calendar 🌅\n\n📏 How far, how long?\n🤸 Anything else active today?"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-25 22:54",
+      "utc": "2026-12-25T14:54:48.226Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-25 22:00"
     }
   ]
 }
