@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 14,
+      "sent": 15,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-24 12:55",
-      "lastUtc": "2026-12-24T04:55:06.227Z"
+      "last": "2026-12-25 12:54",
+      "lastUtc": "2026-12-25T04:54:57.204Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3226,12 +3226,6 @@
       "text": "Your appointment is today, 1 to 4 pm. Give yourself time to get there, and go gently."
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-19 12:55",
-      "utc": "2026-12-19T04:55:03.525Z",
-      "text": "Lunch, when you're ready\n\nNothing logged yet today\nFull 1,200 room\nSomething simple and warm"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-20 08:54",
       "utc": "2026-12-20T00:54:34.942Z",
@@ -4014,6 +4008,12 @@
       "utc": "2026-12-25T04:54:22.583Z",
       "claimed": "cc-routine",
       "due": "2026-12-25 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-25 12:54",
+      "utc": "2026-12-25T04:54:57.204Z",
+      "text": "Pita lunch today, enjoy!\n\n🥚 Egg, ham, cheese inside\n🔥 ~520 in, ~680 left\n🍃 Stop when comfortably full"
     }
   ]
 }
