@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-24T15:55:05.215Z"
     },
     "calories-check-1453": {
-      "sent": 14,
+      "sent": 15,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-24 14:55",
-      "lastUtc": "2026-12-24T06:55:13.168Z"
+      "last": "2026-12-25 14:55",
+      "lastUtc": "2026-12-25T06:55:35.065Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3239,12 +3239,6 @@
       "text": "Lunch time, whenever you can\nNothing in yet today\nFull 1,200 room\nA small steady plate"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-20 14:55",
-      "utc": "2026-12-20T06:55:07.389Z",
-      "text": "Sunday afternoon calories\nNo food logged so far\nRoom left: all 1,200\nNothing planned in yet"
-    },
-    {
       "id": "feedback-sunday",
       "at": "2026-12-20 17:54",
       "utc": "2026-12-20T09:54:32.253Z",
@@ -4014,6 +4008,12 @@
       "utc": "2026-12-25T06:54:49.245Z",
       "claimed": "cc-routine",
       "due": "2026-12-25 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-25 14:55",
+      "utc": "2026-12-25T06:55:35.065Z",
+      "text": "Friday's calories at 3pm\n\n🥗 Eaten: nothing logged yet\n🥙 Pita lunch planned: ~520\n🔥 Room after that: ~680"
     }
   ]
 }
