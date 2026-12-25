@@ -3142,13 +3142,6 @@
       "text": "Your words for today\n\n✨ Versatile: good at many things\n\"She's so versatile in class.\"\n\n✨ Earnest: sincere and serious\n\"He gave an earnest apology.\"\n\n✨ Wholesome: good for you\n\"A wholesome weekend.\"\n\n💬 On the fence\nNot decided yet\n\n💬 Rise to the occasion\nDo well when it counts"
     },
     {
-      "id": "workout-catchup-cal-s",
-      "at": "2026-12-18 08:54",
-      "utc": "2026-12-18T00:54:33.068Z",
-      "held": true,
-      "why": "workout on her calendar; logged"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-18 16:54",
       "utc": "2026-12-18T08:54:33.497Z",
@@ -3995,6 +3988,13 @@
       "at": "2026-12-24 23:55",
       "utc": "2026-12-24T15:55:05.215Z",
       "text": "Four days in, Wed updated\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\nin / out · + over 1,200 · ~ estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-25 08:55",
+      "utc": "2026-12-25T00:55:21.193Z",
+      "held": true,
+      "why": "yesterday's workout is already logged"
     }
   ]
 }
