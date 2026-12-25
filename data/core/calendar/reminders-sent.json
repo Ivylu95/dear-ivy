@@ -3272,20 +3272,6 @@
       "due": "2026-12-20 21:53"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-20 21:54",
-      "utc": "2026-12-20T13:54:30.736Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-20 20:53"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-20 21:54",
-      "utc": "2026-12-20T13:54:30.793Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-20 20:53"
-    },
-    {
       "id": "plans-last-push",
       "at": "2026-12-20 21:54",
       "utc": "2026-12-20T13:54:30.850Z",
@@ -4014,6 +4000,20 @@
       "at": "2026-12-25 18:55",
       "utc": "2026-12-25T10:55:04.463Z",
       "text": "IKEA dinner tonight, log after\n\n🔥 ~1,140 in, 60 left\n🥦 Veg first, sauce light\n🎬 Savour it, then movie time"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-25 20:54",
+      "utc": "2026-12-25T12:54:31.569Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-25 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-25 20:54",
+      "utc": "2026-12-25T12:54:31.626Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-25 20:53"
     }
   ]
 }
