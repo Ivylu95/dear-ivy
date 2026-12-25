@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-25 18:54",
+  "sent_through": "2026-12-25 20:54",
   "send": "routine",
   "reminders": [
     {
@@ -189,13 +189,6 @@
       "set": "2026-12-16 07:20",
       "every": "3 days",
       "start": "2026-12-12 19:53"
-    },
-    {
-      "id": "ask-joel-form",
-      "emoji": "💬",
-      "text": "Ask Joel to send his assessment form",
-      "at": "2026-12-23 19:53",
-      "set": "2026-12-20 14:45"
     },
     {
       "id": "adhd-results-fu1",

@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 15,
+      "sent": 16,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-24 22:55",
-      "lastUtc": "2026-12-24T14:55:11.756Z"
+      "last": "2026-12-25 20:55",
+      "lastUtc": "2026-12-25T12:55:06.003Z"
     },
     "kitchen-shut-10-s": {
       "sent": 15,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-20T13:54:50.557Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 11,
+      "sent": 12,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-24 22:55",
-      "lastUtc": "2026-12-24T14:55:12.822Z"
+      "last": "2026-12-25 20:55",
+      "lastUtc": "2026-12-25T12:55:07.386Z"
     },
     "news-3-stories": {
       "sent": 3,
@@ -3285,18 +3285,6 @@
       "text": "Your week, Mon 14 to Sun 20 Dec\n\nMon: HIIT\nTue: HIIT\nWed: BFT strength\nThu: Summit class\nFri: nothing logged\n\nSat: CrewFit\nSun: nothing logged"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-20 21:54",
-      "utc": "2026-12-20T13:54:51.751Z",
-      "text": "Bedtime pill tonight\n\nThen rest easy"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-20 21:54",
-      "utc": "2026-12-20T13:54:52.722Z",
-      "text": "Nothing booked today\n\nDid you move today?\nWalks count too"
-    },
-    {
       "id": "plans-last-push",
       "at": "2026-12-20 21:54",
       "utc": "2026-12-20T13:54:53.682Z",
@@ -4014,6 +4002,18 @@
       "utc": "2026-12-25T12:54:31.626Z",
       "claimed": "cc-routine",
       "due": "2026-12-25 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-25 20:55",
+      "utc": "2026-12-25T12:55:06.003Z",
+      "text": "Last thing tonight\n\n💊 Antidepressant, sip of water\n😴 Sleep well after"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-25 20:55",
+      "utc": "2026-12-25T12:55:07.386Z",
+      "text": "Sunrise run, on your calendar 🌅\n\n📏 How far, how long?\n🤸 Anything else active today?"
     }
   ]
 }
