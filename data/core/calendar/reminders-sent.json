@@ -774,6 +774,12 @@
       "first": "2026-12-24 19:56",
       "last": "2026-12-24 19:56",
       "lastUtc": "2026-12-24T11:56:13.474Z"
+    },
+    "fitxpo-fri": {
+      "sent": 1,
+      "first": "2026-12-25 10:55",
+      "last": "2026-12-25 10:55",
+      "lastUtc": "2026-12-25T02:55:02.789Z"
     }
   },
   "sent": [
@@ -4002,6 +4008,12 @@
       "utc": "2026-12-25T02:54:23.628Z",
       "claimed": "cc-routine",
       "due": "2026-12-25 10:53"
+    },
+    {
+      "id": "fitxpo-fri",
+      "at": "2026-12-25 10:55",
+      "utc": "2026-12-25T02:55:02.789Z",
+      "text": "Got 5 mins for Fitxpo?\n\n📩 Read the schedule email\n📅 Do it by Sunday 27 Dec"
     }
   ]
 }
