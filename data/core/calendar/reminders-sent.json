@@ -3995,6 +3995,13 @@
       "utc": "2026-12-25T00:55:21.193Z",
       "held": true,
       "why": "yesterday's workout is already logged"
+    },
+    {
+      "id": "fitxpo-fri",
+      "at": "2026-12-25 10:54",
+      "utc": "2026-12-25T02:54:23.628Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-25 10:53"
     }
   ]
 }
