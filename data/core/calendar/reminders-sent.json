@@ -3149,13 +3149,6 @@
     },
     {
       "id": "snack-before-home-s",
-      "at": "2026-12-18 16:54",
-      "utc": "2026-12-18T08:54:33.497Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-18 16:30"
-    },
-    {
-      "id": "snack-before-home-s",
       "at": "2026-12-18 16:55",
       "utc": "2026-12-18T08:55:03.704Z",
       "text": "Snack before heading home\n🥛 Protein first, any kind\n🍎 Then a fruit\n🧹 Cleaning day, refuel well"
@@ -4014,6 +4007,13 @@
       "at": "2026-12-25 14:55",
       "utc": "2026-12-25T06:55:35.065Z",
       "text": "Friday's calories at 3pm\n\n🥗 Eaten: nothing logged yet\n🥙 Pita lunch planned: ~520\n🔥 Room after that: ~680"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-25 16:54",
+      "utc": "2026-12-25T08:54:25.636Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-25 16:30"
     }
   ]
 }
