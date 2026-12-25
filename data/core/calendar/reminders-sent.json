@@ -3240,13 +3240,6 @@
     },
     {
       "id": "food-dinner-diet-s",
-      "at": "2026-12-20 18:54",
-      "utc": "2026-12-20T10:54:49.445Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-20 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
       "at": "2026-12-20 18:55",
       "utc": "2026-12-20T10:55:08.295Z",
       "text": "Dinner time, no rush\nNothing logged so far today\nRoom for a warm meal\nGo gently tonight"
@@ -4014,6 +4007,13 @@
       "at": "2026-12-25 16:54",
       "utc": "2026-12-25T08:54:51.424Z",
       "text": "Christmas snack break\n\n🥣 Something with protein first\n🍐 Pear or any fruit\n🎬 Set for movie night"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-25 18:54",
+      "utc": "2026-12-25T10:54:31.507Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-25 18:53"
     }
   ]
 }
