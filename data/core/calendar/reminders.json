@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2026-12-26 18:54",
+  "sent_through": "2026-12-26 20:54",
   "send": "routine",
   "reminders": [
     {
@@ -231,13 +231,6 @@
       "text": "Last call: read the Fitxpo schedule email tonight",
       "at": "2026-12-27 19:53",
       "set": "2026-12-21 09:00"
-    },
-    {
-      "id": "prudential-1953",
-      "emoji": "🌙",
-      "text": "Prudential payment: last chance tonight",
-      "at": "2026-12-24 19:53",
-      "set": "2026-12-24 09:35"
     }
   ]
 }
