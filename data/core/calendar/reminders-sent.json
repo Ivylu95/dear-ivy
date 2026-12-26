@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 16,
+      "sent": 17,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-25 20:55",
-      "lastUtc": "2026-12-25T12:55:06.003Z"
+      "last": "2026-12-26 20:55",
+      "lastUtc": "2026-12-26T12:55:12.001Z"
     },
     "kitchen-shut-10-s": {
       "sent": 16,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-20T13:54:50.557Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 12,
+      "sent": 13,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-25 20:55",
-      "lastUtc": "2026-12-25T12:55:07.386Z"
+      "last": "2026-12-26 20:55",
+      "lastUtc": "2026-12-26T12:55:13.746Z"
     },
     "news-3-stories": {
       "sent": 3,
@@ -3396,18 +3396,6 @@
       "due": "2026-12-21 20:53"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-21 21:54",
-      "utc": "2026-12-21T13:54:39.487Z",
-      "text": "Pill before sleep\n\n💊 Quick one now\n🌙 Big day, all done"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-21 21:54",
-      "utc": "2026-12-21T13:54:40.535Z",
-      "text": "Two Hyper classes logged 💪\n\n🏋️ Anything else today?\n🚶 Even a stroll counts"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-21 22:54",
       "utc": "2026-12-21T14:54:35.029Z",
@@ -4052,6 +4040,18 @@
       "at": "2026-12-26 18:55",
       "utc": "2026-12-26T10:55:21.684Z",
       "text": "Birthday dinner time, enjoy it\n\n📝 Day's still blank, log after\n🐟 Grilled fish, greens, some rice\n🎂 Favourites first, unhurried"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-26 20:55",
+      "utc": "2026-12-26T12:55:12.001Z",
+      "text": "Saturday's bedtime tablet\n\n💊 Antidepressant, then teeth\n🌙 Cosy night ahead"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-26 20:55",
+      "utc": "2026-12-26T12:55:13.746Z",
+      "text": "Any movement this Saturday?\n\n🏋️ Which exercises, if any?\n🔢 Sets and reps too\n🚶 Walking around counts"
     }
   ]
 }
