@@ -3384,13 +3384,6 @@
     {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-22 00:54",
-      "utc": "2026-12-21T16:54:21.816Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-21 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-22 00:54",
       "utc": "2026-12-21T16:54:41.993Z",
       "text": "Monday so far\nClass done tonight 💪\n\n🏋️ Mon ~1,794 / 200 · +394\n\nin / out · + over 1,200 · ~ some estimated"
     },
@@ -4052,6 +4045,13 @@
       "at": "2026-12-26 22:54",
       "utc": "2026-12-26T14:54:59.633Z",
       "text": "Kitchen's done for tonight\n\n🎂 Birthday treats, all enjoyed\n💧 Only water from here\n😴 Rest up, JB tomorrow"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-26 23:54",
+      "utc": "2026-12-26T15:54:36.928Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-26 23:00"
     }
   ]
 }
