@@ -3469,13 +3469,6 @@
     {
       "id": "food-lunch-diet-s",
       "at": "2026-12-22 12:54",
-      "utc": "2026-12-22T04:54:21.403Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-22 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-22 12:54",
       "utc": "2026-12-22T04:54:53.640Z",
       "text": "Lunch break, then log it\n🔥 400 in, 800 room left\n🐟 Salmon, eggs, roasted veg\n🌼 Eat slow, enjoy it"
     },
@@ -4033,6 +4026,13 @@
       "at": "2026-12-26 10:54",
       "utc": "2026-12-26T02:54:52.272Z",
       "text": "Book next week's appointment today\n\n📅 Pick a day and time\n🚌 Quick to do on the way to JB"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-26 12:54",
+      "utc": "2026-12-26T04:54:51.170Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-26 12:53"
     }
   ]
 }
