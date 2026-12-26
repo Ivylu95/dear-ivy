@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 15,
+      "sent": 16,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-25 12:54",
-      "lastUtc": "2026-12-25T04:54:57.204Z"
+      "last": "2026-12-26 12:55",
+      "lastUtc": "2026-12-26T04:55:20.303Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3219,12 +3219,6 @@
       "text": "Your appointment is today, 1 to 4 pm. Give yourself time to get there, and go gently."
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-20 12:54",
-      "utc": "2026-12-20T04:54:57.643Z",
-      "text": "Lunch time, whenever you can\nNothing in yet today\nFull 1,200 room\nA small steady plate"
-    },
-    {
       "id": "feedback-sunday",
       "at": "2026-12-20 17:54",
       "utc": "2026-12-20T09:54:32.253Z",
@@ -4033,6 +4027,12 @@
       "utc": "2026-12-26T04:54:51.170Z",
       "claimed": "cc-routine",
       "due": "2026-12-26 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-26 12:55",
+      "utc": "2026-12-26T04:55:20.303Z",
+      "text": "Lunch time on JB day\n\n🔥 Nothing logged, 1,200 open\n🍲 Fish soup, extra veg?\n🌸 Share treats, savour them"
     }
   ]
 }
