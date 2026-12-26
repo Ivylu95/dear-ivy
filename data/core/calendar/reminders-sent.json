@@ -3384,20 +3384,6 @@
     {
       "id": "antidepressant-2053-s",
       "at": "2026-12-21 21:54",
-      "utc": "2026-12-21T13:54:21.176Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-21 20:53"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-21 21:54",
-      "utc": "2026-12-21T13:54:21.260Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-21 20:53"
-    },
-    {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-21 21:54",
       "utc": "2026-12-21T13:54:39.487Z",
       "text": "Pill before sleep\n\n💊 Quick one now\n🌙 Big day, all done"
     },
@@ -4052,6 +4038,20 @@
       "at": "2026-12-26 18:55",
       "utc": "2026-12-26T10:55:21.684Z",
       "text": "Birthday dinner time, enjoy it\n\n📝 Day's still blank, log after\n🐟 Grilled fish, greens, some rice\n🎂 Favourites first, unhurried"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-26 20:54",
+      "utc": "2026-12-26T12:54:34.715Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-26 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-26 20:54",
+      "utc": "2026-12-26T12:54:34.829Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-26 20:53"
     }
   ]
 }
