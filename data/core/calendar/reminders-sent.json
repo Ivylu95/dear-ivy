@@ -3344,13 +3344,6 @@
     },
     {
       "id": "food-dinner-diet-s",
-      "at": "2026-12-21 18:54",
-      "utc": "2026-12-21T10:54:44.768Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-21 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
       "at": "2026-12-21 18:55",
       "utc": "2026-12-21T10:55:07.733Z",
       "text": "Dinner check, log when eaten\n🔥 ~1,370 in, a bit over\n🥚 Eggs and veg, light\n🌿 Kind choices still count"
@@ -4052,6 +4045,13 @@
       "at": "2026-12-26 15:54",
       "utc": "2026-12-26T07:54:48.983Z",
       "text": "Fitxpo times, before Sunday ends\n\n📩 Open the schedule email\n⏳ Tomorrow is the last day"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-26 18:54",
+      "utc": "2026-12-26T10:54:48.539Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-26 18:53"
     }
   ]
 }
