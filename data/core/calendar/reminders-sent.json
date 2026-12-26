@@ -3304,13 +3304,6 @@
       "due": "2026-12-21 13:53"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-21 14:54",
-      "utc": "2026-12-21T06:54:31.367Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-21 14:53"
-    },
-    {
       "id": "posters-mon-lunch",
       "at": "2026-12-21 14:54",
       "utc": "2026-12-21T06:54:31.451Z",
@@ -4033,6 +4026,13 @@
       "at": "2026-12-26 12:55",
       "utc": "2026-12-26T04:55:20.303Z",
       "text": "Lunch time on JB day\n\n🔥 Nothing logged, 1,200 open\n🍲 Fish soup, extra veg?\n🌸 Share treats, savour them"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-26 14:54",
+      "utc": "2026-12-26T06:54:24.438Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-26 14:53"
     }
   ]
 }
