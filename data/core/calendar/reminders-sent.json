@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-25T08:54:51.424Z"
     },
     "food-dinner-diet-s": {
-      "sent": 16,
+      "sent": 17,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-25 18:55",
-      "lastUtc": "2026-12-25T10:55:04.463Z"
+      "last": "2026-12-26 18:55",
+      "lastUtc": "2026-12-26T10:55:21.684Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3343,12 +3343,6 @@
       "text": "Snack before home\n🥚 Yogurt or eggs first\n🍓 Then some fruit\n💪 Hyper tonight, eat now"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-21 18:55",
-      "utc": "2026-12-21T10:55:07.733Z",
-      "text": "Dinner check, log when eaten\n🔥 ~1,370 in, a bit over\n🥚 Eggs and veg, light\n🌿 Kind choices still count"
-    },
-    {
       "id": "news-3-stories",
       "at": "2026-12-21 19:55",
       "utc": "2026-12-21T11:55:50.185Z",
@@ -4052,6 +4046,12 @@
       "utc": "2026-12-26T10:54:48.539Z",
       "claimed": "cc-routine",
       "due": "2026-12-26 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-26 18:55",
+      "utc": "2026-12-26T10:55:21.684Z",
+      "text": "Birthday dinner time, enjoy it\n\n📝 Day's still blank, log after\n🐟 Grilled fish, greens, some rice\n🎂 Favourites first, unhurried"
     }
   ]
 }
