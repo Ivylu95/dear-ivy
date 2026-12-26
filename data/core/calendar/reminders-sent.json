@@ -4014,6 +4014,13 @@
       "utc": "2026-12-26T00:55:41.186Z",
       "held": true,
       "why": "yesterday's workout is on the calendar; logged"
+    },
+    {
+      "id": "book-therapy-asess",
+      "at": "2026-12-26 10:54",
+      "utc": "2026-12-26T02:54:38.773Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-26 10:53"
     }
   ]
 }
