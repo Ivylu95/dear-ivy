@@ -780,6 +780,12 @@
       "first": "2026-12-25 10:55",
       "last": "2026-12-25 10:55",
       "lastUtc": "2026-12-25T02:55:02.789Z"
+    },
+    "book-therapy-asess": {
+      "sent": 1,
+      "first": "2026-12-26 10:54",
+      "last": "2026-12-26 10:54",
+      "lastUtc": "2026-12-26T02:54:52.272Z"
     }
   },
   "sent": [
@@ -4021,6 +4027,12 @@
       "utc": "2026-12-26T02:54:38.773Z",
       "claimed": "cc-routine",
       "due": "2026-12-26 10:53"
+    },
+    {
+      "id": "book-therapy-asess",
+      "at": "2026-12-26 10:54",
+      "utc": "2026-12-26T02:54:52.272Z",
+      "text": "Book next week's appointment today\n\n📅 Pick a day and time\n🚌 Quick to do on the way to JB"
     }
   ]
 }
