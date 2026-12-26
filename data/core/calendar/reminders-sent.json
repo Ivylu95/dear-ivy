@@ -786,6 +786,12 @@
       "first": "2026-12-26 10:54",
       "last": "2026-12-26 10:54",
       "lastUtc": "2026-12-26T02:54:52.272Z"
+    },
+    "fitxpo-sat": {
+      "sent": 1,
+      "first": "2026-12-26 15:54",
+      "last": "2026-12-26 15:54",
+      "lastUtc": "2026-12-26T07:54:48.983Z"
     }
   },
   "sent": [
@@ -4033,6 +4039,12 @@
       "at": "2026-12-26 14:55",
       "utc": "2026-12-26T06:55:00.889Z",
       "text": "Saturday's calorie count\n\n🥗 Eaten: no meals logged\n🔥 Room left: full 1,200\n📋 Planned: nothing for later"
+    },
+    {
+      "id": "fitxpo-sat",
+      "at": "2026-12-26 15:54",
+      "utc": "2026-12-26T07:54:48.983Z",
+      "text": "Fitxpo times, before Sunday ends\n\n📩 Open the schedule email\n⏳ Tomorrow is the last day"
     }
   ]
 }
