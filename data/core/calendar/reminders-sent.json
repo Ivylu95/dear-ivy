@@ -3213,13 +3213,6 @@
       "text": "Your appointment is today, 1 to 4 pm. Give yourself time to get there, and go gently."
     },
     {
-      "id": "workout-catchup-cal-s",
-      "at": "2026-12-20 08:54",
-      "utc": "2026-12-20T00:54:34.942Z",
-      "held": true,
-      "why": "yesterday's workout is on her calendar; logged"
-    },
-    {
       "id": "food-lunch-diet-s",
       "at": "2026-12-20 12:54",
       "utc": "2026-12-20T04:54:57.643Z",
@@ -4014,6 +4007,13 @@
       "at": "2026-12-25 23:55",
       "utc": "2026-12-25T15:55:31.125Z",
       "text": "Five days in, today still open\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\n🎄 Fri ~1,141 so far · −59\n\n🍽️ Dinner, popcorn: not counted yet\n\n🌅 Sunrise run: distance and time?\n\nin / out · + over, − under 1,200 · ~ estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-26 08:55",
+      "utc": "2026-12-26T00:55:41.186Z",
+      "held": true,
+      "why": "yesterday's workout is on the calendar; logged"
     }
   ]
 }
