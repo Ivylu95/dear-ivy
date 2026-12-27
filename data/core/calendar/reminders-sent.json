@@ -3397,13 +3397,6 @@
     {
       "id": "food-dinner-diet-s",
       "at": "2026-12-22 18:54",
-      "utc": "2026-12-22T10:54:21.458Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-22 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-22 18:54",
       "utc": "2026-12-22T10:54:45.221Z",
       "text": "Dinner's already logged, thank you\n🔥 ~1,800 in today\n🍵 Supper's counted too\n🌱 Mindful bites, gently does it"
     },
@@ -4084,6 +4077,13 @@
       "at": "2026-12-27 17:54",
       "utc": "2026-12-27T09:54:58.949Z",
       "text": "Feedback for the week, copy and forward\nNothing new since last Sunday 👌\n\n📰 News: long, detailed, only what's relevant\n📅 \"This week\" = this week's special ones only\n✂️ Luna: always shorter, about 6 short lines\n🔗 No links to chats I've archived\n📱 Luna: short phrases, grouped, with gaps\n🏋️ Show my workouts next to my calories\n😊 An emoji on every Luna point\n⏰ Luna at the exact time I pick\n🍽️ Nudge me on food even if nothing's logged\n💬 Come back to a setup question if I switch topic\n🗓️ Look at my calendar and suggest reminders\n🔔 Show my reminders after any change\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations in a small table for my phone\n📨 \"Send it now\" means right now\n💾 Saving works on the first try\n🌙 Only my own things run in the background\n📱 Easy on my phone: lists, not wide tables\n🙈 No techy stuff in my chats\n🔒 Only my own notes get changed\n💬 All feedback goes to my Any Feedback chat"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-27 18:54",
+      "utc": "2026-12-27T10:54:40.582Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 18:53"
     }
   ]
 }
