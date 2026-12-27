@@ -3500,13 +3500,6 @@
     },
     {
       "id": "food-lunch-diet-s",
-      "at": "2026-12-23 12:54",
-      "utc": "2026-12-23T04:54:26.782Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-23 12:53"
-    },
-    {
-      "id": "food-lunch-diet-s",
       "at": "2026-12-23 13:54",
       "utc": "2026-12-23T05:54:35.006Z",
       "claimed": "cc-routine",
@@ -4084,6 +4077,13 @@
       "at": "2026-12-27 10:55",
       "utc": "2026-12-27T02:55:15.816Z",
       "text": "Fitxpo email, today's the day\n\n📩 Open the schedule email\n📝 Save your 9 Jan times\n⏰ 5 mins, before tonight"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-27 12:54",
+      "utc": "2026-12-27T04:54:35.437Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 12:53"
     }
   ]
 }
