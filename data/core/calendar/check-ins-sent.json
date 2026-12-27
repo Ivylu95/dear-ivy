@@ -38,10 +38,10 @@
       "lastUtc": "2026-12-10T02:20:27.806Z"
     },
     "morning-update-5": {
-      "sent": 15,
+      "sent": 16,
       "first": "2026-12-11 08:55",
-      "last": "2026-12-26 08:55",
-      "lastUtc": "2026-12-26T00:55:53.903Z"
+      "last": "2026-12-27 08:56",
+      "lastUtc": "2026-12-27T00:56:15.038Z"
     }
   },
   "sent": [
@@ -225,12 +225,6 @@
     },
     {
       "id": "morning-update-5",
-      "at": "2026-12-22 08:55",
-      "utc": "2026-12-22T00:55:03.839Z",
-      "text": "Tue 22 Dec\n\n🏋️ 6am: Cardio U\n📅 Tomorrow 7:10am: Upper Body\n\n😴 How did you sleep?\n✏️ Swap anything? Open the chat"
-    },
-    {
-      "id": "morning-update-5",
       "at": "2026-12-23 08:55",
       "utc": "2026-12-23T00:55:09.575Z",
       "text": "Wed 23 Dec\n\n🏋️ 7:10am: Upper Body\n📄 Tonight: ask for the form\n\n❄️ Tomorrow: BFT freeze starts\n\n😴 Sleep and body, both okay?\n✏️ Change? Tap below"
@@ -252,6 +246,12 @@
       "at": "2026-12-26 08:55",
       "utc": "2026-12-26T00:55:53.903Z",
       "text": "Sat 26 Dec, happy birthday\n\n🧳 JB trip, today and tomorrow\n📞 Book next week's appointment\n📧 Fitxpo email by tomorrow\n\n📅 Mon 10am: MLK BL\n✏️ Plans moved? Tap below"
+    },
+    {
+      "id": "morning-update-5",
+      "at": "2026-12-27 08:56",
+      "utc": "2026-12-27T00:56:15.038Z",
+      "text": "Sun 27 Dec\n\n🧳 JB trip, last day\n📧 Fitxpo email: read it today\n\n📅 Monday 10am: MLK BL\n\n😴 Sleep okay last night?\n✏️ Anything to change? Tap"
     }
   ]
 }

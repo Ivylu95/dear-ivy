@@ -704,10 +704,10 @@
       "lastUtc": "2026-12-18T12:55:15.223Z"
     },
     "workout-catchup-cal-s": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-19 08:55",
-      "last": "2026-12-21 09:55",
-      "lastUtc": "2026-12-21T01:55:53.189Z"
+      "last": "2026-12-27 08:56",
+      "lastUtc": "2026-12-27T00:56:14.078Z"
     },
     "mwm-intake-day": {
       "sent": 1,
@@ -4052,6 +4052,12 @@
       "at": "2026-12-26 23:55",
       "utc": "2026-12-26T15:55:11.023Z",
       "text": "Happy birthday! Your week so far\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\n🎄 Fri ~1,141 / run uncounted · −59\n🍽️ Fri dinner not counted\n\n🎂 Sat: nothing logged, all good\n\nin / out · + over, − under 1,200 · ~ estimated"
+    },
+    {
+      "id": "workout-catchup-cal-s",
+      "at": "2026-12-27 08:56",
+      "utc": "2026-12-27T00:56:14.078Z",
+      "text": "Did you move on Saturday?\n\n🚶 JB walking counts too\n🎂 Birthday rest? Say so\n🥗 Colourful plate at brunch"
     }
   ]
 }
