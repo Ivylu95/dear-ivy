@@ -1,6 +1,6 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-25T00:55:20.760Z",
+  "synced_at": "2026-12-27T00:55:41.880Z",
   "events": [
     {
       "start": "2026-12-24T11:00:00+08:00",
@@ -10,25 +10,11 @@
       "calendar": "primary"
     },
     {
-      "start": "2026-12-24T19:30:00+08:00",
-      "end": "2026-12-24T20:15:00+08:00",
-      "all_day": false,
-      "title": "Cycle - Rhythm 45",
-      "calendar": "primary"
-    },
-    {
-      "start": "2026-12-25T05:30:00+08:00",
-      "end": "2026-12-25T06:30:00+08:00",
-      "all_day": false,
-      "title": "[I] Sunrise run at Chinese Garden > Jap Garden",
-      "calendar": "Duck0 n xiaoyAyA"
-    },
-    {
-      "start": "2026-12-25",
-      "end": "2026-12-26",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
       "all_day": true,
-      "title": "Movie night H0ng0r G0mes",
-      "calendar": "Duck0 n xiaoyAyA"
+      "title": "Happy birthday!",
+      "calendar": "primary"
     },
     {
       "start": "2026-12-26",
@@ -91,6 +77,27 @@
       "end": "2027-01-02",
       "all_day": true,
       "title": "MLK no work",
+      "calendar": "primary"
+    },
+    {
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "all_day": true,
+      "title": "AL",
+      "calendar": "primary"
+    },
+    {
+      "start": "2027-01-09",
+      "end": "2027-01-11",
+      "all_day": true,
+      "title": "Fitxpo",
+      "calendar": "Duck0 n xiaoyAyA"
+    },
+    {
+      "start": "2027-01-09T09:00:00+08:00",
+      "end": "2027-01-10T16:00:00+08:00",
+      "all_day": false,
+      "title": "FitXpo Bootcamp Registration - Jan'27",
       "calendar": "primary"
     }
   ]
