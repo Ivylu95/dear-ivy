@@ -686,16 +686,16 @@
       "lastUtc": "2026-12-26T12:55:13.746Z"
     },
     "news-3-stories": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-18 19:55",
-      "last": "2026-12-24 19:56",
-      "lastUtc": "2026-12-24T11:56:15.957Z"
+      "last": "2026-12-27 19:55",
+      "lastUtc": "2026-12-27T11:55:59.209Z"
     },
     "words-3-days-adv": {
-      "sent": 3,
+      "sent": 4,
       "first": "2026-12-18 19:55",
-      "last": "2026-12-24 19:56",
-      "lastUtc": "2026-12-24T11:56:14.885Z"
+      "last": "2026-12-27 19:55",
+      "lastUtc": "2026-12-27T11:55:57.865Z"
     },
     "mwm-intake-eve": {
       "sent": 1,
@@ -798,6 +798,12 @@
       "first": "2026-12-27 10:55",
       "last": "2026-12-27 10:55",
       "lastUtc": "2026-12-27T02:55:15.816Z"
+    },
+    "fitxpo-sun-pm": {
+      "sent": 1,
+      "first": "2026-12-27 19:55",
+      "last": "2026-12-27 19:55",
+      "lastUtc": "2026-12-27T11:55:56.710Z"
     }
   },
   "sent": [
@@ -4105,6 +4111,24 @@
       "utc": "2026-12-27T11:54:51.216Z",
       "claimed": "cc-routine",
       "due": "2026-12-27 19:53"
+    },
+    {
+      "id": "fitxpo-sun-pm",
+      "at": "2026-12-27 19:55",
+      "utc": "2026-12-27T11:55:56.710Z",
+      "text": "Fitxpo email, last call tonight\n\n📩 Open the schedule email\n📸 Screenshot your 9 Jan times\n✅ Then it's off your list"
+    },
+    {
+      "id": "words-3-days-adv",
+      "at": "2026-12-27 19:55",
+      "utc": "2026-12-27T11:55:57.865Z",
+      "text": "Your words for tonight\nFive to end the week ✨\n\n✨ Cogent: clear and convincing\n\"She made a cogent case for more time.\"\n\n✨ Effusive: full of open praise\n\"The parents were effusive in their thanks.\"\n\n✨ Perfunctory: done with little care\n\"He gave a perfunctory nod.\"\n\n💬 A tall order\nSomething hard to do\n\n💬 Get to the crux of it\nReach the main point"
+    },
+    {
+      "id": "news-3-stories",
+      "at": "2026-12-27 19:55",
+      "utc": "2026-12-27T11:55:59.209Z",
+      "text": "Your news for Sunday night\n3 stories, with the full picture 🗞️\n\n🛃 Malaysia's immigration system went down on Saturday\nOn the morning of 26 December, Malaysia's immigration system stopped working at almost all of its 114 checkpoints. The two Johor land checkpoints were among the worst hit. The autogates and QR code passes failed, so officers had to clear people by hand. The trouble began at about 9.30am, and full service was back at 11.38am. The Causeway still took about an hour to cross in the early afternoon. The cause has not been confirmed.\nWhy it matters to you: before any JB trip, check the traffic, and keep your passport handy in case the QR code fails.\nSource: Malay Mail\n\n🔐 Data of 1.1 million people seen in NHG Health breach\nNHG Health is one of Singapore's public healthcare groups. Just before Christmas, it said someone had got into a system holding details of about 1.1 million people. The details include names, contact numbers, NRIC numbers and some health codes. NHG says medical records and bank details are kept in other systems and were not touched. Then on 26 December, Mount Alvernia Hospital said it is looking into an IT security incident too. It has not said if patient data was affected.\nWhy it matters to you: be careful with calls or texts that say they are from a hospital or the government. Don't tap links or share codes.\nSource: Sulat News, Mothership, Yahoo News\n\n⚖️ The new fair treatment law at work: where it stands\nSingapore has passed a Workplace Fairness Act, but it has not started yet. MOM is aiming for the end of 2027. It will make it against the law to treat workers unfairly for things like age, race, religion, pregnancy, caring for family, or a disability. It covers decisions like hiring and dismissal. Some guides say small companies may be left out at first, so that part is worth checking later. Until then, there are national guidelines on fair employment that bosses should follow.\nWhy it matters to you: good to know your rights as an employee before the law begins.\nSource: Singapore Statutes Online, Mayer Brown"
     }
   ]
 }
