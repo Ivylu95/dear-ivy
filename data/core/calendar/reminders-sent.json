@@ -3403,20 +3403,6 @@
     {
       "id": "antidepressant-2053-s",
       "at": "2026-12-22 21:54",
-      "utc": "2026-12-22T13:54:31.058Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-22 20:53"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-22 21:54",
-      "utc": "2026-12-22T13:54:31.142Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-22 20:53"
-    },
-    {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-22 21:54",
       "utc": "2026-12-22T13:54:50.087Z",
       "text": "Tonight's tablet time\n\n💊 One with some water\n🛏️ Then wind down"
     },
@@ -3425,13 +3411,6 @@
       "at": "2026-12-22 21:54",
       "utc": "2026-12-22T13:54:51.281Z",
       "text": "6am cardio, in your log\n\n🏃 Any other exercise today?\n👣 Short walks count"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-22 22:54",
-      "utc": "2026-12-22T14:54:21.998Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-22 22:00"
     },
     {
       "id": "kitchen-shut-10-s",
@@ -4129,6 +4108,34 @@
       "at": "2026-12-27 19:55",
       "utc": "2026-12-27T11:55:59.209Z",
       "text": "Your news for Sunday night\n3 stories, with the full picture 🗞️\n\n🛃 Malaysia's immigration system went down on Saturday\nOn the morning of 26 December, Malaysia's immigration system stopped working at almost all of its 114 checkpoints. The two Johor land checkpoints were among the worst hit. The autogates and QR code passes failed, so officers had to clear people by hand. The trouble began at about 9.30am, and full service was back at 11.38am. The Causeway still took about an hour to cross in the early afternoon. The cause has not been confirmed.\nWhy it matters to you: before any JB trip, check the traffic, and keep your passport handy in case the QR code fails.\nSource: Malay Mail\n\n🔐 Data of 1.1 million people seen in NHG Health breach\nNHG Health is one of Singapore's public healthcare groups. Just before Christmas, it said someone had got into a system holding details of about 1.1 million people. The details include names, contact numbers, NRIC numbers and some health codes. NHG says medical records and bank details are kept in other systems and were not touched. Then on 26 December, Mount Alvernia Hospital said it is looking into an IT security incident too. It has not said if patient data was affected.\nWhy it matters to you: be careful with calls or texts that say they are from a hospital or the government. Don't tap links or share codes.\nSource: Sulat News, Mothership, Yahoo News\n\n⚖️ The new fair treatment law at work: where it stands\nSingapore has passed a Workplace Fairness Act, but it has not started yet. MOM is aiming for the end of 2027. It will make it against the law to treat workers unfairly for things like age, race, religion, pregnancy, caring for family, or a disability. It covers decisions like hiring and dismissal. Some guides say small companies may be left out at first, so that part is worth checking later. Until then, there are national guidelines on fair employment that bosses should follow.\nWhy it matters to you: good to know your rights as an employee before the law begins.\nSource: Singapore Statutes Online, Mayer Brown"
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-27 22:54",
+      "utc": "2026-12-27T14:54:23.668Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 21:53"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-27 22:54",
+      "utc": "2026-12-27T14:54:23.725Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 22:00"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-27 22:54",
+      "utc": "2026-12-27T14:54:23.782Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-27 22:54",
+      "utc": "2026-12-27T14:54:23.839Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 20:53"
     }
   ]
 }
