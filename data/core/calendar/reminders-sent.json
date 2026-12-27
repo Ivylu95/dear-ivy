@@ -62,10 +62,10 @@
       "lastUtc": "2026-11-08T04:54:37.480Z"
     },
     "feedback-sunday": {
-      "sent": 7,
+      "sent": 8,
       "first": "2026-11-08 17:54",
-      "last": "2026-12-20 17:54",
-      "lastUtc": "2026-12-20T09:54:42.624Z"
+      "last": "2026-12-27 17:54",
+      "lastUtc": "2026-12-27T09:54:58.949Z"
     },
     "food-dinner": {
       "sent": 1,
@@ -1620,12 +1620,6 @@
       "at": "2026-11-21 23:55",
       "utc": "2026-11-21T15:55:21.227Z",
       "text": "Your week so far, Mon to Sat\nSix days logged, plus a morning HIIT 💪\n\n📅 Mon: in 2,130 · out 0 · balance 2,130 (930 over)\n📅 Tue: in 2,235 · out 200 · balance 2,035 (835 over)\n📅 Wed: in 2,925 · out 0 · balance 2,925 (1,725 over)\n📅 Thu: in 1,635 · out 200 · balance 1,435 (235 over)\n📅 Fri: in 2,115 · out 0 · balance 2,115 (915 over)\n📅 Sat so far: in 2,650 · out 200 · balance 2,450 (1,250 over)\n\nFri is now the whole day as you told it.\n~ some of this week is estimated"
-    },
-    {
-      "id": "feedback-sunday",
-      "at": "2026-11-22 17:55",
-      "utc": "2026-11-22T09:55:25.631Z",
-      "text": "Sunday feedback, all set to forward\nSame list as last week, nothing new added\n\n🏋️ Show my workouts with my calories\n😊 One emoji on each point Luna sends\n📱 Luna in short points, with space between\n⏰ Luna right on the time I choose\n🍽️ Food nudges even when nothing is logged\n💬 Keep a setup question open if I switch topic\n⏰ Reminders go at the exact time set\n🗓️ Suggest reminders from my calendar\n🔔 Show my reminders whenever one changes\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations as a small phone-sized table\n⏰ Messages on time, never an hour late\n📨 When I say send it now, send it now\n💾 Saves work the first time\n🌙 Only my own jobs run in the background\n📱 Phone-friendly: lists over wide tables\n🙈 Keep tech talk out of my chats\n🔒 Only my own notes ever get changed\n💬 Every bit of feedback goes to my Any Feedback chat"
     },
     {
       "id": "workout-week-cal",
@@ -4084,6 +4078,12 @@
       "utc": "2026-12-27T09:54:17.373Z",
       "claimed": "cc-routine",
       "due": "2026-12-27 17:00"
+    },
+    {
+      "id": "feedback-sunday",
+      "at": "2026-12-27 17:54",
+      "utc": "2026-12-27T09:54:58.949Z",
+      "text": "Feedback for the week, copy and forward\nNothing new since last Sunday 👌\n\n📰 News: long, detailed, only what's relevant\n📅 \"This week\" = this week's special ones only\n✂️ Luna: always shorter, about 6 short lines\n🔗 No links to chats I've archived\n📱 Luna: short phrases, grouped, with gaps\n🏋️ Show my workouts next to my calories\n😊 An emoji on every Luna point\n⏰ Luna at the exact time I pick\n🍽️ Nudge me on food even if nothing's logged\n💬 Come back to a setup question if I switch topic\n🗓️ Look at my calendar and suggest reminders\n🔔 Show my reminders after any change\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations in a small table for my phone\n📨 \"Send it now\" means right now\n💾 Saving works on the first try\n🌙 Only my own things run in the background\n📱 Easy on my phone: lists, not wide tables\n🙈 No techy stuff in my chats\n🔒 Only my own notes get changed\n💬 All feedback goes to my Any Feedback chat"
     }
   ]
 }
