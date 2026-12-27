@@ -792,6 +792,12 @@
       "first": "2026-12-26 15:54",
       "last": "2026-12-26 15:54",
       "lastUtc": "2026-12-26T07:54:48.983Z"
+    },
+    "fitxpo-sun-am": {
+      "sent": 1,
+      "first": "2026-12-27 10:55",
+      "last": "2026-12-27 10:55",
+      "lastUtc": "2026-12-27T02:55:15.816Z"
     }
   },
   "sent": [
@@ -4072,6 +4078,12 @@
       "utc": "2026-12-27T02:55:03.845Z",
       "claimed": "cc-routine",
       "due": "2026-12-27 10:53"
+    },
+    {
+      "id": "fitxpo-sun-am",
+      "at": "2026-12-27 10:55",
+      "utc": "2026-12-27T02:55:15.816Z",
+      "text": "Fitxpo email, today's the day\n\n📩 Open the schedule email\n📝 Save your 9 Jan times\n⏰ 5 mins, before tonight"
     }
   ]
 }
