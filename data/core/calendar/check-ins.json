@@ -4,15 +4,16 @@
   "send": "routine",
   "check_ins": [
     {
-      "id": "morning-update-5",
+      "id": "morning-update-6",
       "emoji": "🌅",
-      "text": "Morning update, VERY SHORT: 6 lines at most, each 5 words or fewer, one emoji each. Line 1: emoji + date. Then ONLY: today's events (or 'Nothing on'), the next 1 event only, special one-off reminders for today (never the daily repeating ones), and a one-word link line 'Change? Tap below'. Optionally one tiny question. No sentences, no explaining, no recap. Blank line only between the groups.",
+      "text": "Morning update, VERY SHORT: 6 lines at most, each 5 words or fewer, one emoji each. Line 1: emoji + date. Then ONLY: today's events (or 'Nothing on'), the next 1 event only, special one-off reminders for today (never the daily repeating ones), and a one-word link line 'Change? Tap below'. Optionally one tiny question. No sentences, no explaining, no recap. Blank line only between the groups. From Wed 30 Dec 2026, add one line: '🌱 Day N of 100' for her soft diet, counted from data/fitness/diet_100_days.md (failed days she told her add a day). One line only, no comments on her body.",
       "cron": "0 8 * * *",
       "reads": [
         "data/core/calendar/reminders.json",
-        "data/core/calendar/calendar.md"
+        "data/core/calendar/calendar.md",
+        "data/fitness/diet_100_days.md"
       ],
-      "set": "2026-12-10 10:40",
+      "set": "2026-12-27 09:30",
       "chat": {
         "url": "https://claude.ai/code/session_01RkebH4gsGcHpitnhd8CADi",
         "title": "🔔 Reminders + Telegram"

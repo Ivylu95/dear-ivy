@@ -1,0 +1,26 @@
+# My 100-day soft diet
+
+Her challenge, set 2026-12-27. Her words: *"start my 100 days soft diet on 30th. It should last 100 days. One day of failed diet will restart one more day"*.
+
+## The rules (hers)
+
+- **Start:** Wed 30 Dec 2026 (day 1).
+- **Length:** 100 good days.
+- **A failed day** adds one day to the end. A day fails if she goes over her 1,200 calorie limit, or if she does no workout that day. Active walking on the treadmill counts as a workout (told 2026-12-27).
+- Only she says whether a day failed. Nothing is assumed from silence.
+
+## How the count works
+
+- Day number today = days since 30 Dec 2026, minus the failed days so far, plus 1.
+- End date = 30 Dec 2026 + 99 days + one day for each failed day.
+- Her morning update shows *Day N of 100* from 30 Dec.
+
+## Failed days (newest last)
+
+| Date | What happened (her words) |
+|---|---|
+| | |
+
+## Notes
+
+- The day count is hers to correct at any time.

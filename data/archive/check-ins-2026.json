@@ -95,6 +95,22 @@
         "title": "🔔 Reminders + Telegram"
       },
       "ended": "2026-12-10"
+    },
+    {
+      "id": "morning-update-5",
+      "emoji": "🌅",
+      "text": "Morning update, VERY SHORT: 6 lines at most, each 5 words or fewer, one emoji each. Line 1: emoji + date. Then ONLY: today's events (or 'Nothing on'), the next 1 event only, special one-off reminders for today (never the daily repeating ones), and a one-word link line 'Change? Tap below'. Optionally one tiny question. No sentences, no explaining, no recap. Blank line only between the groups.",
+      "cron": "0 8 * * *",
+      "reads": [
+        "data/core/calendar/reminders.json",
+        "data/core/calendar/calendar.md"
+      ],
+      "set": "2026-12-10 10:40",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH4gsGcHpitnhd8CADi",
+        "title": "🔔 Reminders + Telegram"
+      },
+      "ended": "2026-12-27"
     }
   ]
 }
