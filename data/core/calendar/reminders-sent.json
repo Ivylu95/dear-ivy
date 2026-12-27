@@ -1623,13 +1623,6 @@
     },
     {
       "id": "feedback-sunday",
-      "at": "2026-11-22 17:54",
-      "utc": "2026-11-22T09:54:53.034Z",
-      "claimed": "cc-routine",
-      "due": "2026-11-22 17:00"
-    },
-    {
-      "id": "feedback-sunday",
       "at": "2026-11-22 17:55",
       "utc": "2026-11-22T09:55:25.631Z",
       "text": "Sunday feedback, all set to forward\nSame list as last week, nothing new added\n\n🏋️ Show my workouts with my calories\n😊 One emoji on each point Luna sends\n📱 Luna in short points, with space between\n⏰ Luna right on the time I choose\n🍽️ Food nudges even when nothing is logged\n💬 Keep a setup question open if I switch topic\n⏰ Reminders go at the exact time set\n🗓️ Suggest reminders from my calendar\n🔔 Show my reminders whenever one changes\n📊 Keep the 3-column table for ideas and reminders\n📊 Recommendations as a small phone-sized table\n⏰ Messages on time, never an hour late\n📨 When I say send it now, send it now\n💾 Saves work the first time\n🌙 Only my own jobs run in the background\n📱 Phone-friendly: lists over wide tables\n🙈 Keep tech talk out of my chats\n🔒 Only my own notes ever get changed\n💬 Every bit of feedback goes to my Any Feedback chat"
@@ -4084,6 +4077,13 @@
       "at": "2026-12-27 14:55",
       "utc": "2026-12-27T06:55:04.730Z",
       "text": "Sunday's 3pm calories\n\n🥗 Eaten: log still empty\n🔥 Left: all 1,200\n📋 Pre-logged: none yet"
+    },
+    {
+      "id": "feedback-sunday",
+      "at": "2026-12-27 17:54",
+      "utc": "2026-12-27T09:54:17.373Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 17:00"
     }
   ]
 }
