@@ -596,22 +596,22 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 17,
+      "sent": 18,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-26 20:55",
-      "lastUtc": "2026-12-26T12:55:12.001Z"
+      "last": "2026-12-27 23:55",
+      "lastUtc": "2026-12-27T15:55:24.522Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 17,
+      "sent": 18,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-26 22:54",
-      "lastUtc": "2026-12-26T14:54:59.633Z"
+      "last": "2026-12-27 23:55",
+      "lastUtc": "2026-12-27T15:55:27.939Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 18,
+      "sent": 19,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-26 23:55",
-      "lastUtc": "2026-12-26T15:55:11.023Z"
+      "last": "2026-12-27 23:55",
+      "lastUtc": "2026-12-27T15:55:29.120Z"
     },
     "calories-check-1453": {
       "sent": 17,
@@ -674,16 +674,16 @@
       "lastUtc": "2026-12-13T07:55:25.253Z"
     },
     "workout-week-cal-s": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-13 21:54",
-      "last": "2026-12-20 21:54",
-      "lastUtc": "2026-12-20T13:54:50.557Z"
+      "last": "2026-12-27 23:55",
+      "lastUtc": "2026-12-27T15:55:26.935Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 13,
+      "sent": 14,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-26 20:55",
-      "lastUtc": "2026-12-26T12:55:13.746Z"
+      "last": "2026-12-27 23:55",
+      "lastUtc": "2026-12-27T15:55:25.718Z"
     },
     "news-3-stories": {
       "sent": 4,
@@ -3401,30 +3401,6 @@
       "text": "Snack before you go\n🥛 Small yogurt, good protein\n🍊 An orange travels well\n🌇 Easy walk out after"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-22 21:54",
-      "utc": "2026-12-22T13:54:50.087Z",
-      "text": "Tonight's tablet time\n\n💊 One with some water\n🛏️ Then wind down"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-22 21:54",
-      "utc": "2026-12-22T13:54:51.281Z",
-      "text": "6am cardio, in your log\n\n🏃 Any other exercise today?\n👣 Short walks count"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-22 22:54",
-      "utc": "2026-12-22T14:54:50.998Z",
-      "text": "Kitchen's closed, sip only water\n\n🏋️ Upper Body, 7:10am\n😴 Early one, sleep soon"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-22 23:55",
-      "utc": "2026-12-22T15:55:28.161Z",
-      "text": "Monday and Tuesday so far\n\n🏋️ Mon ~1,794 / 200 · +394\n🍝 Tue 2,000 / 0 · +800\n\n🏃 Cardio today? Not logged yet\n\nin / out · + over 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-23 08:55",
       "utc": "2026-12-23T00:55:08.543Z",
@@ -4143,6 +4119,36 @@
       "utc": "2026-12-27T15:54:39.453Z",
       "claimed": "cc-routine",
       "due": "2026-12-27 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-27 23:55",
+      "utc": "2026-12-27T15:55:24.522Z",
+      "text": "Sunday night, tablet first\n\n💊 Antidepressant before bed\n🧳 Unpacking can wait"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-27 23:55",
+      "utc": "2026-12-27T15:55:25.718Z",
+      "text": "No class on your calendar\n\n🤸 What exercise today, if any?\n🔢 Sets and reps too\n🧳 JB walking counts"
+    },
+    {
+      "id": "workout-week-cal-s",
+      "at": "2026-12-27 23:55",
+      "utc": "2026-12-27T15:55:26.935Z",
+      "text": "Your week, Mon 21 to Sun 27 Dec\nFive days moving, nice one 💪\n\n🔥 Mon: BFT Hyper Mixed\n🏃 Tue: Cardio U\n🏋️ Wed: Upper Body strength\n🚴 Thu: Rhythm cycle\n🌅 Fri: sunrise run\n\n🎂 Sat: nothing logged\n🧳 Sun: nothing logged"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-27 23:55",
+      "utc": "2026-12-27T15:55:27.939Z",
+      "text": "Kitchen's shut, trip's done\n\n💧 Water only till morning\n📅 10am on your calendar tomorrow\n😴 Sleep well"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-27 23:55",
+      "utc": "2026-12-27T15:55:29.120Z",
+      "text": "The full week, Mon to Sun\n\n🏋️ Mon ~1,794 / 200 · +394\n🏃 Tue 2,000 / 200 · +600\n💪 Wed ~3,000 / 150 · +1,650\n🚴 Thu ~1,750 / 180 · +370\n🎄 Fri ~1,141 / run uncounted · −59\n🎂 Sat not logged\n🧳 Sun not logged\n\n⚖️ Week: ~9,685 in / 730 out\n\n📅 December, by week\n1️⃣ To 6th: ~13,594 / 1,780\n2️⃣ To 13th: ~17,354 / 950\n3️⃣ To 20th: ~7,056 / 550, part logged\n4️⃣ To 27th: ~9,685 / 730, part logged\n\n📝 Fri dinner, Sat, Sun: add any?\n\nin / out · + over, − under 1,200 · ~ estimated"
     }
   ]
 }
