@@ -4055,6 +4055,13 @@
     },
     {
       "id": "workout-catchup-cal-s",
+      "at": "2026-12-27 08:55",
+      "utc": "2026-12-27T00:55:36.655Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-27 08:53"
+    },
+    {
+      "id": "workout-catchup-cal-s",
       "at": "2026-12-27 08:56",
       "utc": "2026-12-27T00:56:14.078Z",
       "text": "Did you move on Saturday?\n\n🚶 JB walking counts too\n🎂 Birthday rest? Say so\n🥗 Colourful plate at brunch"
