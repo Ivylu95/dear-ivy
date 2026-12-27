@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 16,
+      "sent": 17,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-26 12:55",
-      "lastUtc": "2026-12-26T04:55:20.303Z"
+      "last": "2026-12-27 12:55",
+      "lastUtc": "2026-12-27T04:55:19.443Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3395,12 +3395,6 @@
       "why": "yesterday's workout already logged"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-22 12:54",
-      "utc": "2026-12-22T04:54:53.640Z",
-      "text": "Lunch break, then log it\n🔥 400 in, 800 room left\n🐟 Salmon, eggs, roasted veg\n🌼 Eat slow, enjoy it"
-    },
-    {
       "id": "calories-check-1453",
       "at": "2026-12-22 14:54",
       "utc": "2026-12-22T06:54:24.383Z",
@@ -4084,6 +4078,12 @@
       "utc": "2026-12-27T04:54:35.437Z",
       "claimed": "cc-routine",
       "due": "2026-12-27 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-27 12:55",
+      "utc": "2026-12-27T04:55:19.443Z",
+      "text": "Sunday lunch, what's on yours?\n\n🔥 Full 1,200 kcal room today\n🍗 Chicken rice, more cucumber\n🌻 Half veg keeps it light"
     }
   ]
 }
