@@ -42,6 +42,12 @@
       "first": "2026-12-11 08:55",
       "last": "2026-12-27 08:56",
       "lastUtc": "2026-12-27T00:56:15.038Z"
+    },
+    "morning-update-6": {
+      "sent": 1,
+      "first": "2026-12-28 12:56",
+      "last": "2026-12-28 12:56",
+      "lastUtc": "2026-12-28T04:56:05.923Z"
     }
   },
   "sent": [
@@ -252,6 +258,12 @@
       "at": "2026-12-27 08:56",
       "utc": "2026-12-27T00:56:15.038Z",
       "text": "Sun 27 Dec\n\n🧳 JB trip, last day\n📧 Fitxpo email: read it today\n\n📅 Monday 10am: MLK BL\n\n😴 Sleep okay last night?\n✏️ Anything to change? Tap"
+    },
+    {
+      "id": "morning-update-6",
+      "at": "2026-12-28 12:56",
+      "utc": "2026-12-28T04:56:05.923Z",
+      "text": "Mon 28 Dec\n\n🏫 MLK BL was 10am\n🦷 Tomorrow 8:30pm: dentist filling\n\n🧳 How was the JB trip?\n✏️ Change? Link's below"
     }
   ]
 }

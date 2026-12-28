@@ -32,6 +32,7 @@ _What lands badly, what she's asked you not to push on, what's raw at the moment
 
 ## Next session opens with
 
+Check-in morning-update-6 (2026-12-28 12:55): How was the JB trip? (with the update: MLK BL this morning, dentist tomorrow 8:30pm)
 Check-in morning-update-5 (2026-12-27 08:56): Sleep okay last night? (with the update: JB trip's last day, the Fitxpo email today, Monday 10am next)
 Check-in morning-update-3 (2026-12-10 08:58): Slept okay, and are claims on track for 4:15?
 Check-in afternoon (2026-11-18 16:56): How about two glasses before 6, then tell me?
