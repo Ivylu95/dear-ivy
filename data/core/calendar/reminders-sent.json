@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 17,
+      "sent": 18,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-27 12:55",
-      "lastUtc": "2026-12-27T04:55:19.443Z"
+      "last": "2026-12-28 12:55",
+      "lastUtc": "2026-12-28T04:55:47.557Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3401,12 +3401,6 @@
       "why": "yesterday's workout is on her calendar; logged"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-23 13:55",
-      "utc": "2026-12-23T05:55:48.412Z",
-      "text": "Lunch is logged, lovely\n🥗 Salad's in, thank you\n🔥 ~1,520 in, shake included\n🌷 Hungry later? Eat something kind"
-    },
-    {
       "id": "calories-check-1453",
       "at": "2026-12-23 14:54",
       "utc": "2026-12-23T06:54:35.157Z",
@@ -4169,6 +4163,12 @@
       "utc": "2026-12-28T04:54:38.278Z",
       "claimed": "cc-routine",
       "due": "2026-12-28 12:53"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-28 12:55",
+      "utc": "2026-12-28T04:55:47.557Z",
+      "text": "Monday lunch, time to eat!\n🍽️ Nothing in yet, 1,200 free\n🐟 Idea: fish, rice, greens\n🌼 Eat slowly, enjoy it"
     }
   ]
 }
