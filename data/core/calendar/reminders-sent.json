@@ -3589,20 +3589,6 @@
       "due": "2026-12-24 22:00"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-24 22:54",
-      "utc": "2026-12-24T14:54:32.814Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-24 20:53"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-24 22:54",
-      "utc": "2026-12-24T14:54:32.906Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-24 20:53"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-24 22:55",
       "utc": "2026-12-24T14:55:10.347Z",
@@ -4169,6 +4155,20 @@
       "at": "2026-12-28 18:54",
       "utc": "2026-12-28T10:54:54.992Z",
       "text": "Dinner's pencilled in, confirm after\n\n🔥 1,050 in, 150 left\n🥬 Greens too, sauce lighter\n🥢 Unrushed, one piece each time"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-28 20:54",
+      "utc": "2026-12-28T12:54:54.767Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-28 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-28 20:54",
+      "utc": "2026-12-28T12:54:54.829Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-28 20:53"
     }
   ]
 }
