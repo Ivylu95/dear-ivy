@@ -3403,13 +3403,6 @@
     {
       "id": "food-dinner-diet-s",
       "at": "2026-12-23 18:54",
-      "utc": "2026-12-23T10:54:40.439Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-23 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-23 18:54",
       "utc": "2026-12-23T10:54:56.751Z",
       "text": "Dinner shake's in, nice one\n\n🔥 ~1,700 in today\n🥣 Still hungry? Clear soup\n🌿 Slow sips, easy evening"
     },
@@ -4169,6 +4162,13 @@
       "at": "2026-12-28 17:54",
       "utc": "2026-12-28T09:54:45.753Z",
       "text": "Monday's nearly done, snack first\n\n🧆 Tofu, egg or milk\n🥝 Kiwi or a handful berries\n🏠 Then home to rest"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-28 18:54",
+      "utc": "2026-12-28T10:54:24.040Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-28 18:53"
     }
   ]
 }
