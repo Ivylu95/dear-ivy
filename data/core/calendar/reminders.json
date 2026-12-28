@@ -238,6 +238,15 @@
       "text": "Day 1 of 100 starts today: your soft diet",
       "at": "2026-12-30 07:53",
       "set": "2026-12-27 09:30"
+    },
+    {
+      "id": "ask-del-pics",
+      "emoji": "📸",
+      "text": "Ask Del about posting pics of us (stories or feed), and having Polaroids on the back of your phone or as a wallpaper",
+      "cron": "0 19 * * *",
+      "start": "2026-12-31 19:00",
+      "until": "2027-01-03",
+      "set": "2026-12-28 11:50"
     }
   ]
 }
