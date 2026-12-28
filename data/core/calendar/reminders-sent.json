@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-28T14:54:51.309Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-27 23:55",
-      "lastUtc": "2026-12-27T15:55:29.120Z"
+      "last": "2026-12-28 23:55",
+      "lastUtc": "2026-12-28T15:55:48.497Z"
     },
     "calories-check-1453": {
       "sent": 18,
@@ -3414,12 +3414,6 @@
       "text": "Tonight's one small ask: the assessment form\n📄 One text to get it sent over"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-23 23:54",
-      "utc": "2026-12-23T15:54:57.201Z",
-      "text": "Three days in, all logged 💪\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~1,700 / 150 · +350\n\nin / out · + over 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-24 08:54",
       "utc": "2026-12-24T00:54:22.328Z",
@@ -4169,6 +4163,12 @@
       "utc": "2026-12-28T15:54:31.079Z",
       "claimed": "cc-routine",
       "due": "2026-12-28 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-28 23:55",
+      "utc": "2026-12-28T15:55:48.497Z",
+      "text": "New week, day one logged\n\n🍵 Mon 1,050 / 0 · −150\n\n🥟 Planned dinner ~420, not counted\n➕ With it: ~1,470 · +270\n\n💬 Dinner as planned? Any workout?\n\nin / out · + over, − under 1,200 · ~ estimated"
     }
   ]
 }
