@@ -1380,6 +1380,13 @@
       "text": "Read the Fitxpo schedule email",
       "at": "2026-12-25 10:53",
       "set": "2026-12-21 09:00"
+    },
+    {
+      "id": "book-therapy-asess",
+      "emoji": "📞",
+      "text": "Book next week's therapy session with Asess",
+      "at": "2026-12-26 10:53",
+      "set": "2026-12-20 14:45"
     }
   ]
 }
