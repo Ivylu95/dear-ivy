@@ -3402,13 +3402,6 @@
     },
     {
       "id": "calories-check-1453",
-      "at": "2026-12-23 14:54",
-      "utc": "2026-12-23T06:54:35.157Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-23 14:53"
-    },
-    {
-      "id": "calories-check-1453",
       "at": "2026-12-23 14:55",
       "utc": "2026-12-23T06:55:08.584Z",
       "text": "Wednesday's calories so far\n\n🥗 Eaten: ~1,700, dinner included\n🔥 Limit: ~500 past 1,200\n📋 Planned: nothing else logged"
@@ -4169,6 +4162,13 @@
       "at": "2026-12-28 12:55",
       "utc": "2026-12-28T04:55:47.557Z",
       "text": "Monday lunch, time to eat!\n🍽️ Nothing in yet, 1,200 free\n🐟 Idea: fish, rice, greens\n🌼 Eat slowly, enjoy it"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-28 14:54",
+      "utc": "2026-12-28T06:54:14.163Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-28 14:53"
     }
   ]
 }
