@@ -3571,13 +3571,6 @@
     },
     {
       "id": "kitchen-shut-10-s",
-      "at": "2026-12-24 22:54",
-      "utc": "2026-12-24T14:54:32.729Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-24 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
       "at": "2026-12-24 22:55",
       "utc": "2026-12-24T14:55:10.347Z",
       "text": "Kitchen's tucked in too\n\n💧 Thirsty? Plain water\n⏰ Sunrise run, 5:30am\n😴 Off to bed soon"
@@ -4169,6 +4162,13 @@
       "at": "2026-12-28 20:55",
       "utc": "2026-12-28T12:55:32.294Z",
       "text": "Did you move today?\n\n🏋️ What exercises, if any?\n🔢 Add sets and reps\n🚶 A short walk counts"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-28 22:54",
+      "utc": "2026-12-28T14:54:23.257Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-28 22:00"
     }
   ]
 }
