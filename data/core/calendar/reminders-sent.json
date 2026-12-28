@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-28T09:54:45.753Z"
     },
     "food-dinner-diet-s": {
-      "sent": 18,
+      "sent": 19,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-27 18:55",
-      "lastUtc": "2026-12-27T10:55:05.703Z"
+      "last": "2026-12-28 18:54",
+      "lastUtc": "2026-12-28T10:54:54.992Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3401,12 +3401,6 @@
       "text": "Snack, then home\n🧀 A protein bite first\n🍇 Small fruit alongside\n🏋️ Upper Body day, recover well"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-23 18:54",
-      "utc": "2026-12-23T10:54:56.751Z",
-      "text": "Dinner shake's in, nice one\n\n🔥 ~1,700 in today\n🥣 Still hungry? Clear soup\n🌿 Slow sips, easy evening"
-    },
-    {
       "id": "ask-joel-form",
       "at": "2026-12-23 19:54",
       "utc": "2026-12-23T11:54:42.285Z",
@@ -4169,6 +4163,12 @@
       "utc": "2026-12-28T10:54:24.040Z",
       "claimed": "cc-routine",
       "due": "2026-12-28 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-28 18:54",
+      "utc": "2026-12-28T10:54:54.992Z",
+      "text": "Dinner's pencilled in, confirm after\n\n🔥 1,050 in, 150 left\n🥬 Greens too, sauce lighter\n🥢 Unrushed, one piece each time"
     }
   ]
 }
