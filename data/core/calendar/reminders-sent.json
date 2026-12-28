@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 18,
+      "sent": 19,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-27 23:55",
-      "lastUtc": "2026-12-27T15:55:24.522Z"
+      "last": "2026-12-28 20:55",
+      "lastUtc": "2026-12-28T12:55:31.153Z"
     },
     "kitchen-shut-10-s": {
       "sent": 18,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-27T15:55:26.935Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 14,
+      "sent": 15,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-27 23:55",
-      "lastUtc": "2026-12-27T15:55:25.718Z"
+      "last": "2026-12-28 20:55",
+      "lastUtc": "2026-12-28T12:55:32.294Z"
     },
     "news-3-stories": {
       "sent": 4,
@@ -3414,18 +3414,6 @@
       "text": "Tonight's one small ask: the assessment form\n📄 One text to get it sent over"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-23 20:54",
-      "utc": "2026-12-23T12:54:59.995Z",
-      "text": "Before bed: your tablet\n\n💊 Antidepressant, then lights low\n🌙 Rest well tonight"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-23 20:55",
-      "utc": "2026-12-23T12:55:01.329Z",
-      "text": "Upper body is logged ✅\n\n💪 Did you do more?\n🔢 Sets and reps, if any\n🚶 Walking counts"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-23 22:54",
       "utc": "2026-12-23T14:54:48.407Z",
@@ -4169,6 +4157,18 @@
       "utc": "2026-12-28T12:54:54.829Z",
       "claimed": "cc-routine",
       "due": "2026-12-28 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-28 20:55",
+      "utc": "2026-12-28T12:55:31.153Z",
+      "text": "Monday night, tablet time\n\n💊 Bedtime tablet with water\n🌙 Then slow, easy wind-down"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-28 20:55",
+      "utc": "2026-12-28T12:55:32.294Z",
+      "text": "Did you move today?\n\n🏋️ What exercises, if any?\n🔢 Add sets and reps\n🚶 A short walk counts"
     }
   ]
 }
