@@ -3416,13 +3416,6 @@
     {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-23 23:54",
-      "utc": "2026-12-23T15:54:27.960Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-23 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-23 23:54",
       "utc": "2026-12-23T15:54:57.201Z",
       "text": "Three days in, all logged 💪\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~1,700 / 150 · +350\n\nin / out · + over 1,200 · ~ estimated"
     },
@@ -4169,6 +4162,13 @@
       "at": "2026-12-28 22:54",
       "utc": "2026-12-28T14:54:51.309Z",
       "text": "Kitchen's lights are off\n\n💧 Sips of water only\n🦷 Dentist tomorrow, 8:30pm\n😴 Rest well tonight"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-28 23:54",
+      "utc": "2026-12-28T15:54:31.079Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-28 23:00"
     }
   ]
 }
