@@ -804,6 +804,12 @@
       "first": "2026-12-27 19:55",
       "last": "2026-12-27 19:55",
       "lastUtc": "2026-12-27T11:55:56.710Z"
+    },
+    "diet100-eve": {
+      "sent": 1,
+      "first": "2026-12-29 19:54",
+      "last": "2026-12-29 19:54",
+      "lastUtc": "2026-12-29T11:54:57.191Z"
     }
   },
   "sent": [
@@ -4176,6 +4182,12 @@
       "utc": "2026-12-29T11:54:31.774Z",
       "claimed": "cc-routine",
       "due": "2026-12-29 19:53"
+    },
+    {
+      "id": "diet100-eve",
+      "at": "2026-12-29 19:54",
+      "utc": "2026-12-29T11:54:57.191Z",
+      "text": "Soft diet starts tomorrow\n\n📅 Wed 30 Dec: Day 1 of 100\n🏃 Treadmill walk counts too\n🥘 Potluck 6pm: plan your plate"
     }
   ]
 }
