@@ -3414,13 +3414,6 @@
       "why": "yesterday's workout is already logged"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-24 12:54",
-      "utc": "2026-12-24T04:54:29.157Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-24 12:53"
-    },
-    {
       "id": "prudential-1253",
       "at": "2026-12-24 12:54",
       "utc": "2026-12-24T04:54:29.215Z",
@@ -4169,6 +4162,13 @@
       "utc": "2026-12-29T00:54:55.224Z",
       "held": true,
       "why": "yesterday's workout is already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-29 12:54",
+      "utc": "2026-12-29T04:54:39.992Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-29 12:53"
     }
   ]
 }
