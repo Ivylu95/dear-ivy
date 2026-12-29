@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-28 20:55",
-      "lastUtc": "2026-12-28T12:55:31.153Z"
+      "last": "2026-12-29 20:55",
+      "lastUtc": "2026-12-29T12:55:03.684Z"
     },
     "kitchen-shut-10-s": {
       "sent": 19,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-27T15:55:26.935Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 15,
+      "sent": 16,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-28 20:55",
-      "lastUtc": "2026-12-28T12:55:32.294Z"
+      "last": "2026-12-29 20:55",
+      "lastUtc": "2026-12-29T12:55:05.222Z"
     },
     "news-3-stories": {
       "sent": 4,
@@ -3504,18 +3504,6 @@
       "text": "Kitchen's tucked in too\n\n💧 Thirsty? Plain water\n⏰ Sunrise run, 5:30am\n😴 Off to bed soon"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-24 22:55",
-      "utc": "2026-12-24T14:55:11.756Z",
-      "text": "Your evening tablet\n\n💊 Antidepressant, before you sleep\n🛏️ Then snuggle in"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-24 22:55",
-      "utc": "2026-12-24T14:55:12.822Z",
-      "text": "Tonight's cycle class, counted 🚴\n\n👟 Any extra exercise today?\n📝 Add sets, or a walk"
-    },
-    {
       "id": "week-cal-in-out-3-s",
       "at": "2026-12-24 23:54",
       "utc": "2026-12-24T15:54:29.569Z",
@@ -4188,6 +4176,18 @@
       "utc": "2026-12-29T12:54:32.727Z",
       "claimed": "cc-routine",
       "due": "2026-12-29 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-29 20:55",
+      "utc": "2026-12-29T12:55:03.684Z",
+      "text": "Tuesday's last little job\n\n💊 Bedtime tablet, then rest\n🌙 Phone down, lights low"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-29 20:55",
+      "utc": "2026-12-29T12:55:05.222Z",
+      "text": "Quiet one on your calendar\n\n🤸 Any exercise today?\n🔢 Sets and reps, if so\n🛋️ Rest day counts too"
     }
   ]
 }
