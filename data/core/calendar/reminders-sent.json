@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-29T14:55:08.621Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 20,
+      "sent": 21,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-28 23:55",
-      "lastUtc": "2026-12-28T15:55:48.497Z"
+      "last": "2026-12-29 23:55",
+      "lastUtc": "2026-12-29T15:55:04.818Z"
     },
     "calories-check-1453": {
       "sent": 19,
@@ -3498,12 +3498,6 @@
       "text": "Your news for Christmas Eve\n3 stories, with the full picture 🗞️\n\n🛂 Going to JB? New form from 1 January\nFrom 1 January 2027, everyone with a Singapore passport must fill in the Malaysia Digital Arrival Card before entering Malaysia. Until now, Singaporeans did not need it. Malaysia's border agency shared this on Facebook on 23 December. You fill it in online, within the three days before you arrive, and it is free. It covers your travel details, and a new version adds a short health declaration. The rule is for all checkpoints, not only the Causeway.\nWhy it matters to you: any Malaysia trip in the new year needs this done first.\nSource: AsiaOne, Goody Feed\n\n🚆 The new train to JB will cost $9\nThe RTS Link is the new train between Woodlands North and Bukit Chagar in Johor Bahru. On 22 December, the operator said a one-way trip will cost S$9 from Singapore, and RM9 (about S$2.80) coming back. The ride takes about five minutes. Trains will run every day from 6am to midnight. Children up to 120cm tall ride free, but student, senior and monthly fares are not out yet. It is due to open in February 2027.\nWhy it matters to you: a quick way to skip the Causeway jam, for about S$12 both ways.\nSource: AsiaOne, New Straits Times, The Online Citizen\n\n💼 Vogue Singapore's publisher missed staff CPF\nMedia Publishares, the company behind Vogue Singapore, did not pay November's CPF on time for 27 staff. The CPF Board found the gap itself, as no staff had complained. The authorities are now taking action, and the company says it will pay by the deadline it was given. Some freelancers also say they have waited a long time for their pay. Employers must pay each month's CPF by the 14th of the next month. If it is missing, workers can report it to the CPF Board. Unpaid salary goes to a different place, called TADM.\nWhy it matters to you: it is your right as an employee, and you can check yours in the CPF app.\nSource: Mothership, People Matters"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-24 23:55",
-      "utc": "2026-12-24T15:55:05.215Z",
-      "text": "Four days in, Wed updated\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\nin / out · + over 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-25 08:55",
       "utc": "2026-12-25T00:55:21.193Z",
@@ -4188,6 +4182,12 @@
       "utc": "2026-12-29T15:54:37.012Z",
       "claimed": "cc-routine",
       "due": "2026-12-29 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-29 23:55",
+      "utc": "2026-12-29T15:55:04.818Z",
+      "text": "Two days in, both logged\n\n🚴 Mon 1,300 / 180 · −80\n\n🍪 Tue 1,700 / 0 · +500\n\n🥟 Mon dinner ~420, not counted\n➕ With it: Mon +340\n\n💬 Did you have the dumplings?\n🏋️ Any workout today?\n\nin / out · + over, − under 1,200 · ~ estimated"
     }
   ]
 }
