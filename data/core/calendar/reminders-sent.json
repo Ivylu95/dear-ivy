@@ -810,6 +810,12 @@
       "first": "2026-12-29 19:54",
       "last": "2026-12-29 19:54",
       "lastUtc": "2026-12-29T11:54:57.191Z"
+    },
+    "diet100-day1": {
+      "sent": 1,
+      "first": "2026-12-30 07:55",
+      "last": "2026-12-30 07:55",
+      "lastUtc": "2026-12-29T23:55:12.127Z"
     }
   },
   "sent": [
@@ -4195,6 +4201,12 @@
       "utc": "2026-12-29T23:54:56.089Z",
       "claimed": "cc-routine",
       "due": "2026-12-30 07:53"
+    },
+    {
+      "id": "diet100-day1",
+      "at": "2026-12-30 07:55",
+      "utc": "2026-12-29T23:55:12.127Z",
+      "text": "Day 1 of 100, here we go\n\n🥗 Soft diet starts today\n🏃 Any workout counts\n🥘 Potluck 6pm: enjoy it slowly"
     }
   ]
 }
