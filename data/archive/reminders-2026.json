@@ -1401,6 +1401,14 @@
       "text": "Last day: read the Fitxpo schedule email",
       "at": "2026-12-27 10:53",
       "set": "2026-12-21 09:00"
+    },
+    {
+      "id": "bring-31",
+      "emoji": "📚",
+      "text": "Bring hole puncher and rubber bands for books packing",
+      "at": "2026-12-31 07:53",
+      "set": "2026-12-29 09:00",
+      "ended": "2026-12-29"
     }
   ]
 }
