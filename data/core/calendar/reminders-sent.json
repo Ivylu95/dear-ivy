@@ -4188,6 +4188,13 @@
       "at": "2026-12-29 23:55",
       "utc": "2026-12-29T15:55:04.818Z",
       "text": "Two days in, both logged\n\n🚴 Mon 1,300 / 180 · −80\n\n🍪 Tue 1,700 / 0 · +500\n\n🥟 Mon dinner ~420, not counted\n➕ With it: Mon +340\n\n💬 Did you have the dumplings?\n🏋️ Any workout today?\n\nin / out · + over, − under 1,200 · ~ estimated"
+    },
+    {
+      "id": "diet100-day1",
+      "at": "2026-12-30 07:54",
+      "utc": "2026-12-29T23:54:56.089Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-30 07:53"
     }
   ]
 }
