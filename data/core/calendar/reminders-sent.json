@@ -4169,6 +4169,13 @@
       "at": "2026-12-29 18:55",
       "utc": "2026-12-29T10:55:13.179Z",
       "text": "Dinner first, dentist at 8:30\n\n🔥 1,100 in, 100 left\n🍲 Fish soup, tofu, greens\n📝 Tell me what you had\n🌿 Light but still a meal"
+    },
+    {
+      "id": "diet100-eve",
+      "at": "2026-12-29 19:54",
+      "utc": "2026-12-29T11:54:31.774Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-29 19:53"
     }
   ]
 }
