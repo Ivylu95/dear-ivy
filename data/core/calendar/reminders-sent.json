@@ -3602,20 +3602,6 @@
     },
     {
       "id": "antidepressant-2053-s",
-      "at": "2026-12-25 20:54",
-      "utc": "2026-12-25T12:54:31.569Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-25 20:53"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-25 20:54",
-      "utc": "2026-12-25T12:54:31.626Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-25 20:53"
-    },
-    {
-      "id": "antidepressant-2053-s",
       "at": "2026-12-25 20:55",
       "utc": "2026-12-25T12:55:06.003Z",
       "text": "Last thing tonight\n\n💊 Antidepressant, sip of water\n😴 Sleep well after"
@@ -4188,6 +4174,20 @@
       "at": "2026-12-29 19:54",
       "utc": "2026-12-29T11:54:57.191Z",
       "text": "Soft diet starts tomorrow\n\n📅 Wed 30 Dec: Day 1 of 100\n🏃 Treadmill walk counts too\n🥘 Potluck 6pm: plan your plate"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-29 20:54",
+      "utc": "2026-12-29T12:54:32.667Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-29 20:53"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-29 20:54",
+      "utc": "2026-12-29T12:54:32.727Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-29 20:53"
     }
   ]
 }
