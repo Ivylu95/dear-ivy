@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-29T08:55:17.877Z"
     },
     "food-dinner-diet-s": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-28 18:54",
-      "lastUtc": "2026-12-28T10:54:54.992Z"
+      "last": "2026-12-29 18:55",
+      "lastUtc": "2026-12-29T10:55:13.179Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3453,12 +3453,6 @@
       "text": "Snack, then off you go\n🥚 Boiled egg or yogurt\n🍌 Banana for the ride\n🚴 Spin at 7:30 tonight"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-24 18:55",
-      "utc": "2026-12-24T10:55:08.080Z",
-      "text": "Pita night, log when eaten\n🔥 1,110 in so far\n🚴 Ride's at 7:30, eat easy\n🌟 Slow bites, enjoy every one"
-    },
-    {
       "id": "prudential-1953",
       "at": "2026-12-24 19:54",
       "utc": "2026-12-24T11:54:45.448Z",
@@ -4169,6 +4163,12 @@
       "utc": "2026-12-29T10:54:35.894Z",
       "claimed": "cc-routine",
       "due": "2026-12-29 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-29 18:55",
+      "utc": "2026-12-29T10:55:13.179Z",
+      "text": "Dinner first, dentist at 8:30\n\n🔥 1,100 in, 100 left\n🍲 Fish soup, tofu, greens\n📝 Tell me what you had\n🌿 Light but still a meal"
     }
   ]
 }
