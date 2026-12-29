@@ -560,10 +560,10 @@
       "lastUtc": "2026-12-09T08:54:52.299Z"
     },
     "food-lunch-diet-s": {
-      "sent": 18,
+      "sent": 19,
       "first": "2026-12-10 12:54",
-      "last": "2026-12-28 12:55",
-      "lastUtc": "2026-12-28T04:55:47.557Z"
+      "last": "2026-12-29 12:55",
+      "lastUtc": "2026-12-29T04:55:04.481Z"
     },
     "claims-thu-lunch": {
       "sent": 1,
@@ -3434,12 +3434,6 @@
       "text": "Prudential payment, do it now\n💳 Pay by 2 pm today\n⏳ About an hour left"
     },
     {
-      "id": "food-lunch-diet-s",
-      "at": "2026-12-24 12:55",
-      "utc": "2026-12-24T04:55:06.227Z",
-      "text": "Lunch is in, thanks\n🔥 1,110 in, 90 left\n🍳 Dinner idea: your egg pita\n🌿 Savour each bite tonight"
-    },
-    {
       "id": "calories-check-1453",
       "at": "2026-12-24 14:54",
       "utc": "2026-12-24T06:54:35.204Z",
@@ -4169,6 +4163,12 @@
       "utc": "2026-12-29T00:54:55.224Z",
       "held": true,
       "why": "yesterday's workout is already logged"
+    },
+    {
+      "id": "food-lunch-diet-s",
+      "at": "2026-12-29 12:55",
+      "utc": "2026-12-29T04:55:04.481Z",
+      "text": "Tuesday lunch, eat properly today!\n\n🔥 No meals logged, 1,200 open\n🥩 Beef, spinach and rice?\n🌼 A full plate is good"
     }
   ]
 }
