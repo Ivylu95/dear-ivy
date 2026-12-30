@@ -3375,13 +3375,6 @@
     {
       "id": "snack-before-home-s",
       "at": "2026-12-23 16:54",
-      "utc": "2026-12-23T08:54:22.190Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-23 16:30"
-    },
-    {
-      "id": "snack-before-home-s",
-      "at": "2026-12-23 16:54",
       "utc": "2026-12-23T08:54:49.246Z",
       "text": "Snack, then home\n🧀 A protein bite first\n🍇 Small fruit alongside\n🏋️ Upper Body day, recover well"
     },
@@ -4213,6 +4206,13 @@
       "at": "2026-12-30 14:54",
       "utc": "2026-12-30T06:54:57.898Z",
       "text": "Wednesday's calories at 3pm\n\n🥗 Eaten: ~1,770, dinner included\n⚖️ Against 1,200: ~570 over\n📋 Still to come: nothing logged"
+    },
+    {
+      "id": "snack-before-home-s",
+      "at": "2026-12-30 16:54",
+      "utc": "2026-12-30T08:54:33.722Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-30 16:30"
     }
   ]
 }
