@@ -1,6 +1,6 @@
-# My 100-day soft diet
+# My 100 days soft
 
-Her challenge, set 2026-12-27. Her words: *"start my 100 days soft diet on 30th. It should last 100 days. One day of failed diet will restart one more day"*.
+Her challenge, set 2026-12-27. Her words: *"start my 100 days soft on 30th. It should last 100 days. One day of failed diet will restart one more day"*.
 
 ## The rules (hers)
 
@@ -24,3 +24,4 @@ Her challenge, set 2026-12-27. Her words: *"start my 100 days soft diet on 30th.
 ## Notes
 
 - The day count is hers to correct at any time.
+- Her name for it (told 2026-12-30): *"100 days soft"*, not "soft diet". Use her name.

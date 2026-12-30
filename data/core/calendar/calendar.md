@@ -56,7 +56,7 @@ _Appointments, deadlines, trips, birthdays. Soonest first. Remove once past
 | 2026-12-23 | Ask Joel to send his assessment form | Told 2026-12-20 |
 | 2026-12-24 | Follow up on ADHD assessment results (done 2026-12-19; results in 4 to 6 weeks) | Told 2026-12-20 |
 | 2026-12-24 | Make Prudential payment: before 2 pm, latest tonight | Told 2026-12-24 |
-| 2026-12-30 | Start 100-day soft diet (each failed day adds one day) | Told 2026-12-27 → data/fitness/diet_100_days.md |
+| 2026-12-30 | Start 100 days soft (each failed day adds one day) | Told 2026-12-27 → data/fitness/diet_100_days.md |
 | 2026-12-31 | Bring hole puncher and rubber bands to school, for books packing; she may also go in on Fri 1 Jan (MLK listed as no work; she said Jan 1, told 2026-12-29) | Told 2026-12-29 |
 | 2026-12-26 | Book next week's therapy session with Asess; drop off ADHD form at that visit | Told 2026-12-20 |
 | 2026-12-27 | Read the Fitxpo schedule email, latest by Sunday (reminders from Thu 24 Dec) | Told 2026-12-21 |
