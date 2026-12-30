@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-29T15:55:04.818Z"
     },
     "calories-check-1453": {
-      "sent": 19,
+      "sent": 20,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-29 14:55",
-      "lastUtc": "2026-12-29T06:55:10.552Z"
+      "last": "2026-12-30 14:54",
+      "lastUtc": "2026-12-30T06:54:57.898Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3517,12 +3517,6 @@
       "text": "Got 5 mins for Fitxpo?\n\n📩 Read the schedule email\n📅 Do it by Sunday 27 Dec"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-25 14:55",
-      "utc": "2026-12-25T06:55:35.065Z",
-      "text": "Friday's calories at 3pm\n\n🥗 Eaten: nothing logged yet\n🥙 Pita lunch planned: ~520\n🔥 Room after that: ~680"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-25 16:54",
       "utc": "2026-12-25T08:54:25.636Z",
@@ -4213,6 +4207,12 @@
       "utc": "2026-12-30T06:54:31.346Z",
       "claimed": "cc-routine",
       "due": "2026-12-30 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-30 14:54",
+      "utc": "2026-12-30T06:54:57.898Z",
+      "text": "Wednesday's calories at 3pm\n\n🥗 Eaten: ~1,770, dinner included\n⚖️ Against 1,200: ~570 over\n📋 Still to come: nothing logged"
     }
   ]
 }
