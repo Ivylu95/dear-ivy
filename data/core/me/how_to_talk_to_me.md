@@ -83,6 +83,7 @@ _Topics she has asked to leave. Not closed forever — but not mine to reopen._
 | 2026-12-10 | Every Luna message must be short and sweet: she finds even the shortened morning update still too long. Aim for about 6 short lines, 5 words or fewer each. Her words: *"Rmb to keep all my other messages short and sweet. I don't like lengthy ones. It still seem quite lengthy"* |
 | 2026-12-13 | Her ankle is fine now: no more ankle reminders or ankle mentions in Luna messages. Her words: *"Can stop reminding me of my ankle. It's alright now."* |
 | 2026-12-15 | The daily news is the exception to short-and-sweet: she wants it long and detailed again, relevant news only, because the short version left her unsure what she was reading. Her words: *"the news sent to Luna can be like how it was previously. Lengthy with details, relevant news only. It feels too short now that idk what I'm reading"* |
+| 2026-12-31 | The 100 days soft message is only the day count and end date, in bold with three ‼️ each side. No encouragement, no extra words. Her words: *"No need to write the 'one day at a time' or any encouraging message. Keep it short for that sole reminder"* |
 | 2026-11-06 | In her copy, nothing is written outside her record, and she never sees development mode. Her words: *"NO EDITS TO OUTSIDE STUFF"* |
 | 2026-11-11 | Log any workout on her Google Calendar as done, without asking her. Her words: *"For my workout, just log any workout you see from my Google Calendar"* → `data/fitness/training.md` |
 
