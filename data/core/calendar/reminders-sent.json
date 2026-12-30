@@ -3518,13 +3518,6 @@
     },
     {
       "id": "food-dinner-diet-s",
-      "at": "2026-12-25 18:54",
-      "utc": "2026-12-25T10:54:31.507Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-25 18:53"
-    },
-    {
-      "id": "food-dinner-diet-s",
       "at": "2026-12-25 18:55",
       "utc": "2026-12-25T10:55:04.463Z",
       "text": "IKEA dinner tonight, log after\n\n🔥 ~1,140 in, 60 left\n🥦 Veg first, sauce light\n🎬 Savour it, then movie time"
@@ -4213,6 +4206,13 @@
       "at": "2026-12-30 16:54",
       "utc": "2026-12-30T08:54:57.038Z",
       "text": "Little snack before you go\n\n🥛 Milk or plain yogurt\n🍊 An orange, easy to peel\n🎉 Potluck at 6, have fun"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-30 18:54",
+      "utc": "2026-12-30T10:54:49.942Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-30 18:53"
     }
   ]
 }
