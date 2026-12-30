@@ -21,6 +21,7 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-21 | Prudent · Magnanimous · Resolute |
 | 2026-12-24 | Lucid · Reticent · Fortuitous |
 | 2026-12-27 | Cogent · Effusive · Perfunctory |
+| 2026-12-30 | Succinct · Affable · Pensive |
 
 ## Phrases given
 
@@ -39,3 +40,4 @@ Asked for 2026-12-03: *"Could you give me words and phrases every day?"* She wan
 | 2026-12-21 | Move the needle · Take a step back |
 | 2026-12-24 | Nip it in the bud · Err on the side of caution |
 | 2026-12-27 | A tall order · Get to the crux of it |
+| 2026-12-30 | Turn over a new leaf · Weather the storm |

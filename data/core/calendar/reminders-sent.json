@@ -686,16 +686,16 @@
       "lastUtc": "2026-12-29T12:55:05.222Z"
     },
     "news-3-stories": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-18 19:55",
-      "last": "2026-12-27 19:55",
-      "lastUtc": "2026-12-27T11:55:59.209Z"
+      "last": "2026-12-30 19:56",
+      "lastUtc": "2026-12-30T11:56:44.017Z"
     },
     "words-3-days-adv": {
-      "sent": 4,
+      "sent": 5,
       "first": "2026-12-18 19:55",
-      "last": "2026-12-27 19:55",
-      "lastUtc": "2026-12-27T11:55:57.865Z"
+      "last": "2026-12-30 19:56",
+      "lastUtc": "2026-12-30T11:56:45.431Z"
     },
     "mwm-intake-eve": {
       "sent": 1,
@@ -4227,6 +4227,18 @@
       "utc": "2026-12-30T11:56:20.536Z",
       "claimed": "cc-routine",
       "due": "2026-12-30 19:53"
+    },
+    {
+      "id": "news-3-stories",
+      "at": "2026-12-30 19:56",
+      "utc": "2026-12-30T11:56:44.017Z",
+      "text": "Your news for tonight\n3 stories, with the full picture 🗞️\n\n💡 Electricity will cost more from January\nSP Group said today that home electricity prices will go up by 7.3% from January to March 2027. That is about 2 cents more for each unit (kWh), before GST. The reason is the higher price of natural gas, linked to tensions in the Middle East. Gas for cooking and hot water is going up too, by about 4%. There is some help: HDB homes that qualify get $110 to $190 in U-Save rebates in January, depending on flat type. It goes into the SP account by itself, so nobody needs to apply.\nWhy it matters to you: the home bill may go up, but the rebate can cover part of it.\nSource: The Star, Malay Mail\n\n🧒 Fees at some private preschools will drop\nECDA has a new Transformation Grant for private preschools outside the government's two main support schemes. Centres that join must keep full-day childcare fees at $1,200 a month or less from mid-2027. That limit falls each year, down to $600 by 2030. Infant care starts at $1,900 and falls to $1,150. All these are before GST. The names of the centres joining are not out yet, and the reports I found say nothing about teachers' pay.\nWhy it matters to you: it could change how private centres are run, so it's a good one to know in your line of work.\nSource: The Star, AsiaOne, Little Big Red Dot\n\n🎆 Trains and buses run late tomorrow night\nMRT trains will run past 2am on New Year's Eve. The last North-South Line train from City Hall towards Jurong East leaves at 2.15am. The last North East Line train from HarbourFront leaves at 2.16am. 56 bus services will also run later, some until after 3am. Trains to Changi Airport and the Bukit Panjang LRT are not part of the extension. Last trains differ by station, so check yours on the SMRT or SBS Transit site first.\nWhy it matters to you: if you're out late tomorrow, you may not need to pay for a ride home.\nSource: SMRT, MissLobang"
+    },
+    {
+      "id": "words-3-days-adv",
+      "at": "2026-12-30 19:56",
+      "utc": "2026-12-30T11:56:45.431Z",
+      "text": "Your words for tonight\nFive to take into the new year ✨\n\n✨ Succinct: short and clear\n\"Thanks for the succinct update.\"\n\n✨ Affable: friendly, easy to talk to\n\"Our new neighbour is so affable.\"\n\n✨ Pensive: quiet, deep in thought\n\"You look pensive today.\"\n\n💬 Turn over a new leaf\nMake a fresh start\n\n💬 Weather the storm\nGet through a hard time"
     }
   ]
 }
