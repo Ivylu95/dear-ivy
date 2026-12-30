@@ -19,9 +19,11 @@ Her challenge, set 2026-12-27. Her words: *"start my 100 days soft on 30th. It s
 
 | Date | What happened (her words) |
 |---|---|
-| | |
+| 2026-12-30 | Day 1 failed. Her words: *"Day 1 failed, restart"*. Told 2026-12-31. Day 1 starts again on Thu 31 Dec. |
 
 ## Notes
 
 - The day count is hers to correct at any time.
 - Her name for it (told 2026-12-30): *"100 days soft"*, not "soft diet". Use her name.
+- Count so far (2026-12-31): 1 failed day. New day 1 is Thu 31 Dec 2026. Day 100 is Fri 9 Apr 2027 if no more days fail. Each further failed day moves the end one day later.
+- Her ask (2026-12-31): always say *Day N of 100* and the end date together, e.g. *Day 2 of 100 · ends Fri 9 Apr*. The end date moves one day later for each failed day.
