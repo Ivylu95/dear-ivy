@@ -596,10 +596,10 @@
       "lastUtc": "2026-12-13T12:54:52.075Z"
     },
     "antidepressant-2053-s": {
-      "sent": 20,
+      "sent": 21,
       "first": "2026-12-10 20:55",
-      "last": "2026-12-29 20:55",
-      "lastUtc": "2026-12-29T12:55:03.684Z"
+      "last": "2026-12-30 20:55",
+      "lastUtc": "2026-12-30T12:55:27.503Z"
     },
     "kitchen-shut-10-s": {
       "sent": 20,
@@ -680,10 +680,10 @@
       "lastUtc": "2026-12-27T15:55:26.935Z"
     },
     "workout-ask-cal-s2": {
-      "sent": 16,
+      "sent": 17,
       "first": "2026-12-14 20:55",
-      "last": "2026-12-29 20:55",
-      "lastUtc": "2026-12-29T12:55:05.222Z"
+      "last": "2026-12-30 20:55",
+      "lastUtc": "2026-12-30T12:55:28.887Z"
     },
     "news-3-stories": {
       "sent": 5,
@@ -816,6 +816,12 @@
       "first": "2026-12-30 07:55",
       "last": "2026-12-30 07:55",
       "lastUtc": "2026-12-29T23:55:12.127Z"
+    },
+    "bring-bag-30": {
+      "sent": 1,
+      "first": "2026-12-30 20:55",
+      "last": "2026-12-30 20:55",
+      "lastUtc": "2026-12-30T12:55:29.999Z"
     }
   },
   "sent": [
@@ -3517,18 +3523,6 @@
       "text": "Christmas snack break\n\n🥣 Something with protein first\n🍐 Pear or any fruit\n🎬 Set for movie night"
     },
     {
-      "id": "antidepressant-2053-s",
-      "at": "2026-12-25 20:55",
-      "utc": "2026-12-25T12:55:06.003Z",
-      "text": "Last thing tonight\n\n💊 Antidepressant, sip of water\n😴 Sleep well after"
-    },
-    {
-      "id": "workout-ask-cal-s2",
-      "at": "2026-12-25 20:55",
-      "utc": "2026-12-25T12:55:07.386Z",
-      "text": "Sunrise run, on your calendar 🌅\n\n📏 How far, how long?\n🤸 Anything else active today?"
-    },
-    {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-25 22:54",
       "utc": "2026-12-25T14:54:59.358Z",
@@ -4246,6 +4240,24 @@
       "utc": "2026-12-30T12:54:47.307Z",
       "claimed": "cc-routine",
       "due": "2026-12-30 20:53"
+    },
+    {
+      "id": "antidepressant-2053-s",
+      "at": "2026-12-30 20:55",
+      "utc": "2026-12-30T12:55:27.503Z",
+      "text": "Wednesday winding down\n\n💊 Antidepressant before bed\n🛏️ Early pillow, half day tomorrow"
+    },
+    {
+      "id": "workout-ask-cal-s2",
+      "at": "2026-12-30 20:55",
+      "utc": "2026-12-30T12:55:28.887Z",
+      "text": "Day 1, any movement?\n\n🏋️ Which exercises today?\n🔢 Sets, reps if any\n👟 Walks go in too"
+    },
+    {
+      "id": "bring-bag-30",
+      "at": "2026-12-30 20:55",
+      "utc": "2026-12-30T12:55:29.999Z",
+      "text": "Into your bag tonight\n\n🕳️ Hole puncher\n🪢 Rubber bands\n📚 For packing books tomorrow"
     }
   ]
 }
