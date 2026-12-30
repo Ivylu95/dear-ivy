@@ -822,6 +822,12 @@
       "first": "2026-12-30 20:55",
       "last": "2026-12-30 20:55",
       "lastUtc": "2026-12-30T12:55:29.999Z"
+    },
+    "diet100-daily": {
+      "sent": 1,
+      "first": "2026-12-31 01:42",
+      "last": "2026-12-31 01:42",
+      "lastUtc": "2026-12-30T17:42:18.476Z"
     }
   },
   "sent": [
@@ -4258,6 +4264,12 @@
       "at": "2026-12-30 23:55",
       "utc": "2026-12-30T15:55:16.174Z",
       "text": "Midweek, three days logged\n\n🚴 Mon ~1,870 / 180 · +490\n\n🧀 Tue ~1,785 / 0 · +585\n\n🍲 Wed ~1,950 / 0 · +750\n\n💬 Any workout Tue or Wed?\n\nin / out · + over 1,200 · ~ estimated"
+    },
+    {
+      "id": "diet100-daily",
+      "at": "2026-12-31 01:42",
+      "utc": "2026-12-30T17:42:18.476Z",
+      "text": "🌱 Day 1 of 100 · ends Fri 9 Apr"
     }
   ]
 }
