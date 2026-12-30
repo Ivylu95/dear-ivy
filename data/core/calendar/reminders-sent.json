@@ -3524,13 +3524,6 @@
     },
     {
       "id": "week-cal-in-out-3-s",
-      "at": "2026-12-25 23:54",
-      "utc": "2026-12-25T15:54:56.614Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-25 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
       "at": "2026-12-25 23:55",
       "utc": "2026-12-25T15:55:31.125Z",
       "text": "Five days in, today still open\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\n🎄 Fri ~1,141 so far · −59\n\n🍽️ Dinner, popcorn: not counted yet\n\n🌅 Sunrise run: distance and time?\n\nin / out · + over, − under 1,200 · ~ estimated"
@@ -4258,6 +4251,13 @@
       "at": "2026-12-30 22:55",
       "utc": "2026-12-30T14:55:01.081Z",
       "text": "Kitchen's tucked in, day 1 done\n\n💧 Water only from now\n📅 Half day tomorrow\n😴 Off to bed soon"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-30 23:54",
+      "utc": "2026-12-30T15:54:44.717Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-30 23:00"
     }
   ]
 }
