@@ -3518,13 +3518,6 @@
     },
     {
       "id": "calories-check-1453",
-      "at": "2026-12-25 14:54",
-      "utc": "2026-12-25T06:54:49.245Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-25 14:53"
-    },
-    {
-      "id": "calories-check-1453",
       "at": "2026-12-25 14:55",
       "utc": "2026-12-25T06:55:35.065Z",
       "text": "Friday's calories at 3pm\n\n🥗 Eaten: nothing logged yet\n🥙 Pita lunch planned: ~520\n🔥 Room after that: ~680"
@@ -4213,6 +4206,13 @@
       "at": "2026-12-30 12:55",
       "utc": "2026-12-30T04:55:10.566Z",
       "text": "Lunch time, day 1 of 100!\n\n🔥 250 in, 950 left\n🐟 Salmon, eggs, potatoes, veg\n🌿 Slow bites, enjoy every one"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2026-12-30 14:54",
+      "utc": "2026-12-30T06:54:31.346Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-30 14:53"
     }
   ]
 }
