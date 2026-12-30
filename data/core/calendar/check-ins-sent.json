@@ -44,10 +44,10 @@
       "lastUtc": "2026-12-27T00:56:15.038Z"
     },
     "morning-update-6": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-28 12:56",
-      "last": "2026-12-29 08:54",
-      "lastUtc": "2026-12-29T00:54:58.720Z"
+      "last": "2026-12-30 08:56",
+      "lastUtc": "2026-12-30T00:56:15.862Z"
     }
   },
   "sent": [
@@ -270,6 +270,12 @@
       "at": "2026-12-29 08:54",
       "utc": "2026-12-29T00:54:58.720Z",
       "text": "Tue 29 Dec\n\n🦷 8:30pm: filling, bring CDC vouchers\n🌱 Soft diet starts tomorrow\n\n🥘 Potluck tomorrow, 6pm\n\n😴 How did you sleep?\n✏️ Change? Use the link"
+    },
+    {
+      "id": "morning-update-6",
+      "at": "2026-12-30 08:56",
+      "utc": "2026-12-30T00:56:15.862Z",
+      "text": "Wed 30 Dec\n\n🥘 6pm: BFT potluck\n🎒 Tonight: pack puncher, rubber bands\n🌱 Day 1 of 100\n\n🏫 Tomorrow: MLK half day\n✏️ Change? Tap below"
     }
   ]
 }
