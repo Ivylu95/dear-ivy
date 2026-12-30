@@ -3628,13 +3628,6 @@
     {
       "id": "kitchen-shut-10-s",
       "at": "2026-12-26 22:54",
-      "utc": "2026-12-26T14:54:48.693Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-26 22:00"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-26 22:54",
       "utc": "2026-12-26T14:54:59.633Z",
       "text": "Kitchen's done for tonight\n\n🎂 Birthday treats, all enjoyed\n💧 Only water from here\n😴 Rest up, JB tomorrow"
     },
@@ -4258,6 +4251,13 @@
       "at": "2026-12-30 20:55",
       "utc": "2026-12-30T12:55:29.999Z",
       "text": "Into your bag tonight\n\n🕳️ Hole puncher\n🪢 Rubber bands\n📚 For packing books tomorrow"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-30 22:54",
+      "utc": "2026-12-30T14:54:29.284Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-30 22:00"
     }
   ]
 }
