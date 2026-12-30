@@ -584,10 +584,10 @@
       "lastUtc": "2026-12-30T08:54:57.038Z"
     },
     "food-dinner-diet-s": {
-      "sent": 20,
+      "sent": 21,
       "first": "2026-12-10 18:54",
-      "last": "2026-12-29 18:55",
-      "lastUtc": "2026-12-29T10:55:13.179Z"
+      "last": "2026-12-30 18:55",
+      "lastUtc": "2026-12-30T10:55:34.905Z"
     },
     "workout-ask-cal-s": {
       "sent": 4,
@@ -3517,12 +3517,6 @@
       "text": "Christmas snack break\n\n🥣 Something with protein first\n🍐 Pear or any fruit\n🎬 Set for movie night"
     },
     {
-      "id": "food-dinner-diet-s",
-      "at": "2026-12-25 18:55",
-      "utc": "2026-12-25T10:55:04.463Z",
-      "text": "IKEA dinner tonight, log after\n\n🔥 ~1,140 in, 60 left\n🥦 Veg first, sauce light\n🎬 Savour it, then movie time"
-    },
-    {
       "id": "antidepressant-2053-s",
       "at": "2026-12-25 20:55",
       "utc": "2026-12-25T12:55:06.003Z",
@@ -4213,6 +4207,12 @@
       "utc": "2026-12-30T10:54:49.942Z",
       "claimed": "cc-routine",
       "due": "2026-12-30 18:53"
+    },
+    {
+      "id": "food-dinner-diet-s",
+      "at": "2026-12-30 18:55",
+      "utc": "2026-12-30T10:55:34.905Z",
+      "text": "Dinner's in, all logged\n\n🔥 ~1,950 in, past 1,200\n🥘 Potluck extras? Log after\n🌿 Small tastes, savour each"
     }
   ]
 }
