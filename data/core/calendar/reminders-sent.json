@@ -608,10 +608,10 @@
       "lastUtc": "2026-12-30T14:55:01.081Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 21,
+      "sent": 22,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-29 23:55",
-      "lastUtc": "2026-12-29T15:55:04.818Z"
+      "last": "2026-12-30 23:55",
+      "lastUtc": "2026-12-30T15:55:16.174Z"
     },
     "calories-check-1453": {
       "sent": 20,
@@ -3523,12 +3523,6 @@
       "text": "Christmas snack break\n\n🥣 Something with protein first\n🍐 Pear or any fruit\n🎬 Set for movie night"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-25 23:55",
-      "utc": "2026-12-25T15:55:31.125Z",
-      "text": "Five days in, today still open\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\n🎄 Fri ~1,141 so far · −59\n\n🍽️ Dinner, popcorn: not counted yet\n\n🌅 Sunrise run: distance and time?\n\nin / out · + over, − under 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-26 08:55",
       "utc": "2026-12-26T00:55:41.186Z",
@@ -4258,6 +4252,12 @@
       "utc": "2026-12-30T15:54:44.717Z",
       "claimed": "cc-routine",
       "due": "2026-12-30 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-30 23:55",
+      "utc": "2026-12-30T15:55:16.174Z",
+      "text": "Midweek, three days logged\n\n🚴 Mon ~1,870 / 180 · +490\n\n🧀 Tue ~1,785 / 0 · +585\n\n🍲 Wed ~1,950 / 0 · +750\n\n💬 Any workout Tue or Wed?\n\nin / out · + over 1,200 · ~ estimated"
     }
   ]
 }
