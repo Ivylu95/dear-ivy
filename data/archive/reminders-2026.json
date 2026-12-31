@@ -1519,6 +1519,13 @@
         "title": "🍽️ Calories and Fitness"
       },
       "ended": "2026-12-31"
+    },
+    {
+      "id": "diet100-eve",
+      "emoji": "🌱",
+      "text": "Your 100-day soft diet starts tomorrow",
+      "at": "2026-12-29 19:53",
+      "set": "2026-12-27 09:30"
     }
   ]
 }
