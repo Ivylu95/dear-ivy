@@ -3630,13 +3630,6 @@
     },
     {
       "id": "week-cal-in-out-3-s",
-      "at": "2026-12-26 23:54",
-      "utc": "2026-12-26T15:54:36.928Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-26 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
       "at": "2026-12-26 23:55",
       "utc": "2026-12-26T15:55:11.023Z",
       "text": "Happy birthday! Your week so far\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\n🎄 Fri ~1,141 / run uncounted · −59\n🍽️ Fri dinner not counted\n\n🎂 Sat: nothing logged, all good\n\nin / out · + over, − under 1,200 · ~ estimated"
@@ -3764,13 +3757,6 @@
       "utc": "2026-12-27T14:54:23.668Z",
       "claimed": "cc-routine",
       "due": "2026-12-27 21:53"
-    },
-    {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-27 22:54",
-      "utc": "2026-12-27T14:54:23.725Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-27 22:00"
     },
     {
       "id": "antidepressant-2053-s",
@@ -4364,6 +4350,20 @@
       "at": "2026-12-31 20:55",
       "utc": "2026-12-31T12:55:25.293Z",
       "text": "Antidepressant tonight, before bed\n\n🍽️ Eaten: about 1,230 kcal\n🎯 Left of 1,200: none\n🏋️ Workout: none today"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-31 23:54",
+      "utc": "2026-12-31T15:54:47.465Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-31 22:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-31 23:54",
+      "utc": "2026-12-31T15:54:47.559Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-31 23:00"
     }
   ]
 }
