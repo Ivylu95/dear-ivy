@@ -4332,6 +4332,13 @@
       "at": "2026-12-31 14:55",
       "utc": "2026-12-31T06:55:35.403Z",
       "text": "Thursday's calories, after lunch\n\n🐟 Eaten: 530 so far\n🔥 Room left: 670\n📋 Dinner: not logged yet"
+    },
+    {
+      "id": "ask-del-pics",
+      "at": "2026-12-31 19:54",
+      "utc": "2026-12-31T11:54:22.016Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-31 19:00"
     }
   ]
 }
