@@ -3754,13 +3754,6 @@
       "due": "2026-12-27 21:53"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-27 22:54",
-      "utc": "2026-12-27T14:54:23.725Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-27 22:00"
-    },
-    {
       "id": "antidepressant-2053-s",
       "at": "2026-12-27 22:54",
       "utc": "2026-12-27T14:54:23.782Z",
@@ -4352,6 +4345,20 @@
       "at": "2026-12-31 20:55",
       "utc": "2026-12-31T12:55:25.293Z",
       "text": "Antidepressant tonight, before bed\n\n🍽️ Eaten: about 1,230 kcal\n🎯 Left of 1,200: none\n🏋️ Workout: none today"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-31 23:54",
+      "utc": "2026-12-31T15:54:47.465Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-31 22:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-31 23:54",
+      "utc": "2026-12-31T15:54:47.559Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-31 23:00"
     },
     {
       "id": "kitchen-shut-10-s",
