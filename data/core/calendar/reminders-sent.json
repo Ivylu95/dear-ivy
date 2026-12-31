@@ -602,16 +602,16 @@
       "lastUtc": "2026-12-30T12:55:27.503Z"
     },
     "kitchen-shut-10-s": {
-      "sent": 21,
+      "sent": 22,
       "first": "2026-12-10 22:54",
-      "last": "2026-12-30 22:55",
-      "lastUtc": "2026-12-30T14:55:01.081Z"
+      "last": "2026-12-31 23:55",
+      "lastUtc": "2026-12-31T15:55:12.918Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 22,
+      "sent": 23,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-30 23:55",
-      "lastUtc": "2026-12-30T15:55:16.174Z"
+      "last": "2026-12-31 23:55",
+      "lastUtc": "2026-12-31T15:55:14.163Z"
     },
     "calories-check-1453": {
       "sent": 21,
@@ -3623,18 +3623,6 @@
       "text": "Any movement this Saturday?\n\n🏋️ Which exercises, if any?\n🔢 Sets and reps too\n🚶 Walking around counts"
     },
     {
-      "id": "kitchen-shut-10-s",
-      "at": "2026-12-26 22:54",
-      "utc": "2026-12-26T14:54:59.633Z",
-      "text": "Kitchen's done for tonight\n\n🎂 Birthday treats, all enjoyed\n💧 Only water from here\n😴 Rest up, JB tomorrow"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-26 23:55",
-      "utc": "2026-12-26T15:55:11.023Z",
-      "text": "Happy birthday! Your week so far\n\n🏋️ Mon ~1,794 / 200 · +394\n\n🏃 Tue 2,000 / 200 · +600\n\n💪 Wed ~3,000 / 150 · +1,650\n\n🚴 Thu ~1,750 / 180 · +370\n\n🎄 Fri ~1,141 / run uncounted · −59\n🍽️ Fri dinner not counted\n\n🎂 Sat: nothing logged, all good\n\nin / out · + over, − under 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-27 08:55",
       "utc": "2026-12-27T00:55:36.655Z",
@@ -4364,6 +4352,18 @@
       "utc": "2026-12-31T15:54:47.559Z",
       "claimed": "cc-routine",
       "due": "2026-12-31 23:00"
+    },
+    {
+      "id": "kitchen-shut-10-s",
+      "at": "2026-12-31 23:55",
+      "utc": "2026-12-31T15:55:12.918Z",
+      "text": "Kitchen's closed for 2026\n\n💧 Water only now\n📅 No work tomorrow\n🎆 Happy New Year, sleep well"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2026-12-31 23:55",
+      "utc": "2026-12-31T15:55:14.163Z",
+      "text": "Four days logged, all in\n\n🚴 Mon ~1,870 / 180 · +490\n\n🧀 Tue ~1,785 / 0 · +585\n\n🏃 Wed 2,100 / 200 · +700\n\n🍓 Thu ~1,370 / 0 · +170\n\n💪 Closest to 1,200 so far: Thu\n\nin / out · + over 1,200 · ~ estimated"
     }
   ]
 }
