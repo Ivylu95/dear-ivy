@@ -4294,6 +4294,20 @@
       "utc": "2026-12-31T00:54:32.509Z",
       "held": true,
       "why": "yesterday's workout already recorded"
+    },
+    {
+      "id": "bring-31-10am",
+      "at": "2026-12-31 10:54",
+      "utc": "2026-12-31T02:54:51.385Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-31 09:53"
+    },
+    {
+      "id": "diet100-daily-3",
+      "at": "2026-12-31 10:54",
+      "utc": "2026-12-31T02:54:51.466Z",
+      "claimed": "cc-routine",
+      "due": "2026-12-31 09:53"
     }
   ]
 }
