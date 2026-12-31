@@ -32,6 +32,7 @@ _What lands badly, what she's asked you not to push on, what's raw at the moment
 
 ## Next session opens with
 
+Check-in morning-update-9 (2026-12-31 08:55): Morning update only (MLK half day, things to bring, maybe a movie at 8pm, no work tomorrow); no question
 Check-in morning-update-6 (2026-12-30 08:55): Morning update only (potluck at 6pm, things to pack tonight, day 1 of 100, half day tomorrow); no question
 Check-in morning-update-5 (2026-12-27 08:56): Sleep okay last night? (with the update: JB trip's last day, the Fitxpo email today, Monday 10am next)
 Check-in morning-update-3 (2026-12-10 08:58): Slept okay, and are claims on track for 4:15?
