@@ -614,10 +614,10 @@
       "lastUtc": "2026-12-31T15:55:14.163Z"
     },
     "calories-check-1453": {
-      "sent": 21,
+      "sent": 22,
       "first": "2026-12-11 14:55",
-      "last": "2026-12-31 14:55",
-      "lastUtc": "2026-12-31T06:55:35.403Z"
+      "last": "2027-01-01 14:54",
+      "lastUtc": "2027-01-01T06:54:50.649Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3661,12 +3661,6 @@
       "text": "Sunday lunch, what's on yours?\n\n🔥 Full 1,200 kcal room today\n🍗 Chicken rice, more cucumber\n🌻 Half veg keeps it light"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-27 14:55",
-      "utc": "2026-12-27T06:55:04.730Z",
-      "text": "Sunday's 3pm calories\n\n🥗 Eaten: log still empty\n🔥 Left: all 1,200\n📋 Pre-logged: none yet"
-    },
-    {
       "id": "feedback-sunday",
       "at": "2026-12-27 17:54",
       "utc": "2026-12-27T09:54:17.373Z",
@@ -4396,6 +4390,12 @@
       "utc": "2027-01-01T06:54:30.029Z",
       "claimed": "cc-routine",
       "due": "2027-01-01 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2027-01-01 14:54",
+      "utc": "2027-01-01T06:54:50.649Z",
+      "text": "Friday's calories at 3pm\n\n🍵 Eaten: 250, matcha latte\n🔥 Room left: 950\n🥯 Planned: bun, about 450"
     }
   ]
 }
