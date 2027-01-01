@@ -608,10 +608,10 @@
       "lastUtc": "2027-01-01T14:56:34.294Z"
     },
     "week-cal-in-out-3-s": {
-      "sent": 23,
+      "sent": 24,
       "first": "2026-12-10 23:54",
-      "last": "2026-12-31 23:55",
-      "lastUtc": "2026-12-31T15:55:14.163Z"
+      "last": "2027-01-02 00:55",
+      "lastUtc": "2027-01-01T16:55:12.738Z"
     },
     "calories-check-1453": {
       "sent": 22,
@@ -3786,12 +3786,6 @@
       "text": "Your week, Mon 21 to Sun 27 Dec\nFive days moving, nice one 💪\n\n🔥 Mon: BFT Hyper Mixed\n🏃 Tue: Cardio U\n🏋️ Wed: Upper Body strength\n🚴 Thu: Rhythm cycle\n🌅 Fri: sunrise run\n\n🎂 Sat: nothing logged\n🧳 Sun: nothing logged"
     },
     {
-      "id": "week-cal-in-out-3-s",
-      "at": "2026-12-27 23:55",
-      "utc": "2026-12-27T15:55:29.120Z",
-      "text": "The full week, Mon to Sun\n\n🏋️ Mon ~1,794 / 200 · +394\n🏃 Tue 2,000 / 200 · +600\n💪 Wed ~3,000 / 150 · +1,650\n🚴 Thu ~1,750 / 180 · +370\n🎄 Fri ~1,141 / run uncounted · −59\n🎂 Sat not logged\n🧳 Sun not logged\n\n⚖️ Week: ~9,685 in / 730 out\n\n📅 December, by week\n1️⃣ To 6th: ~13,594 / 1,780\n2️⃣ To 13th: ~17,354 / 950\n3️⃣ To 20th: ~7,056 / 550, part logged\n4️⃣ To 27th: ~9,685 / 730, part logged\n\n📝 Fri dinner, Sat, Sun: add any?\n\nin / out · + over, − under 1,200 · ~ estimated"
-    },
-    {
       "id": "workout-catchup-cal-s",
       "at": "2026-12-28 08:55",
       "utc": "2026-12-28T00:55:32.407Z",
@@ -4422,6 +4416,12 @@
       "utc": "2027-01-01T16:54:50.084Z",
       "claimed": "cc-routine",
       "due": "2027-01-01 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2027-01-02 00:55",
+      "utc": "2027-01-01T16:55:12.738Z",
+      "text": "Mon to Fri, all logged\n\n🚴 Mon ~1,870 / 180 · +490\n\n🧀 Tue ~1,785 / 0 · +585\n\n🏃 Wed 2,100 / 200 · +700\n\n🌽 Thu ~1,770 / 0 · +570\n\n🚴 Fri ~1,800 / 180 · +420\n\nin / out · + over 1,200 · ~ estimated"
     }
   ]
 }
