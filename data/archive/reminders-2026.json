@@ -1526,6 +1526,13 @@
       "text": "Your 100-day soft diet starts tomorrow",
       "at": "2026-12-29 19:53",
       "set": "2026-12-27 09:30"
+    },
+    {
+      "id": "diet100-day1",
+      "emoji": "🌱",
+      "text": "Day 1 of 100 starts today: your soft diet",
+      "at": "2026-12-30 07:53",
+      "set": "2026-12-27 09:30"
     }
   ]
 }
