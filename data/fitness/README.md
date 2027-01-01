@@ -33,7 +33,7 @@ is marked ended, never removed._
 - 2026-11-17: a workout she tells me about before it happens is logged ahead, marked as to be confirmed. Her words: *"Ty, love that you pre logged it"*. If it doesn't happen she tells me, and it comes out.
 - 2026-11-16: how to ask. Her words: *"You can ask me whether this is a strength or cardio workout whenever you find something in my calendar that you are unsure of before logging it. You can also ask me for the time and pacing."* A workout is one hour unless she says otherwise. A run is never assumed: ask distance and time, since it can be 30 minutes, an hour or a half marathon.
 - 2026-12-03: **no water.** Her words: *"Stop logging water. Don't remind or log water in Luna either"*. Water is not logged on any day page from now on (the old "Water: 0 L" line is dropped from new pages), and no reminder, check-in or Luna message asks about it or carries it. If she mentions water, I do not ask for amounts or add it up. Days before this keep what was written.
-- 2027-01-01: **Diet days count for her.** Her words: *"Diet days count for me"*, after *"Diet failed yesterday, restart 1 day"*. Her count restarts at day 1 on 2027-01-01 (my reading). What makes a day count is not yet said by her, so no day is marked a pass or a fail until she says.
+- 2027-01-01: **Diet days count for her.** Her words: *"Diet days count for me"*, after *"Diet failed yesterday, restart 1 day"*. Her count restarts at day 1 on 2027-01-01 (my reading). What makes a day count (told 2027-01-01, her words: *"Yes under"*): a day counts when she stays under her 1,200 kcal eaten. Calories burned are not subtracted. The day's total is the whole day, so it is judged once the day is done.
 
 ## Usual meal times
 
