@@ -64,3 +64,4 @@ Check-in morning-update-5 (2026-12-23 08:55): Sleep and body, both okay? (with t
 Check-in morning-update-5, sent 2026-12-25: update with no question; its full text is in the check-ins sent log
 Check-in morning-update-5 (2026-12-26 08:55): Morning update only (birthday, JB trip, an appointment to book, the Fitxpo email by tomorrow, Monday 10am next); no question
 Check-in morning-update-6 (2026-12-28 12:55): How was the JB trip? (with the update: MLK BL this morning, dentist tomorrow 8:30pm)
+Check-in morning-update-9 (2026-12-31 08:55): Morning update only (MLK half day, things to bring, maybe a movie at 8pm, no work tomorrow); no question
