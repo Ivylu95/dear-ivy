@@ -1,6 +1,6 @@
 {
   "_what": "A copy of her Google Calendar, the next fortnight, refreshed by the heartbeat or a session through the connector (A-093). Read-only: nothing writes to her calendar from here.",
-  "synced_at": "2026-12-31T00:54:55.016Z",
+  "synced_at": "2027-01-01T00:54:59.906Z",
   "events": [
     {
       "start": "2026-12-24T11:00:00+08:00",
@@ -8,20 +8,6 @@
       "all_day": false,
       "title": "Freeze BFT",
       "calendar": "ivyyypotatopls@gmail.com"
-    },
-    {
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "all_day": true,
-      "title": "MLK half day",
-      "calendar": "ivyyypotatopls@gmail.com"
-    },
-    {
-      "start": "2026-12-31T20:00:00+08:00",
-      "end": "2026-12-31T21:00:00+08:00",
-      "all_day": false,
-      "title": "KIV Avengers Doomsday Movie",
-      "calendar": "Duck0 n xiaoyAyA"
     },
     {
       "start": "2027-01-01",
@@ -35,6 +21,13 @@
       "end": "2027-01-02",
       "all_day": true,
       "title": "MLK no work",
+      "calendar": "ivyyypotatopls@gmail.com"
+    },
+    {
+      "start": "2027-01-01T11:15:00+08:00",
+      "end": "2027-01-01T12:00:00+08:00",
+      "all_day": false,
+      "title": "Cycle - Rhythm 45",
       "calendar": "ivyyypotatopls@gmail.com"
     },
     {
