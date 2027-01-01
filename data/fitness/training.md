@@ -58,6 +58,7 @@ her words, blank when not said._
 - 2026-11-13 (Fri, told 9:06 am) · Light training at BFT, mostly stretching; length not given. Her words: *"light training at bft, probably burned only 80-100c bc it's more of stretching?"*
 - 2026-11-14 (Sat, told 2026-11-15) · HIIT strength workout, 1 hour; 200 kcal burned, her figure. Her words: *"worked out 200 calories out"*, then *"Did a hiit strength work out for an [hour] yesterday"* (voice-typed "out" for "hour")
 - 2026-12-19 (Sat) · CrewFit, 8:15 to 9:20 am. From her Google Calendar, counted as done as she asked (2026-11-11); she has not said how it went, and no kcal figure, since the kind of class was not said
+- 2027-01-01 (Fri) · Spin; 180 kcal burned, her spin figure. Her words: *"Wo spin"*; taken as the Cycle - Rhythm 45 at 11:15 am on her calendar
 - 2026-12-30 (Wed) · Outdoor run, 6 km, short; 200 kcal burned (top of her 150–200 run range; time and pace not given). Her words: *"wed did a short 6km outdoor (OD) run"*. Tuesday 29: no workout
 - 2026-12-28 (Mon, told 2026-12-29) · Spin, 1 hour; 180 kcal burned, her spin figure. Her words: *"Also did spin"*, taken as yesterday's
 - 2026-12-25 (Fri) · Sunrise run, 5:30 to 6:30 am, Chinese Garden to Japanese Garden. From her Google Calendar, counted as done as she asked (2026-11-11); distance and time not yet known, so no kcal figure; she has not said how it went
