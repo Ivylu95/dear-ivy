@@ -50,10 +50,10 @@
       "lastUtc": "2026-12-30T00:56:15.862Z"
     },
     "morning-update-9": {
-      "sent": 1,
+      "sent": 2,
       "first": "2026-12-31 08:54",
-      "last": "2026-12-31 08:54",
-      "lastUtc": "2026-12-31T00:54:59.264Z"
+      "last": "2027-01-01 08:55",
+      "lastUtc": "2027-01-01T00:55:09.209Z"
     }
   },
   "sent": [
@@ -288,6 +288,12 @@
       "at": "2026-12-31 08:54",
       "utc": "2026-12-31T00:54:59.264Z",
       "text": "Thu 31 Dec, last of 2026\n\n🏫 MLK half day today\n🎒 Bring puncher, rubber bands\n🎬 8pm: Avengers, maybe\n\n📅 Tomorrow: MLK no work\n\n✏️ Anything different? Tap below"
+    },
+    {
+      "id": "morning-update-9",
+      "at": "2027-01-01 08:55",
+      "utc": "2027-01-01T00:55:09.209Z",
+      "text": "Fri 1 Jan, happy new year\n\n🚴 11:15am: Cycle, Star Vista\n🏫 MLK: no work\n🎒 Packing books today? Bring puncher\n\n📅 Next: AL, Fri 8 Jan\n✏️ Plans changed? Tap here"
     }
   ]
 }
