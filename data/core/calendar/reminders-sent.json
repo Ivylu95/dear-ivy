@@ -3911,13 +3911,6 @@
     },
     {
       "id": "week-cal-in-out-3-s",
-      "at": "2026-12-28 23:54",
-      "utc": "2026-12-28T15:54:31.079Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-28 23:00"
-    },
-    {
-      "id": "week-cal-in-out-3-s",
       "at": "2026-12-28 23:55",
       "utc": "2026-12-28T15:55:48.497Z",
       "text": "New week, day one logged\n\n🍵 Mon 1,050 / 0 · −150\n\n🥟 Planned dinner ~420, not counted\n➕ With it: ~1,470 · +270\n\n💬 Dinner as planned? Any workout?\n\nin / out · + over, − under 1,200 · ~ estimated"
@@ -4420,6 +4413,13 @@
       "id": "week-cal-in-out-3-s",
       "at": "2027-01-01 23:54",
       "utc": "2027-01-01T15:54:33.076Z",
+      "claimed": "cc-routine",
+      "due": "2027-01-01 23:00"
+    },
+    {
+      "id": "week-cal-in-out-3-s",
+      "at": "2027-01-02 00:54",
+      "utc": "2027-01-01T16:54:50.084Z",
       "claimed": "cc-routine",
       "due": "2027-01-01 23:00"
     }
