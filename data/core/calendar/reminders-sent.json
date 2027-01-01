@@ -836,10 +836,10 @@
       "lastUtc": "2026-12-30T17:44:13.688Z"
     },
     "night-combo-2053": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-31 01:57",
-      "last": "2026-12-31 20:55",
-      "lastUtc": "2026-12-31T12:55:25.293Z"
+      "last": "2027-01-01 20:55",
+      "lastUtc": "2027-01-01T12:55:16.386Z"
     },
     "bring-31-10am": {
       "sent": 1,
@@ -4416,6 +4416,12 @@
       "utc": "2027-01-01T12:54:40.512Z",
       "claimed": "cc-routine",
       "due": "2027-01-01 20:53"
+    },
+    {
+      "id": "night-combo-2053",
+      "at": "2027-01-01 20:55",
+      "utc": "2027-01-01T12:55:16.386Z",
+      "text": "Antidepressant tonight, before bed\n\n🍽️ Eaten: 550 kcal logged\n🎯 Left: 650 of 1,200\n🚴 Workout: cycle class, done"
     }
   ]
 }

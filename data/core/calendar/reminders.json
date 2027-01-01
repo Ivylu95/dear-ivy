@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Singapore",
-  "sent_through": "2027-01-01 19:54",
+  "sent_through": "2027-01-01 20:54",
   "send": "routine",
   "reminders": [
     {
@@ -137,13 +137,6 @@
       "start": "2026-12-31 19:00",
       "until": "2027-01-03",
       "set": "2026-12-28 11:50"
-    },
-    {
-      "id": "bring-bag-30",
-      "emoji": "🎒",
-      "text": "Bring hole puncher and rubber bands for books packing",
-      "at": "2026-12-30 20:53",
-      "set": "2026-12-29 09:00"
     },
     {
       "id": "bring-31-10am",
