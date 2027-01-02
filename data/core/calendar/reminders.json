@@ -28,22 +28,6 @@
       "set": "2026-12-04 09:10"
     },
     {
-      "id": "workout-catchup-cal-s",
-      "emoji": "⏰",
-      "text": "Only if yesterday has no workout in her record and none on her calendar copy: ask what workout she did yesterday. If yesterday's workout is on her calendar, it counts as done: log it and send nothing. FORMAT: very short. At most 4 short lines, 5 words or fewer each, one emoji per line, no sentences, no explaining. Any diet line is one tiny line, new wording each day.",
-      "cron": "53 8 * * *",
-      "reads": [
-        "data/fitness/training.md",
-        "data/fitness/daily_log.md",
-        "data/core/calendar/google.json"
-      ],
-      "set": "2026-12-10 10:50",
-      "chat": {
-        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-        "title": "🍽️ Calories and Fitness"
-      }
-    },
-    {
       "id": "workout-week-cal-s",
       "emoji": "📊",
       "text": "Her week of workouts as a phone-friendly list, Mon to Sun: each day and what she did, as logged, with workouts on her calendar copy counted as done. Weeks from Mon 9 Nov 2026 only. FORMAT: compact. One short line per day, 5 words or fewer each, one emoji per line, blank line between groups, no explaining.",
@@ -174,6 +158,25 @@
       ],
       "cron": "53 9 * * *",
       "set": "2027-01-02 10:20",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
+    },
+    {
+      "id": "calories-check-1753",
+      "emoji": "🍽️",
+      "text": "Calories check, in and out, for today so far: calories eaten, calories burned (kept apart), and calories left against her 1,200 limit. Say only what is in her record; if nothing is logged, say 'nothing logged yet'. FORMAT: very short, 4 short lines, 5 words or fewer each, one emoji per line, no comments on her body, no scolding, no encouragement.",
+      "module": "fitness",
+      "reads": [
+        "data/fitness/days/",
+        "data/fitness/README.md",
+        "data/fitness/training.md",
+        "data/core/calendar/google.json"
+      ],
+      "cron": "53 17 * * *",
+      "set": "2027-01-02 10:40",
+      "bot": "main",
       "chat": {
         "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
         "title": "🍽️ Calories and Fitness"
