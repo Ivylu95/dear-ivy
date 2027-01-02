@@ -4456,6 +4456,13 @@
     },
     {
       "id": "calories-check-1753",
+      "at": "2027-01-02 17:54",
+      "utc": "2027-01-02T09:54:26.633Z",
+      "claimed": "cc-routine",
+      "due": "2027-01-02 17:53"
+    },
+    {
+      "id": "calories-check-1753",
       "at": "2027-01-02 17:55",
       "utc": "2027-01-02T09:55:04.072Z",
       "text": "Calories check before dinner\n\n🥪 Eaten: 760 so far\n🏃 Burned: none logged yet\n🔥 Left: 440 of 1,200"
