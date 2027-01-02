@@ -146,20 +146,6 @@
       "set": "2026-12-29 15:05"
     },
     {
-      "id": "diet100-daily-3",
-      "emoji": "‼️‼️‼️",
-      "text": "Her 100 days soft, a short prominent message of its own. FORMAT, exactly two lines and nothing else: line 1 (shown in bold): '100 days soft: Day N of 100 ‼️‼️‼️'; line 2: 'Ends <end date>'. Day number and end date come from her tracker; each failed day she told me adds one day. NO encouragement, NO extra words, no advice. The three ‼️ at the front are already added.",
-      "reads": [
-        "data/fitness/diet_100_days.md"
-      ],
-      "cron": "53 9 * * *",
-      "set": "2026-12-31 02:00",
-      "chat": {
-        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
-        "title": "🍽️ Calories and Fitness"
-      }
-    },
-    {
       "id": "night-combo-2053",
       "emoji": "💊",
       "text": "Her one evening message: 1) take her antidepressant before bed; 2) calories eaten today and calories left against her 1,200 limit; 3) today's workout, done or not yet (a calendar workout counts as done; treadmill walking counts). Say only what is in her record, never invent numbers; if nothing is logged, say 'nothing logged yet'. FORMAT: very short, 3 to 4 short lines, 5 words or fewer each, one emoji per line, no comments on her body, no scolding, no encouragement.",
@@ -173,6 +159,21 @@
         "data/core/calendar/google.json"
       ],
       "module": "fitness",
+      "chat": {
+        "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
+        "title": "🍽️ Calories and Fitness"
+      }
+    },
+    {
+      "id": "diet100-daily-4",
+      "emoji": "‼️‼️‼️",
+      "text": "Her 100 days soft, a short prominent message of its own. FORMAT, exactly two lines and nothing else: line 1 (shown in bold): '100 days soft: Day N of 100 ‼️‼️‼️'; line 2: 'Ends <end date>'. Day number and end date come from her tracker; each failed day she told me adds one day. NO encouragement, NO extra words, no advice. The three ‼️ at the front are already added. COUNT RULE: failed days come from the tracker AND from her daily food notes (any day she called failed, e.g. 'Diet today failed'); day N = days since the last restart, end date = day 1 + 99 days. Never guess; if unsure, use the tracker.",
+      "reads": [
+        "data/fitness/diet_100_days.md",
+        "data/fitness/days/"
+      ],
+      "cron": "53 9 * * *",
+      "set": "2027-01-02 10:20",
       "chat": {
         "url": "https://claude.ai/code/session_01RkebH73Sqeq5M4dzwA3cXe",
         "title": "🍽️ Calories and Fitness"

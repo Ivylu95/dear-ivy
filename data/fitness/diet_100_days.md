@@ -20,6 +20,8 @@ Her challenge, set 2026-12-27. Her words: *"start my 100 days soft on 30th. It s
 | Date | What happened (her words) |
 |---|---|
 | 2026-12-30 | Day 1 failed. Her words: *"Day 1 failed, restart"*. Told 2026-12-31. Day 1 starts again on Thu 31 Dec. |
+| 2026-12-31 | Failed. Her words, told 2027-01-01: *"Diet failed yesterday, restart 1 day"*. |
+| 2027-01-01 | Failed. Her words, told later that day: *"Diet today failed"*. |
 
 ## Notes
 
@@ -28,3 +30,4 @@ Her challenge, set 2026-12-27. Her words: *"start my 100 days soft on 30th. It s
 - Count so far (2026-12-31): 1 failed day. New day 1 is Thu 31 Dec 2026. Day 100 is Fri 9 Apr 2027 if no more days fail. Each further failed day moves the end one day later.
 - Her ask (2026-12-31): always say *Day N of 100* and the end date together, e.g. *Day 2 of 100 · ends Fri 9 Apr*. The end date moves one day later for each failed day.
 - Her ask (2026-12-31): the day count is its own message every day at 10 am (sent just before, at 9:53), a sole message: *Day N of 100 · ends <date>*. It no longer goes in the morning update.
+- Corrected 2027-01-02 (her correction): 3 failed days so far (30 Dec, 31 Dec, 1 Jan). Her words: *"it failed by 3 days... it should have restarted from day 1"*. Today, Sat 2 Jan 2027, is day 1 of 100. Day 100 is Sun 11 Apr 2027 if no more days fail. The count I sent before said day 3 because I had only written down the first failed day; the other two were told in her calories chat and never reached this file. From now on the count reads her daily food notes for any day she called failed.
