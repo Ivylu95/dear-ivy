@@ -4447,6 +4447,13 @@
       "at": "2027-01-02 14:55",
       "utc": "2027-01-02T06:55:01.553Z",
       "text": "Saturday's calories so far\n\n🥪 Eaten: 660, lunch in\n🔥 Room left: 540\n📋 Dinner: nothing planned yet"
+    },
+    {
+      "id": "calories-check-1753",
+      "at": "2027-01-02 17:54",
+      "utc": "2027-01-02T09:54:26.633Z",
+      "claimed": "cc-routine",
+      "due": "2027-01-02 17:53"
     }
   ]
 }
