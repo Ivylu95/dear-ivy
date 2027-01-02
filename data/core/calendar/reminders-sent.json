@@ -614,10 +614,10 @@
       "lastUtc": "2027-01-01T16:55:12.738Z"
     },
     "calories-check-1453": {
-      "sent": 22,
+      "sent": 23,
       "first": "2026-12-11 14:55",
-      "last": "2027-01-01 14:54",
-      "lastUtc": "2027-01-01T06:54:50.649Z"
+      "last": "2027-01-02 14:55",
+      "lastUtc": "2027-01-02T06:55:01.553Z"
     },
     "pg-mv-fri": {
       "sent": 1,
@@ -3825,12 +3825,6 @@
       "text": "Monday lunch, time to eat!\n🍽️ Nothing in yet, 1,200 free\n🐟 Idea: fish, rice, greens\n🌼 Eat slowly, enjoy it"
     },
     {
-      "id": "calories-check-1453",
-      "at": "2026-12-28 14:54",
-      "utc": "2026-12-28T06:54:55.991Z",
-      "text": "Monday's calories, mid-afternoon\n\n🥗 Eaten: nothing in yet\n🔥 To spend: 1,200\n📋 Tonight: no plan logged"
-    },
-    {
       "id": "snack-before-home-s",
       "at": "2026-12-28 17:54",
       "utc": "2026-12-28T09:54:18.199Z",
@@ -4447,6 +4441,12 @@
       "utc": "2027-01-02T06:54:26.296Z",
       "claimed": "cc-routine",
       "due": "2027-01-02 14:53"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2027-01-02 14:55",
+      "utc": "2027-01-02T06:55:01.553Z",
+      "text": "Saturday's calories so far\n\n🥪 Eaten: 660, lunch in\n🔥 Room left: 540\n📋 Dinner: nothing planned yet"
     }
   ]
 }
