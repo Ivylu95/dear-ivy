@@ -50,10 +50,10 @@
       "lastUtc": "2026-12-30T00:56:15.862Z"
     },
     "morning-update-9": {
-      "sent": 2,
+      "sent": 3,
       "first": "2026-12-31 08:54",
-      "last": "2027-01-01 08:55",
-      "lastUtc": "2027-01-01T00:55:09.209Z"
+      "last": "2027-01-02 08:55",
+      "lastUtc": "2027-01-02T00:55:02.996Z"
     }
   },
   "sent": [
@@ -294,6 +294,12 @@
       "at": "2027-01-01 08:55",
       "utc": "2027-01-01T00:55:09.209Z",
       "text": "Fri 1 Jan, happy new year\n\n🚴 11:15am: Cycle, Star Vista\n🏫 MLK: no work\n🎒 Packing books today? Bring puncher\n\n📅 Next: AL, Fri 8 Jan\n✏️ Plans changed? Tap here"
+    },
+    {
+      "id": "morning-update-9",
+      "at": "2027-01-02 08:55",
+      "utc": "2027-01-02T00:55:02.996Z",
+      "text": "Sat 2 Jan\n\n🧘 9am: Pilates, Star Vista\n📅 Tomorrow noon: BFT freeze ends\n\n😴 Good sleep?\n✏️ Plan moved? Tell me here"
     }
   ]
 }
