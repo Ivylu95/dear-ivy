@@ -3827,13 +3827,6 @@
     {
       "id": "calories-check-1453",
       "at": "2026-12-28 14:54",
-      "utc": "2026-12-28T06:54:14.163Z",
-      "claimed": "cc-routine",
-      "due": "2026-12-28 14:53"
-    },
-    {
-      "id": "calories-check-1453",
-      "at": "2026-12-28 14:54",
       "utc": "2026-12-28T06:54:55.991Z",
       "text": "Monday's calories, mid-afternoon\n\n🥗 Eaten: nothing in yet\n🔥 To spend: 1,200\n📋 Tonight: no plan logged"
     },
@@ -4447,6 +4440,13 @@
       "at": "2027-01-02 10:18",
       "utc": "2027-01-02T02:18:06.163Z",
       "text": "100 days soft: Day 1 of 100 ‼️‼️‼️\nEnds Sun 11 Apr"
+    },
+    {
+      "id": "calories-check-1453",
+      "at": "2027-01-02 14:54",
+      "utc": "2027-01-02T06:54:26.296Z",
+      "claimed": "cc-routine",
+      "due": "2027-01-02 14:53"
     }
   ]
 }
