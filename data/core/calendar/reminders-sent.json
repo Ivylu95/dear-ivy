@@ -870,6 +870,12 @@
       "first": "2027-01-02 10:18",
       "last": "2027-01-02 10:18",
       "lastUtc": "2027-01-02T02:18:06.163Z"
+    },
+    "calories-check-1753": {
+      "sent": 1,
+      "first": "2027-01-02 17:55",
+      "last": "2027-01-02 17:55",
+      "lastUtc": "2027-01-02T09:55:04.072Z"
     }
   },
   "sent": [
@@ -4447,6 +4453,12 @@
       "at": "2027-01-02 14:55",
       "utc": "2027-01-02T06:55:01.553Z",
       "text": "Saturday's calories so far\n\n🥪 Eaten: 660, lunch in\n🔥 Room left: 540\n📋 Dinner: nothing planned yet"
+    },
+    {
+      "id": "calories-check-1753",
+      "at": "2027-01-02 17:55",
+      "utc": "2027-01-02T09:55:04.072Z",
+      "text": "Calories check before dinner\n\n🥪 Eaten: 760 so far\n🏃 Burned: none logged yet\n🔥 Left: 440 of 1,200"
     }
   ]
 }
